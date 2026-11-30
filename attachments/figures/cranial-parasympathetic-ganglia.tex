@@ -1,0 +1,92 @@
+% The four cranial parasympathetic ganglia: brainstem nucleus, preganglionic route,
+% ganglion, postganglionic route and target, one row per ganglion, ordered by brainstem level
+% Art credit: Eye, face with lacrimal gland (Ophthalmology kit, slides 3 and 8), parotid, submandibular
+% and sublingual glands (Digestive system kit, slide 10): Servier Medical Art (smart.servier.com), CC BY 4.0
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\newcommand\organ[2]{\includegraphics[height=#1]{servier-#2.pdf}}
+\tikzset{
+  stem/.style   = {draw=cicmgrey, thin, rounded corners=0.8mm, fill=cicmpaper, minimum width=22mm},
+  nuc/.style    = {font=\footnotesize, align=center, text=cicmaccent},
+  pre/.style    = {thick, cicmaccent},
+  post/.style   = {thick, cicmblue, ->},
+  gang/.style   = {circle, draw=cicmink, fill=cicmink, minimum size=3.2mm, inner sep=0pt},
+  gname/.style  = {font=\small\bfseries, anchor=south, yshift=1mm},
+  pretag/.style = {font=\footnotesize, anchor=south, text=cicmaccent, align=center},
+  posttag/.style= {font=\footnotesize, anchor=north, text=cicmblue, align=center},
+  target/.style = {font=\footnotesize, anchor=west, align=left, text width=24.5mm,
+                   execute at begin node={\raggedright\hyphenpenalty=10000\relax}},
+  head/.style   = {font=\small\bfseries, anchor=south},
+}
+\begin{document}
+\begin{tikzpicture}
+  % Rows and columns
+  \def\yA{3.3} \def\yB{1.2} \def\yC{-1.7} \def\yD{-3.85}
+  \def\nx{-4.7}  % nuclei
+  \def\px{-2.0}  % preganglionic labels
+  \def\gx{1.2}   % ganglia
+  \def\qx{3.05}   % postganglionic labels
+  \def\ex{4.5}  % arrow ends
+  \def\ox{5.6}  % organ pictures
+  \def\tx{6.75}   % target labels
+
+  % Brainstem levels
+  \node[stem, minimum height=19mm, anchor=north west] (mb) at (-6.9, 4.3) {};
+  \node[stem, minimum height=53mm, anchor=north west] (po) at (mb.south west) {};
+  \node[stem, minimum height=20mm, anchor=north west] (me) at (po.south west) {};
+  \node[font=\small\bfseries, anchor=north west] at (mb.north west) {Midbrain};
+  \node[font=\small\bfseries, anchor=north west] at (po.north west) {Pons};
+  \node[font=\small\bfseries, anchor=north west] at (me.north west) {Medulla};
+
+  % Nuclei
+  \node[nuc] at (-5.8, \yA-0.15) {Edinger--\\Westphal};
+  \node[nuc] at (-5.8, -0.25) {Superior\\salivatory};
+  \node[nuc] at (-5.8, \yD-0.15) {Inferior\\salivatory};
+  \draw[thin, cicmaccent] (-5.1, -0.25) -- (\nx, \yB) (-5.1, -0.25) -- (\nx, \yC);
+
+  % Column headings
+  \node[head, text=cicmaccent] at (\px, 4.35) {Preganglionic};
+  \node[head] at (\gx-0.15, 4.35) {Ganglion};
+  \node[head, text=cicmblue] at (\qx+0.25, 4.35) {Postganglionic};
+  \node[head] at (\ox+0.9, 4.35) {Target};
+
+  % Lines, ganglia
+  \foreach \y in {\yA, \yB, \yC, \yD} {
+    \fill[cicmaccent] (\nx, \y) circle (0.7mm);
+    \draw[pre] (\nx, \y) -- (\gx, \y);
+    \draw[post] (\gx, \y) -- (\ex, \y);
+    \node[gang] at (\gx, \y) {};
+  }
+
+  % 1 Ciliary
+  \node[pretag] at (\px, \yA) {CN III $\to$ inferior division\\$\to$ nerve to inferior oblique};
+  \node[gname] at (\gx, \yA) {Ciliary};
+  \node[posttag] at (\qx, \yA) {short ciliary nn.};
+  \node at (\ox, \yA) {\organ{11mm}{eye}};
+  \node[target] at (\tx, \yA) {Sphincter pupillae, ciliary muscle\\{\color{cicmgrey}miosis, accommodation}};
+
+  % 2 Pterygopalatine
+  \node[pretag] at (\px, \yB) {CN VII (nervus intermedius)\\$\to$ greater petrosal\\$\to$ nerve of pterygoid canal};
+  \node[gname] at (\gx, \yB) {Pterygopalatine};
+  \node[posttag] at (\qx, \yB) {V2 branches:\\zygomatic $\to$ lacrimal n.;\\nasal, palatine,\\pharyngeal};
+  \node at (\ox, \yB) {\organ{19mm}{tear-duct}};
+  \node[target] at (\tx, \yB) {Lacrimal gland; nasal, palatal and nasopharyngeal glands};
+  % Sympathetic passes through without synapsing
+  \draw[thin, cicmgrey, dashed, ->] (0.15, \yB-0.8) node[anchor=north east, font=\footnotesize, align=right, text=cicmgrey, inner sep=1pt] {deep petrosal\\(sympathetic, no synapse)} -- (\gx-0.12, \yB-0.14);
+
+  % 3 Submandibular
+  \node[pretag] at (\px, \yC) {CN VII (nervus intermedius)\\$\to$ chorda tympani\\$\to$ lingual n.\ (V3)};
+  \node[gname] at (\gx, \yC) {Submandibular};
+  \node[posttag] at (\qx, \yC) {lingual n.\ branches};
+  \node at (\ox-0.35, \yC+0.15) {\organ{6mm}{submandibular}};
+  \node at (\ox+0.4, \yC-0.3) {\organ{5mm}{sublingual}};
+  \node[target] at (\tx, \yC) {Submandibular and sublingual glands};
+
+  % 4 Otic
+  \node[pretag] at (\px, \yD) {CN IX $\to$ tympanic n.\ (tympanic plexus)\\$\to$ lesser petrosal};
+  \node[gname] at (\gx, \yD) {Otic};
+  \node[posttag] at (\qx, \yD) {auriculotemporal n.\\(V3)};
+  \node at (\ox, \yD) {\organ{13mm}{parotid}};
+  \node[target] at (\tx, \yD) {Parotid gland};
+\end{tikzpicture}
+\end{document}

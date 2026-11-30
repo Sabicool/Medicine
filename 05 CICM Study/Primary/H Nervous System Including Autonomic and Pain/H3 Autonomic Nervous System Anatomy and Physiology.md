@@ -7,6 +7,8 @@ date: 2026-10-02
 
 ## H3.i.b major plexus and ganglions,
 
+![[Cranial Parasympathetic Ganglia]]
+
 ## H3.i.c fibre types and neurotransmitters,
 
 ## H3.i.d end organ innervation.

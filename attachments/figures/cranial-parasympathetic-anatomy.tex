@@ -1,0 +1,168 @@
+% The four cranial parasympathetic pathways drawn on a sagittal skull and brain: brainstem nuclei,
+% nerve courses through the skull foramina, the ganglia and their targets, colour-coded by ganglion
+% Art credit: Skull and brain sagittal: Patrick J. Lynch, medical illustrator, CC BY 2.5, via Wikimedia Commons
+%   (File:Skull_and_brain_sagittal.svg), cropped and mirrored (art/lynch-skull-brain-sagittal.pdf)
+% Parotid, submandibular and sublingual glands (Digestive system kit, slide 10):
+%   Servier Medical Art (smart.servier.com), CC BY 4.0
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usetikzlibrary{shapes.geometric}
+\colorlet{cil}{cicmsage}
+\colorlet{ptp}{cicmaccent}
+\colorlet{oti}{cicmochre!85!black}
+\colorlet{smd}{cicmblue}
+\newcommand\organ[2]{\includegraphics[height=#1]{servier-#2.pdf}}
+% Skull art (mirrored to face right): the full art would be 17.14 x 17.22 cm; the crop keeps
+% x 0.3-1.0 and y 0-0.7. \fp{fx}{fy} is a point at that fraction of the full mirrored art (0,0 bottom left)
+\newcommand\fp[2]{({(#1-0.65)*17.14},{(#2-0.35)*17.22})}
+\tikzset{
+  pre/.style     = {line width=1.4pt, line cap=round},
+  post/.style    = {line width=0.85pt, ->, line cap=round},
+  gang/.style    = {circle, draw=white, line width=0.6pt, minimum size=3mm, inner sep=0pt},
+  nucleus/.style = {circle, draw=white, line width=0.4pt, minimum size=2mm, inner sep=0pt},
+  foramen/.style = {circle, draw=cicmink, fill=white, line width=0.5pt, minimum size=1.7mm, inner sep=0pt},
+  lab/.style     = {font=\scriptsize, fill=white, fill opacity=0.82, text opacity=1, inner sep=1pt,
+                    rounded corners=0.5mm, align=center},
+  bone/.style    = {lab, text=cicmink!80, font=\scriptsize\itshape},
+  other/.style   = {line width=0.6pt, cicmink!75},
+  leader/.style  = {thin, cicmgrey},
+  target/.style  = {font=\footnotesize, anchor=west, align=left, text=cicmink},
+  % A small cluster of mucous gland acini with a duct running down from the origin
+  acini/.pic     = {\foreach \p in {(0,0),(0.11,0.07),(0.13,-0.07),(-0.05,0.11),(0.23,0.02),(0.05,-0.12),(-0.08,-0.03)}
+                      \filldraw[fill=cicmaccent!40, draw=cicmaccent!80!black, line width=0.3pt] \p circle (0.07);
+                    \draw[cicmaccent!80!black, line width=0.5pt] (0.07,-0.1) -- (0.07,-0.32);},
+}
+\begin{document}
+\begin{tikzpicture}
+  \node[opacity=0.6] at (0,0)
+    {\reflectbox{\includegraphics[width=120mm, trim=0 0 49.05 49.28, clip]{lynch-skull-brain-sagittal.pdf}}};
+
+  % Glands (Servier)
+  \node[opacity=0.9] at \fp{0.545}{0.30} {\organ{30mm}{parotid}};
+  \node[opacity=0.9] at \fp{0.665}{0.075} {\organ{11mm}{submandibular}};
+  \node[opacity=0.9] at \fp{0.80}{0.135} {\organ{8mm}{sublingual}};
+  % Lacrimal gland (Servier lobulated gland), eye in section (Servier, mirrored so the cornea faces forward)
+  \node[rotate=-12, opacity=0.95] at (4.45,5.42) {\organ{5mm}{sublingual}};
+  \node at (3.65,4.05) {\reflectbox{\includegraphics[width=26mm]{servier-eye-section.pdf}}};
+  % Mucous glands in the nasal mucosa and palate
+  \foreach \x/\y/\r in {4.55/2.45/150, 4.85/2.15/170, 4.6/1.85/200} \pic[rotate=\r] at (\x,\y) {acini};
+  \foreach \x/\y/\r in {2.95/-0.2/10, 3.35/-0.28/0, 3.75/-0.33/-10} \pic[rotate=\r] at (\x,\y) {acini};
+
+  % Brainstem levels
+  \node[font=\scriptsize\bfseries, text=cicmink!70, anchor=east] at \fp{0.40}{0.625} {Midbrain};
+  \node[font=\scriptsize\bfseries, text=cicmink!70, anchor=east] at \fp{0.37}{0.545} {Pons};
+  \node[font=\scriptsize\bfseries, text=cicmink!70, anchor=east] at \fp{0.38}{0.42} {Medulla};
+
+  % Facial nerve trunk and lingual nerve (shared courses)
+  \draw[other] \fp{0.555}{0.515} .. controls \fp{0.565}{0.47} and \fp{0.53}{0.44} .. \fp{0.505}{0.40};
+  \draw[other] \fp{0.635}{0.47} .. controls \fp{0.64}{0.40} and \fp{0.655}{0.34} .. \fp{0.67}{0.32}
+               .. controls \fp{0.69}{0.27} and \fp{0.70}{0.22} .. \fp{0.725}{0.19} -- \fp{0.80}{0.195};
+  \node[lab, anchor=west] at \fp{0.70}{0.30} {lingual n.\ (V3)};
+
+  % ICA and sympathetics
+  \draw[cicmgrey, line width=2.4pt, opacity=0.6] \fp{0.565}{0.0} .. controls \fp{0.585}{0.30} and \fp{0.58}{0.44} .. \fp{0.62}{0.505};
+  \node[lab, text=cicmink!70, anchor=west] at \fp{0.575}{0.03} {ICA};
+  \node[ellipse, draw=cicmgrey, fill=cicmgrey!25, minimum width=3mm, minimum height=7mm, inner sep=0pt] (scg) at \fp{0.52}{0.07} {};
+  \node[lab, text=cicmink!70, anchor=east] at ([xshift=-1mm]scg.west) {superior\\cervical g.};
+  \draw[thin, dashed, cicmgrey!80!black] (scg.north) .. controls \fp{0.56}{0.30} and \fp{0.565}{0.44} .. \fp{0.62}{0.505};
+
+  % 1 Ciliary (sage)
+  \draw[pre, cil] \fp{0.45}{0.60} .. controls \fp{0.58}{0.665} and \fp{0.68}{0.63} .. \fp{0.735}{0.60} -- (2.45,4.25);
+  \node[lab, text=cil, rotate=-8] at \fp{0.60}{0.664} {oculomotor n.\ (CN III)};
+  \node[foramen] at \fp{0.735}{0.60} {};
+  \node[bone, anchor=south] at \fp{0.725}{0.612} {sup.\ orbital fissure};
+  % Short ciliary nerves around the globe to the ciliary muscle and sphincter pupillae
+  \draw[cil, line width=0.85pt] (2.45,4.25) .. controls (2.65,5.3) and (3.9,5.4) .. (4.3,4.95);
+  \draw[post, cil] (4.3,4.95) -- (4.47,4.68);
+  \draw[post, cil] (4.3,4.95) .. controls (4.62,4.82) .. (4.68,4.33);
+  \node[lab, text=cil, anchor=north] at (3.55,5.02) {short ciliary nn.};
+  \node[gang, fill=cil] at (2.45,4.25) {};
+  \node[lab, text=cil, anchor=north west] at (2.3,4.1) {\textbf{Ciliary g.}};
+
+  % Facial nerve to the genu (crimson and blue together)
+  \node[foramen] at \fp{0.512}{0.524} {};
+  \node[bone, anchor=south] at \fp{0.505}{0.535} {IAM};
+
+  % 2 Pterygopalatine (crimson)
+  \draw[pre, ptp] \fp{0.47}{0.545} -- \fp{0.555}{0.52} .. controls \fp{0.585}{0.515} .. \fp{0.62}{0.505} -- \fp{0.72}{0.445};
+  \node[lab, text=ptp, anchor=south, rotate=-6] at \fp{0.574}{0.522} {greater petrosal};
+  \node[lab, text=ptp, anchor=south, rotate=-29] at \fp{0.685}{0.477} {Vidian n.};
+  \node[foramen] at \fp{0.62}{0.505} {};
+  \node[gang, fill=ptp] at \fp{0.72}{0.445} {};
+  \node[lab, text=ptp, anchor=north west] at \fp{0.74}{0.44} {\textbf{Pterygopalatine g.}};
+  \draw[post, ptp] \fp{0.72}{0.445} .. controls (2.3,2.3) and (2.05,3.3) .. (2.15,4.0)
+     .. controls (2.3,5.3) and (3.2,5.65) .. (4.02,5.47);
+  \node[lab, text=ptp, anchor=east] at (1.8,3.6) {zygomatic $\to$\\lacrimal n.};
+  \draw[post, ptp] \fp{0.72}{0.445} -- (4.4,2.2);
+  \node[lab, text=ptp, anchor=south] at \fp{0.85}{0.475} {nasal};
+  \draw[post, ptp] \fp{0.72}{0.445} .. controls \fp{0.725}{0.38} .. (2.8,-0.05);
+  \node[lab, text=ptp, anchor=west] at \fp{0.76}{0.365} {palatine};
+
+  % 4 Submandibular (blue)
+  \draw[pre, smd] \fp{0.47}{0.532} -- \fp{0.552}{0.508} .. controls \fp{0.558}{0.47} and \fp{0.54}{0.45} .. \fp{0.53}{0.43}
+     .. controls \fp{0.58}{0.40} and \fp{0.63}{0.36} .. \fp{0.668}{0.33}
+     .. controls \fp{0.685}{0.28} and \fp{0.70}{0.22} .. \fp{0.725}{0.195};
+  \node[lab, text=smd, rotate=-30] at \fp{0.60}{0.383} {chorda tympani};
+  \node[gang, fill=smd] at \fp{0.725}{0.19} {};
+  \node[lab, text=smd, anchor=south west] at \fp{0.735}{0.215} {\textbf{Submandibular g.}};
+  \draw[post, smd] \fp{0.725}{0.19} -- \fp{0.68}{0.105};
+  \draw[post, smd] \fp{0.725}{0.19} -- \fp{0.775}{0.15};
+
+  % 3 Otic (ochre)
+  \draw[pre, oti] \fp{0.43}{0.42} .. controls \fp{0.45}{0.40} .. \fp{0.475}{0.395}
+     .. controls \fp{0.51}{0.43} and \fp{0.53}{0.47} .. \fp{0.555}{0.48}
+     .. controls \fp{0.59}{0.485} .. \fp{0.635}{0.47} -- \fp{0.635}{0.43};
+  \node[foramen] at \fp{0.475}{0.395} {};
+  \node[bone, anchor=north] at \fp{0.48}{0.383} {jugular\\foramen};
+      \node[lab, text=oti, anchor=north east] at \fp{0.442}{0.405} {CN IX};
+  \node[lab, text=oti, anchor=east] at \fp{0.505}{0.445} {tympanic n.};
+  \node[lab, text=oti, anchor=north] at \fp{0.59}{0.474} {lesser petrosal};
+  \node[foramen] at \fp{0.635}{0.47} {};
+  \node[gang, fill=oti] at \fp{0.635}{0.425} {};
+  \node[lab, text=oti, anchor=west] at \fp{0.645}{0.42} {\textbf{Otic g.}};
+  \draw[post, oti] \fp{0.635}{0.425} .. controls \fp{0.60}{0.43} and \fp{0.57}{0.40} .. \fp{0.55}{0.335};
+  \node[lab, text=oti, anchor=north west] at \fp{0.558}{0.345} {auriculotemporal};
+
+  % Foramina labels for lacerum and ovale
+  \node[bone, anchor=south west] at \fp{0.623}{0.51} {foramen lacerum};
+  \node[bone, anchor=north west] at \fp{0.642}{0.468} {foramen ovale};
+  \node[lab, text=cicmink!70, rotate=82] at \fp{0.568}{0.20} {sympathetic $\to$ deep petrosal};
+
+  % Nuclei
+  \node[nucleus, fill=cil] at \fp{0.45}{0.60} {};
+  \node[nucleus, fill=ptp] at \fp{0.47}{0.545} {};
+  \node[nucleus, fill=smd] at \fp{0.47}{0.532} {};
+  \node[nucleus, fill=oti] at \fp{0.43}{0.42} {};
+  \node[lab, text=cil, anchor=east, font=\scriptsize\bfseries] at \fp{0.442}{0.60} {EW};
+  \node[lab, anchor=east, font=\scriptsize\bfseries] at \fp{0.462}{0.538} {SSN};
+  \node[lab, text=oti, anchor=east, font=\scriptsize\bfseries] at \fp{0.422}{0.43} {ISN};
+
+  % Gland labels
+  \node[lab, anchor=north] at \fp{0.545}{0.215} {Parotid};
+  \node[lab, anchor=north] at \fp{0.665}{0.04} {Submandibular};
+  \node[lab, anchor=north west] at \fp{0.79}{0.11} {Sublingual};
+
+  % Targets in the right margin
+  \draw[leader] (4.95,5.5) -- (6.08,5.5) node[target] {Lacrimal gland};
+  \draw[leader] (4.5,4.62) -- (6.08,4.85) node[target] {Ciliary muscle};
+  \draw[leader] (4.72,4.25) -- (6.08,4.15) node[target] {Sphincter pupillae};
+  \draw[leader] (5.0,2.15) -- (6.08,2.24) node[target] {Nasal and\\nasopharyngeal glands};
+  \draw[leader] (3.95,-0.38) -- (6.08,0.34) node[target] {Palatal glands};
+
+  % Key
+  \node[anchor=north west, font=\scriptsize, align=left] at \fp{1.005}{0.30} {%
+    \textbf{Ganglion}\\[1pt]
+    \textcolor{cil}{\rule[2pt]{5mm}{1.4pt}}\, Ciliary\\
+    \textcolor{ptp}{\rule[2pt]{5mm}{1.4pt}}\, Pterygopalatine\\
+    \textcolor{oti}{\rule[2pt]{5mm}{1.4pt}}\, Otic\\
+    \textcolor{smd}{\rule[2pt]{5mm}{1.4pt}}\, Submandibular\\[3pt]
+    Thick: preganglionic\\
+    Arrow: postganglionic\\
+    \textcolor{cicmgrey!80!black}{Dashed: sympathetic}\\
+    {\tikz\node[foramen]{};}\, foramen\\[3pt]
+    EW: Edinger--Westphal n.\\
+    SSN, ISN: superior and\\
+    \quad inferior salivatory n.\\
+    IAM: int.\ acoustic meatus};
+\end{tikzpicture}
+\end{document}
