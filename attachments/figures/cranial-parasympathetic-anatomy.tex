@@ -1,17 +1,22 @@
 % The four cranial parasympathetic pathways drawn on a sagittal skull and brain: brainstem nuclei,
-% nerve courses through the skull foramina, the ganglia and their targets, colour-coded by ganglion
+% nerve courses through the skull foramina, the ganglia and their targets, colour-coded by ganglion.
+% An enlarged inset below shows the orbit and pterygopalatine fossa in detail
 % Art credit: Skull and brain sagittal: Patrick J. Lynch, medical illustrator, CC BY 2.5, via Wikimedia Commons
 %   (File:Skull_and_brain_sagittal.svg), cropped and mirrored (art/lynch-skull-brain-sagittal.pdf)
-% Parotid, submandibular and sublingual glands (Digestive system kit, slide 10):
+% Eye in section (Ophthalmology kit, slide 5); parotid, submandibular and sublingual glands (Digestive system kit, slide 10):
 %   Servier Medical Art (smart.servier.com), CC BY 4.0
 \documentclass[11pt, border=2mm]{standalone}
 \usepackage{cicm-figure}
-\usetikzlibrary{shapes.geometric}
+\usetikzlibrary{shapes.geometric, calc}
 \colorlet{cil}{cicmsage}
 \colorlet{ptp}{cicmaccent}
 \colorlet{oti}{cicmochre!85!black}
 \colorlet{smd}{cicmblue}
 \newcommand\organ[2]{\includegraphics[height=#1]{servier-#2.pdf}}
+% White halo round label text instead of a box: twelve white copies offset round a circle, then the text
+\newcommand\h[1]{\leavevmode{\colorlet{htext}{.}\setbox0=\hbox{\color{white}#1}%
+  \foreach \a in {0,30,...,330}{\pgfmathsetlengthmacro\hx{0.9pt*cos(\a)}\pgfmathsetlengthmacro\hy{0.9pt*sin(\a)}%
+    \rlap{\kern\hx\raise\hy\copy0}}{\color{htext}#1}}}
 % Skull art (mirrored to face right): the full art would be 17.14 x 17.22 cm; the crop keeps
 % x 0.3-1.0 and y 0-0.7. \fp{fx}{fy} is a point at that fraction of the full mirrored art (0,0 bottom left)
 \newcommand\fp[2]{({(#1-0.65)*17.14},{(#2-0.35)*17.22})}
@@ -21,8 +26,7 @@
   gang/.style    = {circle, draw=white, line width=0.6pt, minimum size=3mm, inner sep=0pt},
   nucleus/.style = {circle, draw=white, line width=0.4pt, minimum size=2mm, inner sep=0pt},
   foramen/.style = {circle, draw=cicmink, fill=white, line width=0.5pt, minimum size=1.7mm, inner sep=0pt},
-  lab/.style     = {font=\scriptsize, fill=white, fill opacity=0.82, text opacity=1, inner sep=1pt,
-                    rounded corners=0.5mm, align=center},
+  lab/.style     = {font=\scriptsize, inner sep=1pt, align=center},
   bone/.style    = {lab, text=cicmink!80, font=\scriptsize\itshape},
   other/.style   = {line width=0.6pt, cicmink!75},
   leader/.style  = {thin, cicmgrey},
@@ -32,79 +36,86 @@
                       \filldraw[fill=cicmaccent!40, draw=cicmaccent!80!black, line width=0.3pt] \p circle (0.07);
                     \draw[cicmaccent!80!black, line width=0.5pt] (0.07,-0.1) -- (0.07,-0.32);},
 }
+% Pieces drawn in both the main view and the inset. #1 is the inset scale, for widths that must grow with it
+\newcommand\skullart{\node[opacity=0.4, transform shape] at (0,0)
+    {\reflectbox{\includegraphics[width=120mm, trim=0 0 49.05 49.28, clip]{lynch-skull-brain-sagittal.pdf}}};}
+\newcommand\orbitart[1]{%
+  % Lacrimal gland (Servier lobulated gland), optic nerve, eye in section (Servier, mirrored so the cornea faces forward)
+  \node[rotate=-12, opacity=0.95, transform shape] at (4.6,4.22) {\organ{5mm}{sublingual}};
+  \draw[line width=#1*2.9mm, cicmink!30] (1.35,3.05) -- (2.75,2.97);
+  \draw[line width=#1*2.0mm, cicmaccent!25!cicmochre!45] (1.35,3.05) -- (2.75,2.97);
+  \node[transform shape] at (3.85,3.15) {\reflectbox{\includegraphics[width=25mm]{servier-eye-section.pdf}}};
+  % Mucous glands in the nasal mucosa and nasopharynx
+  \foreach \x/\y/\r in {4.45/1.75/150, 4.8/1.5/170, 4.5/1.22/200} \pic[rotate=\r] at (\x,\y) {acini};
+  \pic[rotate=180] at (0.8,0.85) {acini};}
+% Short ciliary nerves pierce the sclera round the optic nerve and run forward in the wall of the globe
+\newcommand\shortciliary{%
+  \draw[cil, line width=0.85pt] (2.1,3.0) .. controls (2.6,3.2) .. ($(3.96,3.15)+(162:0.89)$)
+     arc[start angle=162, end angle=50, radius=0.89];
+  \draw[post, cil] ($(3.96,3.15)+(50:0.89)$) -- (4.6,3.73);
+  \draw[post, cil] ($(3.96,3.15)+(50:0.89)$) .. controls (4.72,3.75) .. (4.8,3.42);
+  \draw[post, cil] (2.1,3.0) .. controls (2.6,2.9) .. ($(3.96,3.15)+(198:0.89)$)
+     arc[start angle=198, end angle=312, radius=0.89];}
+% Pterygopalatine branches: lacrimal route (V2, inferior orbital fissure, zygomatic n., lacrimal n.), nasal, pharyngeal, palatine
+\newcommand\ptpbranches{%
+  \draw[post, ptp] \fp{0.72}{0.445} -- (1.24,2.36) .. controls (1.5,2.33) .. (1.85,2.22)
+     .. controls (2.6,2.2) and (3.4,2.2) .. (3.4,2.7) -- (3.4,3.75) .. controls (3.4,4.05) .. (3.6,4.13) -- (4.2,4.23);
+  \draw[post, ptp] \fp{0.72}{0.445} -- (4.28,1.42);
+  \draw[post, ptp] \fp{0.72}{0.445} .. controls \fp{0.725}{0.38} .. (2.8,-0.05);
+  \draw[post, ptp] \fp{0.72}{0.445} .. controls (1.0,1.35) .. (0.85,1.05);
+  \draw[pre, ptp] \fp{0.47}{0.545} -- \fp{0.555}{0.52} .. controls \fp{0.585}{0.515} .. \fp{0.62}{0.505} -- \fp{0.72}{0.445};
+  \node[foramen] at (1.85,2.22) {};
+  \node[foramen] at \fp{0.62}{0.505} {};
+  \node[gang, fill=ptp] at \fp{0.72}{0.445} {};}
 \begin{document}
 \begin{tikzpicture}
-  \node[opacity=0.6] at (0,0)
-    {\reflectbox{\includegraphics[width=120mm, trim=0 0 49.05 49.28, clip]{lynch-skull-brain-sagittal.pdf}}};
+  \skullart
 
   % Glands (Servier)
   \node[opacity=0.9] at \fp{0.545}{0.30} {\organ{30mm}{parotid}};
   \node[opacity=0.9] at \fp{0.665}{0.075} {\organ{11mm}{submandibular}};
   \node[opacity=0.9] at \fp{0.80}{0.135} {\organ{8mm}{sublingual}};
-  % Lacrimal gland (Servier lobulated gland), eye in section (Servier, mirrored so the cornea faces forward)
-  \node[rotate=-12, opacity=0.95] at (4.45,5.42) {\organ{5mm}{sublingual}};
-  \node at (3.65,4.05) {\reflectbox{\includegraphics[width=26mm]{servier-eye-section.pdf}}};
-  % Mucous glands in the nasal mucosa and palate
-  \foreach \x/\y/\r in {4.55/2.45/150, 4.85/2.15/170, 4.6/1.85/200} \pic[rotate=\r] at (\x,\y) {acini};
+  \orbitart{1}
   \foreach \x/\y/\r in {2.95/-0.2/10, 3.35/-0.28/0, 3.75/-0.33/-10} \pic[rotate=\r] at (\x,\y) {acini};
-
-  % Brainstem levels
-  \node[font=\scriptsize\bfseries, text=cicmink!70, anchor=east] at \fp{0.40}{0.625} {Midbrain};
-  \node[font=\scriptsize\bfseries, text=cicmink!70, anchor=east] at \fp{0.37}{0.545} {Pons};
-  \node[font=\scriptsize\bfseries, text=cicmink!70, anchor=east] at \fp{0.38}{0.42} {Medulla};
 
   % Facial nerve trunk and lingual nerve (shared courses)
   \draw[other] \fp{0.555}{0.515} .. controls \fp{0.565}{0.47} and \fp{0.53}{0.44} .. \fp{0.505}{0.40};
   \draw[other] \fp{0.635}{0.47} .. controls \fp{0.64}{0.40} and \fp{0.655}{0.34} .. \fp{0.67}{0.32}
                .. controls \fp{0.69}{0.27} and \fp{0.70}{0.22} .. \fp{0.725}{0.19} -- \fp{0.80}{0.195};
-  \node[lab, anchor=west] at \fp{0.70}{0.30} {lingual n.\ (V3)};
 
   % ICA and sympathetics
   \draw[cicmgrey, line width=2.4pt, opacity=0.6] \fp{0.565}{0.0} .. controls \fp{0.585}{0.30} and \fp{0.58}{0.44} .. \fp{0.62}{0.505};
-  \node[lab, text=cicmink!70, anchor=west] at \fp{0.575}{0.03} {ICA};
   \node[ellipse, draw=cicmgrey, fill=cicmgrey!25, minimum width=3mm, minimum height=7mm, inner sep=0pt] (scg) at \fp{0.52}{0.07} {};
-  \node[lab, text=cicmink!70, anchor=east] at ([xshift=-1mm]scg.west) {superior\\cervical g.};
   \draw[thin, dashed, cicmgrey!80!black] (scg.north) .. controls \fp{0.56}{0.30} and \fp{0.565}{0.44} .. \fp{0.62}{0.505};
+  \node[lab, text=cicmink!70, rotate=82] at \fp{0.566}{0.12} {\h{sympathetic}};
 
-  % 1 Ciliary (sage)
-  \draw[pre, cil] \fp{0.45}{0.60} .. controls \fp{0.58}{0.665} and \fp{0.68}{0.63} .. \fp{0.735}{0.60} -- (2.45,4.25);
-  \node[lab, text=cil, rotate=-8] at \fp{0.60}{0.664} {oculomotor n.\ (CN III)};
-  \node[foramen] at \fp{0.735}{0.60} {};
-  \node[bone, anchor=south] at \fp{0.725}{0.612} {sup.\ orbital fissure};
-  % Short ciliary nerves around the globe to the ciliary muscle and sphincter pupillae
-  \draw[cil, line width=0.85pt] (2.45,4.25) .. controls (2.65,5.3) and (3.9,5.4) .. (4.3,4.95);
-  \draw[post, cil] (4.3,4.95) -- (4.47,4.68);
-  \draw[post, cil] (4.3,4.95) .. controls (4.62,4.82) .. (4.68,4.33);
-  \node[lab, text=cil, anchor=north] at (3.55,5.02) {short ciliary nn.};
-  \node[gang, fill=cil] at (2.45,4.25) {};
-  \node[lab, text=cil, anchor=north west] at (2.3,4.1) {\textbf{Ciliary g.}};
+  % Region shown enlarged in the inset
+  \draw[cicmgrey, thin, dashed, rounded corners=1mm] (-0.4,0.15) rectangle (5.15,4.5);
 
-  % Facial nerve to the genu (crimson and blue together)
-  \node[foramen] at \fp{0.512}{0.524} {};
-  \node[bone, anchor=south] at \fp{0.505}{0.535} {IAM};
+  % 1 Ciliary (sage): CN III through the superior orbital fissure to the ganglion (route in the inset)
+  \draw[pre, cil] \fp{0.45}{0.60} .. controls \fp{0.58}{0.665} and (0.8,4.3) .. (1.25,3.33)
+     .. controls (1.6,3.1) .. (2.1,3.0);
+  \shortciliary
+  \node[foramen] at (1.25,3.33) {};
+  \node[lab, text=cil, rotate=-8] at \fp{0.60}{0.664} {\h{oculomotor n.\ (CN III)}};
+  \node[gang, fill=cil] at (2.1,3.0) {};
+  \node[lab, text=cil, anchor=north west] at (2.12,2.84) {\h{\textbf{Ciliary g.}}};
 
   % 2 Pterygopalatine (crimson)
-  \draw[pre, ptp] \fp{0.47}{0.545} -- \fp{0.555}{0.52} .. controls \fp{0.585}{0.515} .. \fp{0.62}{0.505} -- \fp{0.72}{0.445};
-  \node[lab, text=ptp, anchor=south, rotate=-6] at \fp{0.574}{0.522} {greater petrosal};
-  \node[lab, text=ptp, anchor=south, rotate=-29] at \fp{0.685}{0.477} {Vidian n.};
-  \node[foramen] at \fp{0.62}{0.505} {};
-  \node[gang, fill=ptp] at \fp{0.72}{0.445} {};
-  \node[lab, text=ptp, anchor=north west] at \fp{0.74}{0.44} {\textbf{Pterygopalatine g.}};
-  \draw[post, ptp] \fp{0.72}{0.445} .. controls (2.3,2.3) and (2.05,3.3) .. (2.15,4.0)
-     .. controls (2.3,5.3) and (3.2,5.65) .. (4.02,5.47);
-  \node[lab, text=ptp, anchor=east] at (1.8,3.6) {zygomatic $\to$\\lacrimal n.};
-  \draw[post, ptp] \fp{0.72}{0.445} -- (4.4,2.2);
-  \node[lab, text=ptp, anchor=south] at \fp{0.85}{0.475} {nasal};
-  \draw[post, ptp] \fp{0.72}{0.445} .. controls \fp{0.725}{0.38} .. (2.8,-0.05);
-  \node[lab, text=ptp, anchor=west] at \fp{0.76}{0.365} {palatine};
+  \ptpbranches
+  \node[foramen] at \fp{0.512}{0.524} {};
+  \node[lab, text=ptp, anchor=south, rotate=-6] at \fp{0.574}{0.522} {\h{greater petrosal}};
+  \node[lab, text=ptp, rotate=-31] at (0.55,2.03) {\h{Vidian n.}};
+  \node[lab, text=ptp, anchor=north west] at \fp{0.74}{0.44} {\h{\textbf{Pterygopalatine g.}}};
+  \node[lab, text=ptp, anchor=north] at (0.85,0.65) {\h{nasopharyngeal}\\\h{glands}};
 
   % 4 Submandibular (blue)
   \draw[pre, smd] \fp{0.47}{0.532} -- \fp{0.552}{0.508} .. controls \fp{0.558}{0.47} and \fp{0.54}{0.45} .. \fp{0.53}{0.43}
      .. controls \fp{0.58}{0.40} and \fp{0.63}{0.36} .. \fp{0.668}{0.33}
      .. controls \fp{0.685}{0.28} and \fp{0.70}{0.22} .. \fp{0.725}{0.195};
-  \node[lab, text=smd, rotate=-30] at \fp{0.60}{0.383} {chorda tympani};
+  \node[lab, text=smd, rotate=-30] at \fp{0.60}{0.383} {\h{chorda tympani}};
   \node[gang, fill=smd] at \fp{0.725}{0.19} {};
-  \node[lab, text=smd, anchor=south west] at \fp{0.735}{0.215} {\textbf{Submandibular g.}};
+  \node[lab, text=smd, anchor=south west] at \fp{0.735}{0.215} {\h{\textbf{Submandibular g.}}};
   \draw[post, smd] \fp{0.725}{0.19} -- \fp{0.68}{0.105};
   \draw[post, smd] \fp{0.725}{0.19} -- \fp{0.775}{0.15};
 
@@ -113,40 +124,35 @@
      .. controls \fp{0.51}{0.43} and \fp{0.53}{0.47} .. \fp{0.555}{0.48}
      .. controls \fp{0.59}{0.485} .. \fp{0.635}{0.47} -- \fp{0.635}{0.43};
   \node[foramen] at \fp{0.475}{0.395} {};
-  \node[bone, anchor=north] at \fp{0.48}{0.383} {jugular\\foramen};
-      \node[lab, text=oti, anchor=north east] at \fp{0.442}{0.405} {CN IX};
-  \node[lab, text=oti, anchor=east] at \fp{0.505}{0.445} {tympanic n.};
-  \node[lab, text=oti, anchor=north] at \fp{0.59}{0.474} {lesser petrosal};
+  \node[lab, text=oti, anchor=north east] at \fp{0.442}{0.405} {\h{CN IX}};
+  \node[lab, text=oti, anchor=east] at \fp{0.505}{0.445} {\h{tympanic n.}};
+  \node[lab, text=oti, anchor=south] at \fp{0.59}{0.487} {\h{lesser petrosal}};
   \node[foramen] at \fp{0.635}{0.47} {};
+  \node[bone, anchor=north east] at \fp{0.643}{0.465} {\h{foramen ovale}};
   \node[gang, fill=oti] at \fp{0.635}{0.425} {};
-  \node[lab, text=oti, anchor=west] at \fp{0.645}{0.42} {\textbf{Otic g.}};
+  \node[lab, text=oti, anchor=west] at \fp{0.645}{0.42} {\h{\textbf{Otic g.}}};
   \draw[post, oti] \fp{0.635}{0.425} .. controls \fp{0.60}{0.43} and \fp{0.57}{0.40} .. \fp{0.55}{0.335};
-  \node[lab, text=oti, anchor=north west] at \fp{0.558}{0.345} {auriculotemporal};
-
-  % Foramina labels for lacerum and ovale
-  \node[bone, anchor=south west] at \fp{0.623}{0.51} {foramen lacerum};
-  \node[bone, anchor=north west] at \fp{0.642}{0.468} {foramen ovale};
-  \node[lab, text=cicmink!70, rotate=82] at \fp{0.568}{0.20} {sympathetic $\to$ deep petrosal};
+  \node[lab, text=oti, anchor=north west] at \fp{0.558}{0.345} {\h{auriculotemporal}};
 
   % Nuclei
   \node[nucleus, fill=cil] at \fp{0.45}{0.60} {};
   \node[nucleus, fill=ptp] at \fp{0.47}{0.545} {};
   \node[nucleus, fill=smd] at \fp{0.47}{0.532} {};
   \node[nucleus, fill=oti] at \fp{0.43}{0.42} {};
-  \node[lab, text=cil, anchor=east, font=\scriptsize\bfseries] at \fp{0.442}{0.60} {EW};
-  \node[lab, anchor=east, font=\scriptsize\bfseries] at \fp{0.462}{0.538} {SSN};
-  \node[lab, text=oti, anchor=east, font=\scriptsize\bfseries] at \fp{0.422}{0.43} {ISN};
+  \node[lab, text=cil, anchor=east, font=\scriptsize\bfseries] at \fp{0.442}{0.60} {\h{EW}};
+  \node[lab, anchor=east, font=\scriptsize\bfseries] at \fp{0.462}{0.538} {\h{SSN}};
+  \node[lab, text=oti, anchor=east, font=\scriptsize\bfseries] at \fp{0.422}{0.43} {\h{ISN}};
 
   % Gland labels
-  \node[lab, anchor=north] at \fp{0.545}{0.215} {Parotid};
-  \node[lab, anchor=north] at \fp{0.665}{0.04} {Submandibular};
-  \node[lab, anchor=north west] at \fp{0.79}{0.11} {Sublingual};
+  \node[lab, anchor=north] at \fp{0.545}{0.215} {\h{Parotid}};
+  \node[lab, anchor=north] at \fp{0.665}{0.04} {\h{Submandibular}};
+  \node[lab, anchor=north west] at \fp{0.79}{0.11} {\h{Sublingual}};
 
   % Targets in the right margin
-  \draw[leader] (4.95,5.5) -- (6.08,5.5) node[target] {Lacrimal gland};
-  \draw[leader] (4.5,4.62) -- (6.08,4.85) node[target] {Ciliary muscle};
-  \draw[leader] (4.72,4.25) -- (6.08,4.15) node[target] {Sphincter pupillae};
-  \draw[leader] (5.0,2.15) -- (6.08,2.24) node[target] {Nasal and\\nasopharyngeal glands};
+  \draw[leader] (5.05,4.3) -- (6.08,4.55) node[target] {Lacrimal gland};
+  \draw[leader] (4.66,3.72) -- (6.08,3.9) node[target] {Ciliary muscle};
+  \draw[leader] (4.85,3.38) -- (6.08,3.25) node[target] {Sphincter pupillae};
+  \draw[leader] (4.95,1.5) -- (6.08,1.9) node[target] {Nasal glands};
   \draw[leader] (3.95,-0.38) -- (6.08,0.34) node[target] {Palatal glands};
 
   % Key
@@ -162,7 +168,67 @@
     {\tikz\node[foramen]{};}\, foramen\\[3pt]
     EW: Edinger--Westphal n.\\
     SSN, ISN: superior and\\
-    \quad inferior salivatory n.\\
-    IAM: int.\ acoustic meatus};
+    \quad inferior salivatory n.};
+
+  % Inset: the dashed region enlarged, with the orbital and pterygopalatine detail
+  \begin{scope}[shift={(-5.38,-13.875)}, scale=1.55]
+    \begin{scope}
+      \clip[rounded corners=1mm] (-0.4,0.15) rectangle (5.15,4.5);
+      \skullart
+      \orbitart{1.55}
+      % Inferior oblique: a strap from the front of the orbital floor curving back under the globe,
+      % narrowing to its insertion on the back of the globe, with a few fibre lines
+      \filldraw[fill=cicmaccent!45, draw=cicmaccent!70!black, line width=0.3pt]
+        ($(3.96,3.15)+(-40:1.12)$) arc[start angle=-40, end angle=-126, radius=1.12]
+        -- ($(3.96,3.15)+(-136:0.92)$) -- ($(3.96,3.15)+(-126:0.96)$)
+        arc[start angle=-126, end angle=-46, radius=0.96] -- cycle;
+      \foreach \rr in {1.0, 1.04, 1.08}
+        \draw[cicmaccent!70!black, line width=0.2pt, opacity=0.7]
+          ($(3.96,3.15)+(-44:\rr)$) arc[start angle=-44, end angle=-122, radius=\rr];
+      \coordinate (io) at ($(3.96,3.15)+(-100:1.12)$);
+      % CN III splits after the fissure: superior division to superior rectus and levator,
+      % inferior division whose branch to inferior oblique carries the parasympathetic root
+      \draw[other] (1.25,3.36) .. controls (2.0,3.72) .. (3.05,3.85);
+      \draw[other] (1.25,3.3) .. controls (1.3,2.85) .. (1.6,2.65) .. controls (1.85,1.95) .. (2.6,1.9) -- (3.2,1.9) .. controls (3.6,1.92) .. (io);
+      \draw[pre, cil] \fp{0.45}{0.60} .. controls \fp{0.58}{0.665} and (0.8,4.3) .. (1.25,3.33)
+         .. controls (1.3,2.85) .. (1.6,2.65) .. controls (1.68,2.45) .. (1.74,2.36) -- (2.1,3.0);
+      \shortciliary
+      % V2 through foramen rotundum to the inferior orbital fissure; lacrimal n. (V1) to the gland
+      \draw[other] (0.55,2.45) .. controls (1.2,2.4) .. (1.85,2.22) -- (2.25,2.18);
+      \draw[other] \fp{0.72}{0.445} -- (1.22,2.39);
+      \draw[other] (2.75,3.98) .. controls (3.0,4.05) .. (3.4,4.1) -- (4.2,4.2);
+      \ptpbranches
+      \node[foramen] at (1.25,3.33) {};
+      \node[foramen] at (0.55,2.45) {};
+      \node[gang, fill=cil] at (2.1,3.0) {};
+
+      \node[lab, text=cil, rotate=-35] at (0.6,3.98) {\h{CN III}};
+      \node[bone, anchor=east] at (1.15,3.33) {\h{superior orbital}\\\h{fissure}};
+      \node[lab, text=cicmink!75, anchor=south, rotate=12] at (2.2,3.7) {\h{superior division}};
+      \node[lab, text=cil, anchor=east] at (1.28,2.9) {\h{inferior division}};
+      \node[lab, text=cicmink!75, anchor=north] at (2.7,1.87) {\h{n.\ to inferior oblique}};
+      \node[lab, text=cicmink!85] at (1.62,3.04) {\h{optic n.}};
+      \node[lab, text=cil, anchor=north west] at (3.6,3.97) {\h{short}\\\h{ciliary nn.}};
+      \node[lab, text=cil, anchor=north west] at (2.12,2.84) {\h{\textbf{Ciliary g.}}};
+      \node[bone, anchor=north] at (0.55,2.38) {\h{foramen rotundum}};
+      \node[lab, text=cicmink!75, anchor=south] at (1.45,2.4) {\h{V2}};
+      \node[bone, anchor=north west] at (1.9,2.17) {\h{inf.\ orbital fissure}};
+      \node[lab, text=cicmink!75, anchor=south, rotate=6] at (3.05,4.06) {\h{lacrimal n.\ (V1)}};
+      \node[lab, text=ptp, rotate=90] at (3.4,3.12) {\h{zygomatic n.}};
+      \node[lab, text=ptp, rotate=-31] at (0.72,1.93) {\h{Vidian n.}};
+      \node[lab, text=ptp, anchor=north west] at \fp{0.74}{0.44} {\h{\textbf{Pterygopalatine g.}}};
+      \node[lab, text=ptp, anchor=south, rotate=-2] at (3.95,1.49) {\h{nasal}};
+      \node[lab, text=ptp, anchor=north] at (0.85,0.65) {\h{nasopharyngeal}\\\h{glands}};
+    \end{scope}
+    \draw[cicmgrey, thin, rounded corners=1mm] (-0.4,0.15) rectangle (5.15,4.5);
+    \node[anchor=south west, font=\scriptsize\bfseries, text=cicmink!80, inner sep=1pt] at (-0.4,4.55)
+      {Orbit and pterygopalatine fossa, enlarged};
+    % Targets to the right of the inset
+    \draw[leader] (5.05,4.3) -- (5.45,4.3) node[target] {Lacrimal gland};
+    \draw[leader] (4.66,3.72) -- (5.45,3.7) node[target] {Ciliary muscle};
+    \draw[leader] (4.85,3.38) -- (5.45,3.25) node[target] {Sphincter pupillae};
+    \draw[leader] ($(3.96,3.15)+(-60:1.08)$) -- (5.45,2.25) node[target] {Inferior oblique};
+    \draw[leader] (4.95,1.5) -- (5.45,1.55) node[target] {Nasal glands};
+  \end{scope}
 \end{tikzpicture}
 \end{document}
