@@ -8,11 +8,10 @@ modified: 2026-12-04T10:35:15.627Z
 # Welcome to FineNotes
 
 <!--goodobsidian-text-->
-### Page 8
-<!--goodobsidian-page p8 1uk2qc5 device-->
-<!--goodobsidian-meta t=jfktul-->
-cucceed
-reece
+### Page 3
+<!--goodobsidian-page p3 ivkx7w device-->
+<!--goodobsidian-meta t=1mbv8c8-->
+Sabiqul Hoque
 
 ### Page 12
 <!--goodobsidian-page p12 1n9m27r device-->
