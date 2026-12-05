@@ -1,0 +1,43 @@
+% Scalpel-finger-bougie front of neck access: anterior larynx with the cricothyroid
+% membrane marked, and the ACI ECI checklist's Plan D sequence beside it.
+% Art: anterior larynx, Servier Medical Art (smart.servier.com) ENT kit, slide 10,
+% "Group 3", CC BY 4.0 (art/servier-larynx-anterior.pdf)
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}[
+    lab/.style   = {font=\footnotesize, anchor=east, align=right, inner sep=1pt, text=cicmink},
+    lead/.style  = {thin, cicmgrey},
+    badge/.style = {circle, inner sep=0pt, minimum size=5.6mm, font=\footnotesize\bfseries, text=white},
+    stop/.style  = {font=\footnotesize, anchor=west, text width=6.4cm, align=left, inner sep=1pt,
+                    execute at begin node={\raggedright\hyphenpenalty=10000\relax}},
+  ]
+  % art is 7 cm tall, ~3.62 cm wide, centred at the origin:
+  % a fraction (fx, fy) sits at ((fx-0.5)*3.62, (fy-0.5)*7)
+  \node[inner sep=0pt] (lx) at (0,0) {\includegraphics[height=7cm]{servier-larynx-anterior.pdf}};
+
+  % ---------- labels ----------
+  \draw[lead] (-0.9,2.6)  -- (-2.3,2.6)  node[lab, anchor=east] {Hyoid};
+  \draw[lead] (-1.2,0.4)  -- (-2.3,0.4)  node[lab] {Thyroid\\cartilage};
+  \draw[lead, cicmaccent] (-0.55,-0.83) -- (-2.3,-0.83) node[lab, text=cicmaccent] {\textbf{Cricothyroid}\\\textbf{membrane}};
+  \draw[lead] (-0.65,-1.35) -- (-2.3,-1.75) node[lab] {Cricoid\\cartilage};
+  \draw[lead] (-0.5,-2.7) -- (-2.3,-2.7)  node[lab] {Trachea};
+
+  % incision through the membrane
+  \draw[cicmaccent, line width=2.2pt, line cap=round] (-0.5,-0.83) -- (0.5,-0.83);
+
+  % ---------- steps ----------
+  \def\sx{2.6}
+  \draw[thin, cicmgrey] (\sx,2.1) -- (\sx,-2.1);
+  \foreach \i/\y/\col/\txt in {
+      1/2.4/cicmblue/{\textbf{Identify} the cricothyroid membrane with the non-dominant hand},
+      2/1.2/cicmaccent/{\textbf{Scalpel} through the membrane},
+      3/0.0/cicmaccent/{\textbf{Finger} into the incision},
+      4/-1.2/cicmaccent/{\textbf{Bougie} into the trachea},
+      5/-2.4/cicmink/{\textbf{6.0 ETT} over the bougie, then confirm with ETCO$_2$}}{
+    \node[badge, fill=\col] at (\sx,\y) {\i};
+    \node[stop] at (\sx+0.4,\y) {\txt};
+  }
+  \node[font=\footnotesize, text=cicmgrey, anchor=west] at (\sx+0.4,-3.3) {Child under 8: needle cricothyroidotomy instead};
+\end{tikzpicture}
+\end{document}

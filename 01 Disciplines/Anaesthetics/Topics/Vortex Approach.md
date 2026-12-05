@@ -1,0 +1,98 @@
+---
+Rotations:
+  - "[[Intensive Care Unit]]"
+  - "[[Anaesthetics]]"
+  - "[[Emergency Medicine]]"
+date: 2026-12-05
+---
+# Overview
+- Cognitive aid for any emergency airway, by Nicholas Chrimes and Peter Fritz; ANZCA lists it as an educational resource for its CICO module
+- Three upper airway lifelines, attempted in any order:
+	- Facemask ventilation
+	- Supraglottic airway (SGA)
+	- Endotracheal tube (ETT)
+- Same three pathways as ANZCA PG61(A), which also notes clinicians often move between them out of sequence
+- Also see [[Pre-Intubation Checklist]] and [[Intubation]]
+
+![[airway-lifelines-escalation.svg|Three upper airway lifelines, each given one best effort; escalation follows the number of lifelines that have failed, not the SpO₂]] ^fig-airway-lifelines-escalation
+
+> [!cloze]
+> The three upper airway lifelines are ==facemask ventilation==, ==supraglottic airway== and ==endotracheal tube==
+
+# Best Effort
+- Up to three attempts at a lifeline, plus one more only if a gamechanger is expected to make a profound difference without prolonging hypoxia
+- Must include full muscle relaxation
+- What counts as one attempt:
+	- ETT: insertion and removal of the laryngoscope
+	- SGA: insertion and removal of the device
+	- Facemask: applying and removing the mask with positive pressure in between
+- Once a best effort fails, no further attempts at that lifeline
+- Optimisation categories for each lifeline: *to fill in from vortexapproach.org/lifelines*
+- PG61 failure criteria for each pathway:
+	- Facemask: failed despite two-handed two-person technique, OPA and/or NPA, and inspecting the oropharynx for foreign bodies
+	- SGA: two attempts with different sizes or types[^1]
+	- ETT: three optimised attempts, or fewer if further attempts would compromise the other two
+
+> [!card]- What is a best effort at an airway lifeline in the Vortex?
+> Up to three attempts with full muscle relaxation, plus one more only for a gamechanger; then no further attempts at that lifeline
+
+# Green Zone
+- Entered when alveolar oxygen delivery is confirmed by sustained ETCO₂; SpO₂ is a surrogate only when ETCO₂ can't be measured
+- Once there: optimise, strategise (keep the current airway, convert it, or replace it) and mobilise help
+- Waking the patient is only an option from the green zone, not while in the funnel
+
+> [!card]- How is entry to the Vortex green zone confirmed?
+> Sustained ETCO₂ showing alveolar oxygen delivery; SpO₂ only as a surrogate when ETCO₂ can't be measured
+
+# Escalation
+- One lifeline failed: call for help and consider waking the patient
+- Two lifelines failed: brief the team and prepare for front of neck access
+- Three lifelines failed: declare "CICO" aloud and start front of neck access
+	- Trigger is the failed best efforts, not a number on the oximeter
+	- PG61: upgrade concern at any point if SpO₂ falls below 90%
+
+> [!card]- What triggers front of neck access in a failed airway?
+> Failed best efforts at all three lifelines (facemask, SGA, ETT) without confirmed oxygen delivery, whatever the SpO₂; declare "CICO" aloud
+
+> [!cloze]
+> After one lifeline fails, ==call for help==; after two, ==prepare for front of neck access==; after three, ==declare CICO==
+
+# Front of Neck Access
+- Scalpel–finger–bougie–6.0 ETT through the cricothyroid membrane, identified with the non-dominant hand
+- Needle cricothyroidotomy in children under 8
+
+![[front-of-neck-access.svg|Scalpel–finger–bougie front of neck access through the cricothyroid membrane. Larynx adapted from Servier Medical Art, CC BY 4.0]] ^fig-front-of-neck-access
+
+> [!card]- What are the steps of scalpel front of neck access?
+> Identify the cricothyroid membrane with the non-dominant hand → scalpel through it → finger → bougie → 6.0 ETT over the bougie
+
+# Plans A–D
+- How the NSW and local checklists line up with the Vortex:
+	- Plan A: intubation, with 30-second drills between attempts (external laryngeal manipulation, reposition, lift the head, insert blade deeper to lift the epiglottis)
+		- ACI: re-oxygenate for 2–3 min before the next attempt, change device (video laryngoscope, or hyperangulated blade with pre-formed bougie), abandon if > 2 attempts and SpO₂ < 93%
+	- Plan B: second-generation SGA, size 4 or 5 in adults
+	- Plan C: two-person bag-mask ventilation with OPA and two NPAs
+	- Plan D: CICO and front of neck access
+# STC Failed Airway Algorithm
+- EMCrit remix of the Shock Trauma Center algorithm; a sequence for the intubator that sits inside the ETT lifeline
+	1. Laryngoscopy 1: standard-geometry video laryngoscope and bougie
+	2. Laryngoscopy 2: fix why the first failed; hyperangulated blade if the view was the problem, same technique if it was positioning or soiling
+	3. Laryngoscopy 3: most experienced operator only
+	4. SGA; if oxygenating, intubate through it or make further attempts
+	5. Surgical airway if the SGA fails
+	- At any point, if SpO₂ falls to 93%: facemask with OPA or SGA
+- Differences from the Vortex:
+	- Goes from failed SGA to surgical airway without a best effort at facemask ventilation
+	- Uses an SpO₂ number rather than ETCO₂ to trigger rescue
+- Bougie-first is weaker in critically ill patients than the algorithm implies[^2]
+# Sources
+- [The Vortex Approach](https://www.vortexapproach.org/) Accessed 05/12/2026
+- [ANZCA PG61(A) Guideline for the management of evolving airway obstruction: transition to the Can't Intubate Can't Oxygenate airway emergency 2017](https://www.anzca.edu.au/getContentAsset/52988fd7-b32d-4757-94c5-fa3e3dc373f6/80feb437-d24d-46b8-a858-4a2a28b9b970/PG61(A)-CICO-2017.pdf) Accessed 05/12/2026 Found via Heidi Evidence
+- [ACI ECI Airway Checklist](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/621661/ACI-ECI-Airway-checklist.pdf) Accessed 05/12/2026
+- [Weingart S. The EMCrit Failed Airway Algorithm (ResusX 2019)](https://www.youtube.com/watch?v=LjU3zxg2rn0) Accessed 05/12/2026
+- [Driver BE et al. Bougie vs ETT and stylet on first-attempt success among patients with difficult airways (BEAM). JAMA 2018](https://doi.org/10.1001/jama.2018.6496) Accessed 05/12/2026 Found via Heidi Evidence
+- [Driver BE et al. Bougie vs ETT with stylet among critically ill patients (BOUGIE). JAMA 2021](https://doi.org/10.1001/jama.2021.22002) Accessed 05/12/2026
+- [Prekker ME et al. Video versus Direct Laryngoscopy for Tracheal Intubation of Critically Ill Adults (DEVICE). NEJM 2023](https://doi.org/10.1056/NEJMoa2301601) Accessed 05/12/2026 Found via Heidi Evidence
+
+[^1]: The Vortex allows up to three SGA attempts
+[^2]: BEAM (single US ED, Macintosh blade) found 96% vs 82% first-attempt success with a bougie in patients with at least one difficult airway feature; BOUGIE (1,102 critically ill adults across EDs and ICUs) found no difference, 80.4% vs 83.0%. Video beats direct laryngoscopy for first-attempt success (DEVICE, 85.1% vs 70.8%)
