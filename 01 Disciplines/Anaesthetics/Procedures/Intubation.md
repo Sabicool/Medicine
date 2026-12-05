@@ -17,6 +17,8 @@ date: 2026-12-05
 - B – VAP, VILI, barotraumas, oxygen toxicity, patient ventilator asynchrony  
 - C – decreased RV preload and increased RV afterload, decreased splanchnic blood flow, increased ICP, fluid retention due to decreased Q, decreased renal blood flow  
 - D – neuropsychiatric complications, insomnia, pain, weakness, PTSD
+# Overview
+![[intubation-timeline.svg|Timeline of intubation. Assessment, optimisation, planning and the checklist come before positioning and pre-oxygenation; apnoeic oxygenation runs from induction until the tube is confirmed, and hypotension is expected from induction onwards. Plans A–D follow the Difficult Airway Society sequence]] ^fig-intubation-timeline
 # Equipment
 - Working suction system
 - Bag valve mask and oxygen source already attached
