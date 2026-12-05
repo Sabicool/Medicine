@@ -1,19 +1,30 @@
 ---
-date: 2026-11-11
+date: 2026-12-05
 Rotations:
   - "[[02 Rotations/Anaesthetics|Anaesthetics]]"
   - "[[02 Rotations/Intensive Care Unit|Intensive Care Unit]]"
+aliases:
+  - Paralytic Agents
 tags:
   - cards
 ---
-# Non-Depolarising
-- Competitive antagonists at nicotinic receptors at the neuromuscular junction, binding the α subunits
-- Aminosteroids: rocuronium, vecuronium
-- Benzylisoquinoliniums: atracurium, cisatracurium, mivacurium
-	- Atracurium and cisatracurium undergo Hofmann elimination, so offset doesn't depend on renal or hepatic function
-	- Mivacurium is broken down by plasma cholinesterase
-- Doses: [gap]
-- Reversal: neostigmine with glycopyrrolate (see [[Acetylcholinesterase Inhibitor]]), or sugammadex, which encapsulates rocuronium and vecuronium
+# Overview
+- Non-depolarising drugs are competitive antagonists at nicotinic receptors at the neuromuscular junction, binding the α subunits
+	- Aminosteroids: rocuronium, vecuronium, pancuronium
+	- Benzylisoquinoliniums: atracurium, cisatracurium, mivacurium
+- Suxamethonium is the only depolarising drug
+- Doses are typically based on lean body weight
+- Non-depolarising blockade is reversed by neostigmine with glycopyrrolate (see [[Acetylcholinesterase Inhibitor]]), or by [[Sugammadex]] for rocuronium and vecuronium
+
+| Drug          | Onset      | Duration | Elimination           | Key feature                               |
+| ------------- | ---------- | -------- | --------------------- | ----------------------------------------- |
+| Suxamethonium | Very rapid | Short    | Plasma cholinesterase | Depolarising; fasciculations, ↑ K⁺        |
+| Rocuronium    | [gap]      | [gap]    | [gap]                 | Reversed by sugammadex                    |
+| Vecuronium    | [gap]      | [gap]    | [gap]                 | Reversed by sugammadex                    |
+| Pancuronium   | [gap]      | [gap]    | [gap]                 | [gap]                                     |
+| Atracurium    | [gap]      | [gap]    | Hofmann elimination   | Independent of renal and hepatic function |
+| Cisatracurium | [gap]      | [gap]    | Hofmann elimination   | Independent of renal and hepatic function |
+| Mivacurium    | [gap]      | [gap]    | Plasma cholinesterase | [gap]                                     |
 
 > [!card]- How do non-depolarising muscle relaxants work?
 > Competitive antagonism of ACh at the nicotinic receptor of the neuromuscular junction, binding the α subunits.
@@ -25,20 +36,200 @@ tags:
 > Sugammadex reverses ==rocuronium and vecuronium== by encapsulating them.
 
 # Suxamethonium
-- Depolarising, very rapid onset
+## Doses
+| Context | Dose  | Notes |
+| ------- | ----- | ----- |
+| RSI     | [gap] |       |
+
+- **Weight basis:** [gap]
+- **Adjust in:** [gap]
+- **Monitor:** [gap]
+
+## Mechanism
+- Depolarising agonist at the nicotinic receptor
 - Chaotic depolarisation causes fasciculations (used as the intubation endpoint), then flaccid paralysis
-- Short-acting as plasma cholinesterase breaks it down, so prolonged in cholinesterase deficiency
-- Raises K⁺, which is dangerous in burns, denervation and prolonged immobility
-- Malignant hyperthermia trigger
-- Bradycardia, especially with a repeat dose
 
 > [!cloze]
 > Suxamethonium causes ==fasciculations== before flaccid paralysis, which is used as the endpoint for intubation.
+
+## Presentation
+- [gap]
+
+## Kinetics
+- **A:** very rapid onset
+- **D:** [gap]
+- **M:** broken down by plasma cholinesterase
+- **E:** short-acting, but prolonged in cholinesterase deficiency
+
+## Effects
+- **CVS:** ↓ HR, especially with a repeat dose
+- **Other:** ↑ K⁺
+
+## Adverse
+- Hyperkalaemia, dangerous in burns, denervation and prolonged immobility
+- Malignant hyperthermia trigger
+- Prolonged paralysis in plasma cholinesterase deficiency
 
 > [!card]- When is suxamethonium dangerous?
 > - Hyperkalaemia risk: burns, denervation, prolonged immobility
 > - Malignant hyperthermia susceptibility
 > - Plasma cholinesterase deficiency (prolonged paralysis)
+
+## Reversal
+- [gap]
+
+# Rocuronium
+## Doses
+| Context             | Dose  | Notes |
+| ------------------- | ----- | ----- |
+| RSI                 | [gap] |       |
+| Standard intubation | [gap] |       |
+| Maintenance         | [gap] |       |
+
+- **Weight basis:** [gap]
+- **Adjust in:** [gap]
+- **Monitor:** [gap]
+
+## Mechanism
+- Aminosteroid non-depolarising blocker
+- Same as the class except: [gap]
+
+## Presentation
+- [gap]
+
+## Kinetics
+- **A:** [gap]
+- **D:** [gap]
+- **M:** [gap]
+- **E:** [gap]
+
+## Effects
+- [gap]
+
+## Adverse
+- [gap]
+
+## Reversal
+- [[Sugammadex]], which encapsulates it
+- Neostigmine with glycopyrrolate
+
+# Vecuronium
+## Doses
+| Context | Dose  | Notes |
+| ------- | ----- | ----- |
+| [gap]   | [gap] |       |
+
+- **Weight basis:** [gap]
+- **Adjust in:** [gap]
+
+## Mechanism
+- Aminosteroid non-depolarising blocker
+- Same as the class except: [gap]
+
+## Kinetics
+- **A:** [gap]
+- **D:** [gap]
+- **M:** [gap]
+- **E:** [gap]
+
+## Effects
+- [gap]
+
+## Adverse
+- [gap]
+
+## Reversal
+- [[Sugammadex]], which encapsulates it
+- Neostigmine with glycopyrrolate
+
+# Pancuronium
+## Doses
+| Context | Dose  | Notes |
+| ------- | ----- | ----- |
+| [gap]   | [gap] |       |
+
+## Mechanism
+- Aminosteroid non-depolarising blocker
+- Same as the class except: [gap]
+
+## Kinetics
+- **A:** [gap]
+- **D:** [gap]
+- **M:** [gap]
+- **E:** [gap]
+
+## Effects
+- [gap]
+
+## Adverse
+- [gap]
+
+## Reversal
+- Neostigmine with glycopyrrolate
+
+# Atracurium
+## Doses
+| Context | Dose  | Notes |
+| ------- | ----- | ----- |
+| [gap]   | [gap] |       |
+
+- **Weight basis:** [gap]
+
+## Mechanism
+- Benzylisoquinolinium non-depolarising blocker
+- Same as the class except: [gap]
+
+## Kinetics
+- **A:** [gap]
+- **D:** [gap]
+- **M:** Hofmann elimination, so offset doesn't depend on renal or hepatic function
+- **E:** [gap]
+
+## Effects
+- [gap]
+
+## Adverse
+- [gap]
+
+## Reversal
+- Neostigmine with glycopyrrolate
+
+# Cisatracurium
+## Doses
+| Context      | Dose  | Notes |
+| ------------ | ----- | ----- |
+| Intubation   | [gap] |       |
+| ICU infusion | [gap] |       |
+
+- **Weight basis:** [gap]
+- **Adjust in:** not needed for renal or hepatic failure
+- **Monitor:** [gap]
+
+## Mechanism
+- Benzylisoquinolinium non-depolarising blocker
+- Same as the class except: [gap]
+
+## Presentation
+- [gap]
+
+## Kinetics
+- **A:** [gap]
+- **D:** [gap]
+- **M:** Hofmann elimination, so offset doesn't depend on renal or hepatic function
+- **E:** [gap]
+
+## Effects
+- [gap]
+
+## Adverse
+- [gap]
+
+## Reversal
+- Neostigmine with glycopyrrolate
+
+# Mivacurium
+- Benzylisoquinolinium non-depolarising blocker
+- Broken down by plasma cholinesterase
 
 # Sources
 - [Anaesthetic Drugs in 10 minutes! (ALL of them!) [Pharmacology] - YouTube](https://www.youtube.com/watch?v=-UD0y4jdKuc)
