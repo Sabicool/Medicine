@@ -1,0 +1,58 @@
+% Laryngoscope blade placement: curved (Macintosh) blade with its tip in the
+% vallecula, straight (Miller) blade with its tip beneath the epiglottis. Each
+% row is the operator's view beside the side view with its close-up of the tip.
+% Art: World Health Organization / Open Critical Care, 2023, "Intubation
+% Macintosh/Miller Blade Sagittal View" and "POV" (opencriticalcare.org image
+% library), CC BY-NC-SA 3.0 IGO; the vector .ai files rewritten as
+% art/who-laryngoscopy-*.pdf. This figure is therefore CC BY-NC-SA 3.0 IGO.
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}[
+    tag/.style    = {font=\footnotesize, align=left, anchor=west, inner sep=1pt, text width=2.6cm},
+    leader/.style = {thin, cicmink},
+    pin/.style    = {circle, fill=cicmink, inner sep=0.6pt},
+    title/.style  = {font=\small, anchor=south west, inner sep=0pt},
+    sub/.style    = {font=\footnotesize, text=cicmgrey, anchor=south, inner sep=0pt},
+  ]
+  % Side view: page points (from the top) of the WHO art; 7.6 cm per 545 pt.
+  \def\s{0.013945}
+  \newcommand\side[2]{% #1 file, #2 top y
+    \node[anchor=north west, inner sep=0] at (4.0,#2)
+      {\includegraphics[width=7.6cm, trim=140 262 107 32, clip]{#1}};}
+  \newcommand\view[2]{%
+    \node[anchor=north west, inner sep=0] at (0,#2)
+      {\includegraphics[width=3.6cm, trim=240 337 237 295, clip]{#1}};}
+
+  % ---------- Curved ----------
+  \node[title] at (0,0.25) {Curved (Macintosh)};
+  \view{who-laryngoscopy-mac-view.pdf}{0}
+  \side{who-laryngoscopy-mac-sagittal.pdf}{0}
+  \begin{scope}[shift={(4.0cm-140*\s cm, 32*\s cm)}, x=\s cm, y=-\s cm]
+    \node[pin] (t) at (623,121) {};
+    \node[tag] (lt) at (694,72) {Tip in the vallecula};
+    \draw[leader] (t) -- (lt.west);
+    \node[pin] (e) at (664,108) {};
+    \node[tag] (le) at (694,150) {Epiglottis, lifted indirectly};
+    \draw[leader] (e) -- (le.west);
+  \end{scope}
+
+  % ---------- Straight ----------
+  \def\rowtwo{-5.25}
+  \node[title] at (0,\rowtwo+0.25) {Straight (Miller)};
+  \view{who-laryngoscopy-miller-view.pdf}{\rowtwo}
+  \side{who-laryngoscopy-miller-sagittal.pdf}{\rowtwo}
+  \begin{scope}[shift={(4.0cm-140*\s cm, \rowtwo cm+32*\s cm)}, x=\s cm, y=-\s cm]
+    \node[pin] (t) at (649,131) {};
+    \node[tag] (lt) at (694,160) {Tip beneath the epiglottis};
+    \draw[leader] (t) -- (lt.west);
+    \node[pin] (e) at (668,110) {};
+    \node[tag] (le) at (694,72) {Epiglottis, trapped and lifted directly};
+    \draw[leader] (e) -- (le.west);
+  \end{scope}
+
+  % Column heads
+  \node[sub] at (1.8,0.62) {Operator's view};
+  \node[sub] at (7.8,0.62) {Side view, with the tip enlarged};
+\end{tikzpicture}
+\end{document}

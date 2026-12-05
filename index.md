@@ -38,7 +38,7 @@ Everything here is kept in markdown and edited to be as accurate and presentable
 # Acute & Critical Care
 The notes most relevant to the deteriorating and critically unwell patient:
 - **Resuscitation & emergencies** — [[Advanced Life Support]], [[Shock]], [[Sepsis]], and structured approaches to [[Acute Airway Failure]] and [[Acute Respiratory Failure]]
-- **Airway & ventilation** — [[Intubation]], the [[Post-Induction Checklist]], and a full [[Mechanical Ventilation]] series covering modes, settings, waveform interpretation, troubleshooting and weaning
+- **Airway & ventilation** — [[Intubation]], the [[Post-Intubation Checklist]], and a full [[Mechanical Ventilation]] series covering modes, settings, waveform interpretation, troubleshooting and weaning
 - **Bedside investigations** — [[Blood Gas Interpretation|ABG interpretation]], [[ECG Interpretation]], [[Echocardiogram]] and [[Lung POCUS]]
 - **By rotation** — [[Intensive Care Unit|ICU]], [[Emergency Medicine]], [[Anaesthetics]] and [[Common Ward Calls]]
 # Quick Reference

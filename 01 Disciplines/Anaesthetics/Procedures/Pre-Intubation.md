@@ -1,5 +1,5 @@
 ---
-date: 2026-11-10
+date: 2026-12-05
 ---
 # Examination
 - 2 points of IV access with consideration given to more access ± arterial line in high-risk/unwell patients
@@ -50,9 +50,9 @@ date: 2026-11-10
 	- Pregnancy
 	- Hiatal hernia
 - Interventions to consider:
-	- Gastric ultrasound (see above)
-	- More upright intubation positioning
-	- ? Erythromycin 250mg IV
+	- Intubation in a steeply upright position
+	- Encourage vomiting in awake patients
+	- Prokinetic agent (e.g. erythromycin)
 	- NG drainage
 	- Ultra-rapid sequence oesophageal intubation
 # Review Documentation for Allergies and Difficult Airway
@@ -60,9 +60,20 @@ date: 2026-11-10
 - Review for allergy bracelets and allergy allerts
 # Consider Awake Intubation Indications
 - Indications:
-	- 
+	- Distorted anatomy (e.g. angioedema, epiglottitis, neck space infection, oropharyngeal tumours, neck radiation)
+	- Restricted oral opening
+	- Severely impaired thoracic compliance
+	- Limited necek extension, unstable C-spine
+	- Documented history of difficult intubation
 - Contraindications:
+	- High risk of emesis
+	- Inability to co-operate with the procedure
 # Pre-Intubation Checklist
+- Monitoring
+	- Oxygen audible tone is one
+	- Cycle blood pressure 1-2 minutely
+	- BP cuff is not on the same arm as the pulse oximeter
+- Equipment as in ([[Intubation#Equipment|Intubation Equipment]])
 
 # Sources
 - [Prevention of hypoxia during airway management \| Deranged Physiology](https://derangedphysiology.com/main/required-reading/airway-management/Chapter-116/prevention-hypoxia-during-airway-management)

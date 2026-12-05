@@ -1,0 +1,97 @@
+% Intubation timeline: assess, optimise, plan, check, then position and
+% pre-oxygenate, induce, intubate, confirm and secure. Oxygenation and
+% haemodynamics run as parallel tracks across induction and apnoea.
+% Content from the Intubation, Pre-Intubation and Airway Assessment notes;
+% Plans A-D follow the DAS sequence (tube, SGA, face mask, FONA).
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}[
+    stage/.style  = {rounded corners=1.5mm, anchor=north, text width=3.1cm, inner sep=1.5mm,
+                     font=\footnotesize, align=left,
+                     execute at begin node={\raggedright\hyphenpenalty=10000\relax}},
+    prep/.style   = {stage, fill=cicmbluetint},
+    apnoea/.style = {stage, fill=cicmaccenttint},
+    after/.style  = {stage, fill=cicmpaper},
+    head/.style   = {font=\small, anchor=base, inner sep=0pt},
+    badge/.style  = {circle, inner sep=0pt, minimum size=4.2mm, font=\scriptsize\bfseries, text=white},
+    flow/.style   = {thick, cicmgrey, -Stealth},
+    bar/.style    = {rounded corners=1mm, minimum height=4.6mm, inner sep=0pt, font=\footnotesize},
+  ]
+  \newcommand\stagehead[5]{% x, y, number, title, colour
+    \node[head] (h#3) at (#1+0.25,#2) {#4};
+    \node[badge, fill=#5] at ($(h#3.west)+(-0.3,0.08)$) {#3};}
+  \def\xa{1.7}\def\xb{5.4}\def\xc{9.1}\def\xd{12.8}
+
+  % ================= Before induction =================
+  \def\yh{0.12}\def\yb{-0.12}\def\boxht{3.95cm}
+  \stagehead{\xa}{\yh}{1}{Assess}{cicmblue}
+  \stagehead{\xb}{\yh}{2}{Optimise}{cicmblue}
+  \stagehead{\xc}{\yh}{3}{Plan}{cicmblue}
+  \stagehead{\xd}{\yh}{4}{Check}{cicmblue}
+  \node[prep, minimum height=\boxht] (s1) at (\xa,\yb) {
+    \textbf{Airway:} history, alerts, examination\\[0.5mm]
+    \textbf{Difficulty:} mask, SGA, tube, FONA\\[0.5mm]
+    \textbf{Physiology:} oxygenation, BP, pH\\[0.5mm]
+    \textbf{Aspiration} risk\\[0.5mm]
+    \textbf{Awake} or RSI?};
+  \node[prep, minimum height=\boxht] (s2) at (\xb,\yb) {
+    \textbf{Oxygenation:} CPAP or NIV, drain the pleura\\[0.5mm]
+    \textbf{BP:} pressor, MAP $>$ 80 mmHg, fluid only if hypovolaemic\\[0.5mm]
+    \textbf{pH:} bicarbonate, or delay\\[0.5mm]
+    \textbf{Stomach:} NG drainage, sit up};
+  \node[prep, minimum height=\boxht] (s3) at (\xc,\yb) {
+    \textbf{Team brief,} roles, call for help early\\[0.5mm]
+    \textbf{Plan A:} tube\\
+    \textbf{Plan B:} SGA\\
+    \textbf{Plan C:} face mask\\
+    \textbf{Plan D:} FONA (CICO)\\[0.5mm]
+    Wake up or carry on?};
+  \node[prep, minimum height=\boxht] (s4) at (\xd,\yb) {
+    \textbf{Access:} 2 IV lines $\pm$ arterial line\\[0.5mm]
+    \textbf{Monitoring:} SpO$_2$ tone, ECG, NIBP, ETCO$_2$\\[0.5mm]
+    \textbf{Equipment:} suction, BVM, blades, tubes, bougie, SGA, FONA kit\\[0.5mm]
+    \textbf{Drugs} drawn up};
+  \foreach \a/\b in {s1/s2, s2/s3, s3/s4}{\draw[flow] (\a.east |- 0,-2.095) -- (\b.west |- 0,-2.095);}
+
+  % ================= Induction onwards =================
+  \def\yh{-4.58}\def\yb{-4.82}\def\boxht{2.45cm}
+  \stagehead{\xa}{\yh}{5}{Position, pre-oxygenate}{cicmblue}
+  \stagehead{\xb}{\yh}{6}{Induce}{cicmaccent}
+  \stagehead{\xc}{\yh}{7}{Intubate}{cicmaccent}
+  \stagehead{\xd}{\yh}{8}{Confirm, secure}{cicmink}
+  \node[prep, minimum height=\boxht] (s5) at (\xa,\yb) {
+    \textbf{Head up,} ear level with sternal notch\\[0.5mm]
+    \textbf{Nasal prongs} on first\\[0.5mm]
+    \textbf{$\geq$\,3 min} or 8 VC breaths, ETO$_2$ 90\%};
+  \node[apnoea, minimum height=\boxht] (s6) at (\xb,\yb) {
+    \textbf{Induction agent}\\
+    \textbf{Neuromuscular blocker}\\[0.5mm]
+    Apnoea: no or only gentle bagging};
+  \node[apnoea, minimum height=\boxht] (s7) at (\xc,\yb) {
+    \textbf{Laryngoscopy:} blade placement, lift along the handle\\[0.5mm]
+    \textbf{Tube} through the cords, cuff up};
+  \node[after, minimum height=\boxht] (s8) at (\xd,\yb) {
+    \textbf{Capnography} waveform, chest rise\\[0.5mm]
+    \textbf{Tie,} ventilator, sedation\\[0.5mm]
+    \textbf{Post-intubation} checklist, CXR};
+  \foreach \a/\b in {s5/s6, s6/s7, s7/s8}{\draw[flow] (\a.east |- 0,-6.045) -- (\b.west |- 0,-6.045);}
+
+  % ================= Tracks =================
+  % induction at x = 3.55 (between steps 5 and 6), tube confirmed at x = 10.95
+  \def\ind{3.55}\def\tube{10.95}
+  \newcommand\trackbar[5]{% x0, x1, y, style, text
+    \draw[#4, rounded corners=1mm] (#1,#3-0.23) rectangle (#2,#3+0.23);
+    \node[font=\footnotesize, inner sep=0pt] at ({(#1+#2)/2},#3) {#5};}
+  \def\ta{-7.68}\def\tb{-8.25}\def\tc{-8.8}
+  \trackbar{0}{\ind-0.05}{\ta}{fill=cicmblue}{\color{white}Pre-oxygenation}
+  \trackbar{\ind+0.05}{\tube-0.05}{\ta}{fill=cicmbluetint, draw=cicmblue, thin}{\color{cicmblue}Apnoeic oxygenation: nasal prongs 15 L/min}
+  \trackbar{\tube+0.05}{14.5}{\ta}{fill=cicmblue}{\color{white}Ventilate}
+  \trackbar{0}{\ind-0.05}{\tb}{fill=cicmaccenttint, draw=cicmaccent, thin}{\color{cicmaccent}Pressor ready}
+  \trackbar{\ind+0.05}{14.5}{\tb}{fill=cicmaccent}{\color{white}Expect hypotension: induction agent, then positive pressure}
+  \draw[cicmgrey, thick, |-|] (\ind,\tc) -- node[fill=white, inner sep=1.5pt, font=\footnotesize, text=cicmgrey] {Apnoea} (\tube,\tc);
+  \foreach \x/\t in {\ind/Induction, \tube/Tube confirmed}{
+    \draw[cicmink, dashed, thin] (\x,-4.86) -- (\x,-9.08);
+    \node[font=\footnotesize, anchor=north, inner sep=1pt] at (\x,-9.08) {\t};}
+\end{tikzpicture}
+\end{document}

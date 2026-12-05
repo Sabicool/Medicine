@@ -1,7 +1,7 @@
 ---
 tags:
   - cards
-date: 2026-11-03
+date: 2026-12-05
 ---
 # Definition
 - The purpose of an airway assessment is to predict and plan for a difficult airway
@@ -129,6 +129,9 @@ The ANZCA document outlines the essential components of the routine airway asses
 
 ![[pogo-score.svg]]
 
+# Ultrasonography
+- Consider [[Echocardiogram|echocardiography]] to investigate for hypovolaemia, RV dysfunction, LV dysfunction, critical aortic stenosis or tamponade
+- Consider gastric ultrasonography
 # Mnemonics
 - Difficult intubation = LEMON
 	- Look externally
@@ -165,5 +168,6 @@ There are nine core airway management considerations:
 - [Airway Assessment • LITFL Medical Blog • CCC Airway](https://litfl.com/airway-assessment/) - Chris Nickson - Updated July 1 2024 - Accessed 28 August 2026
 - [Airway Assessment](https://www.anzca.edu.au/getContentAsset/c50e48ef-cbb8-4093-b2af-eff208c07a48/80feb437-d24d-46b8-a858-4a2a28b9b970/PU-Airway-Assessment-20160916v1.pdf?language=en&view=1) - ANZCA - Bradley, P., Chapman, G., Crooke, B., Greenland, K August 2016 - Accessed 28 August 2026
 - [Recognition of the anatomically difficult airway](https://derangedphysiology.com/main/required-reading/airway-management/Chapter-111/recognition-anatomically-difficult-airway) - Deranged Physiology - Alex Yartsev - Last Updated 17/07/2026 - Accessed 24 September 2026
+- [Intubation for the critically ill patient - EMCrit Project](https://emcrit.org/ibcc/tube/) - Internet Book of Critical Care - Josh Farkas - Last Updated 12 August 2026 - Accessed 5 December 2026
 
 [^1]: More on the definition of the anatomically difficult airway can be read at [Recognition of the anatomically difficult airway](https://derangedphysiology.com/main/required-reading/airway-management/Chapter-111/recognition-anatomically-difficult-airway)
