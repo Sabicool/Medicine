@@ -99,6 +99,9 @@ $$
 	- The same set-up in a breathing patient works as a makeshift CPAP, since prong flow keeps the mask pressurised between breaths
 
 ![[bvm-peep-valve-prongs.svg|Sealed bag-valve mask with a PEEP valve. The valve only caps pressure: a breathing patient gets PEEP on expiration but loses it on each inhalation, an apnoeic patient gets none, and nasal prongs under the mask supply the flow that generates CPAP, a makeshift CPAP in a breathing patient (traces qualitative). Bag-valve assembly, PEEP valve and patient adapted from Open Critical Care and WHO, CC BY 4.0]] ^fig-bvm-peep-valve-prongs
+# Induction
+- Typically in rapid sequence intubation, recuronium and ketamine is used
+	- Administer rocuronium immediately before ketamine (without any flushes in between) as this limits the sedation lag time
 # Intubation Procedure
 - Remove the patient’s upper and lower dentures if present ensuring they are nearby if needing to return to bag-valve mask ventilation
 - Stand far enough from the patient to facilitate binocular vision
