@@ -1,19 +1,22 @@
 ---
 date: 2026-12-06
 ---
-# Acetylcholine 
-- Acetylcholaine (ACh) synthesis is dependent on acetyl-coenzyme A and choline which is derived from diet and recycled from the breakdwon of ACh
-- When an action potential arrives at a nerve terminal it triggers calcium ion influx which eventually triggers the release of vesicular ACh
-## Receptor
-- Nicotinic ACh receptors are in groups on the edges of the junctional folds on the post-synaptic membrane
-	- They consist of five subunits: two $\alpha$ and a single $\beta$, $\varepsilon$ and $\delta$ in adults
-- Binding of the initial molecule of ACh to one $\alpha$ subunit increases the affinity of the second $\alpha$ for ACh
-- The ACh receptor ion channel is non-specific, allowing sodium, potassium and calcium ions across the membrane generating a miniature end-plate potential
-	- These continue until the threshold potential is reached at which point voltage-gated sodium ion channels are opened causing rapid depolarisation and propagation of an action potential across the muscle surface
-	- Upon reaching the T-tubular system, calcium ion realease from the sarcoplasmic reticulum initiates muscle contraction
-## Metabolism
+# Structure
+![[nmj-structure.svg|The neuromuscular junction. The motor axon branches over the muscle fibre; in section, ACh-filled vesicles in the nerve terminal face the synaptic cleft and the junctional folds of the motor end plate. Art adapted from Servier Medical Art, CC BY 4.0]] ^fig-nmj-structure
 
-# Monitoring Neuromuscular Block
+%% Gap for Sab: notes on the structure of the NMJ %%
+
+# Acetylcholine
+- Acetylcholine (ACh) synthesis depends on acetyl-coenzyme A and choline, which is derived from the diet and recycled from the breakdown of ACh
+- When an action potential arrives at a nerve terminal it triggers calcium ion influx, which eventually triggers the release of vesicular ACh
+
+![[ach-cycle.svg|Acetylcholine at the neuromuscular junction: synthesis, storage, Ca²⁺-triggered release, receptor binding and breakdown, with choline recycled into the terminal]] ^fig-ach-cycle
+
+> [!card]- What is acetylcholine synthesised from, and where does the choline come from?
+> Acetyl-CoA and choline. The choline comes from the diet and is recycled from the breakdown of ACh.
+
+> [!cloze]
+> When an action potential arrives at the motor nerve terminal it triggers ==Ca²⁺ influx==, which triggers the release of vesicular ACh.
 
 # Source
-- Peck, T., 2021. Pharmacology for Anaesthesia and Intensive Care. Cambridge University Press, Cambridge, United Kingdom ; New York, NY.
+- Peck, T., 2021. Pharmacology for Anaesthesia and Intensive Care. Cambridge University Press, Cambridge, United Kingdom ; New York, NY.
