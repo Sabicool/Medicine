@@ -25,6 +25,7 @@ Notes for the anaesthetics rotation, with an emphasis on airway management, indu
     - [[Laryngeal Mask Airway Insertion]]
     - [[Post-Intubation Checklist]]
     - [[Pre-Intubation]]
+    - [[Pre-Intubation Checklist]]
     - [[Rapid Sequence Induction]]
     - [[Video-Assisted Flexible Intubation]]
 
@@ -43,6 +44,7 @@ Notes for the anaesthetics rotation, with an emphasis on airway management, indu
     - [[Ventilator Troubleshooting and Alarms]]
     - [[Ventilator Waveform Interpretation]]
     - [[Ventilatory Weaning]]
+    - [[Vortex Approach]]
 
 
 <!-- SerializedQuery END -->
