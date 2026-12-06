@@ -7,6 +7,7 @@ date: 2026-10-02
 
 # I1.iii Describe the structure and physiology of the neuromuscular junction including receptors present.
 ![[Neuromuscular Junction]]
+![[Voltage-Gated Sodium Channels]]
 
 # I1.iv Explain the concept of motor units.
 

@@ -1,5 +1,5 @@
 ---
-date: 2026-12-05
+date: 2026-12-06
 Rotations:
   - "[[02 Rotations/Anaesthetics|Anaesthetics]]"
   - "[[02 Rotations/Intensive Care Unit|Intensive Care Unit]]"
@@ -46,8 +46,12 @@ tags:
 - **Monitor:** [gap]
 
 ## Mechanism
-- Depolarising agonist at the nicotinic receptor
+- Depolarising agonist at the nicotinic receptor: two ACh molecules joined end to end, so it binds and opens the channel
 - Chaotic depolarisation causes fasciculations (used as the intubation endpoint), then flaccid paralysis
+- It isn't broken down at the junction, so the end plate stays depolarised and the Na⁺ channels around it stay inactivated: the membrane can't fire, so the paralysis is by over-stimulation rather than blockade
+- Offset is by diffusion away from the junction once plasma cholinesterase has cleared the drug from the plasma, hence prolonged paralysis in cholinesterase deficiency
+- **Phase I** is that depolarising block; with repeated or large doses it becomes a **Phase II** block, which behaves like a non-depolarising block (fade, post-tetanic potentiation)
+- See [[Neuromuscular Junction]] for the detail
 
 > [!cloze]
 > Suxamethonium causes ==fasciculations== before flaccid paralysis, which is used as the endpoint for intubation.

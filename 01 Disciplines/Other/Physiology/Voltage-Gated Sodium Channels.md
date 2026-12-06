@@ -40,13 +40,12 @@ date: 2026-12-06
 # Sustained depolarisation
 - A membrane held depolarised never repolarises, so its channels inactivate and stay inactivated
 - The membrane becomes electrically inexcitable, even though the stimulus continues: the block is downstream of the stimulus, not a failure of it
-- This is the mechanism of the depolarising block produced by [[Suxamethonium]] at the [[Neuromuscular Junction]], where the drug holds the end plate depolarised and the surrounding membrane cannot generate an action potential
+- This is the mechanism of the depolarising block produced by [[Neuromuscular Blocking Drugs#Suxamethonium|suxamethonium]] at the [[Neuromuscular Junction]], where the drug holds the end plate depolarised and the surrounding membrane cannot generate an action potential
 - The same principle explains the weakness of severe hyperkalaemia, where a less negative resting potential leaves a proportion of channels inactivated before any stimulus arrives
+- [[Local Anaesthetics]] exploit the same states, binding the channel preferentially when it's open or inactivated: [gap]
 
 > [!card]- Why does a membrane that is held depolarised stop conducting?
 > Its Na⁺ channels inactivate and cannot recover, because recovery requires repolarisation. The membrane is then inexcitable despite continued stimulation.
 
 > [!cloze]
 > A depolarising neuromuscular block works by holding the end plate depolarised, so the surrounding voltage-gated Na⁺ channels remain ==inactivated==.
-
-%% Gap for Sab: local anaesthetics bind the channel in a state-dependent way — worth its own note %%
