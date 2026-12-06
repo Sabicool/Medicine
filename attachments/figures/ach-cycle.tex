@@ -1,0 +1,111 @@
+% Acetylcholine at the neuromuscular junction: synthesis from choline and acetyl-CoA in the nerve terminal,
+% storage in vesicles, Ca2+ influx on depolarisation, exocytosis, receptor binding on the end plate,
+% hydrolysis in the cleft and reuptake of choline
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usetikzlibrary{calc, decorations.pathmorphing}
+\colorlet{ca}{cicmochre!85!black}
+\tikzset{
+  badge/.style  = {circle, fill=cicmaccent, text=white, font=\scriptsize\bfseries, inner sep=0pt, minimum size=4.2mm},
+  mol/.style    = {font=\small, inner sep=1.5pt},
+  tag/.style    = {font=\footnotesize, text=cicmgrey, inner sep=1pt, align=center},
+  ach/.style    = {circle, fill=cicmaccent, draw=none, inner sep=0pt, minimum size=1.3mm},
+  flow/.style   = {cicmaccent, thick, ->},
+  rec/.style    = {cicmblue, thick, ->},
+  key/.style    = {font={\small\hyphenpenalty=10000\relax}, align=left, text width=40mm, inner sep=0pt},
+  % A vesicle full of ACh
+  vesicle/.pic  = {\filldraw[fill=white, draw=cicmaccent, thin] (0,0) circle (0.36);
+                   \foreach \p in {(-0.13,0.1),(0.12,0.12),(0,-0.04),(-0.12,-0.15),(0.14,-0.14),(0.01,0.22)}
+                     \node[ach] at \p {};},
+  % Nicotinic receptor: two subunits straddling the membrane
+  nachr/.pic    = {\filldraw[fill=cicmaccenttint, draw=cicmaccent!80!black, thin, rounded corners=0.4pt]
+                     (-0.17,-0.22) rectangle (-0.03,0.2) (0.03,-0.22) rectangle (0.17,0.2);},
+  % Acetylcholinesterase: a small blue "pacman"
+  ache/.pic     = {\filldraw[fill=cicmbluetint, draw=cicmblue, thin] (0,0) -- (25:0.2) arc[start angle=25, end angle=335, radius=0.2] -- cycle;},
+}
+\begin{document}
+\begin{tikzpicture}[x=0.82cm, y=0.82cm]
+  % --- Nerve terminal --------------------------------------------------------------
+  \filldraw[fill=cicmpaper, draw=cicmink]
+    (-1,7.3) -- (-1,5.8) .. controls (-1,5.0) and (-6,5.4) .. (-6,3.2) -- (-6,1.3)
+    arc[start angle=180, end angle=270, radius=0.5] -- (5.5,0.8)
+    arc[start angle=270, end angle=360, radius=0.5] -- (6,3.2)
+    .. controls (6,5.4) and (1,5.0) .. (1,5.8) -- (1,7.3);
+  \node[tag, anchor=north east, text=cicmink] at (5.7,4.0) {Nerve terminal};
+
+  % --- End plate with junctional folds -----------------------------------------------
+  \filldraw[fill=cicmaccenttint, draw=cicmink]
+    (-6.5,-0.3) -- (-4.2,-0.3)
+    \foreach \x in {-3.3,-0.9,1.9,4.3}{ -- (\x-0.3,-0.3) -- (\x-0.3,-1.15) arc[start angle=180, end angle=360, radius=0.3] -- (\x+0.3,-0.3)}
+    -- (6.5,-0.3) -- (6.5,-2.6) -- (-6.5,-2.6) -- cycle;
+  \node[tag, anchor=south west, text=cicmink] at (-6.3,-2.5) {Motor end plate};
+  \node[tag] at (6.9,0.25) {Synaptic\\cleft};
+
+  % --- 1 Synthesis -------------------------------------------------------------------
+  % Mitochondrion supplies acetyl-CoA
+  \filldraw[fill=cicmbluetint, draw=cicmblue, thin] (-4.0,3.75) ellipse (0.75 and 0.36);
+  \draw[cicmblue, thin, decorate, decoration={zigzag, segment length=1.6mm, amplitude=0.6mm}] (-4.55,3.75) -- (-3.45,3.75);
+  \node[mol] (acoa) at (-4.4,2.75) {Acetyl-CoA};
+  \node[mol] (chol) at (-4.7,1.75) {Choline};
+  \node[mol, text=cicmaccent] (ach) at (-1.9,2.25) {\textbf{ACh}};
+  \draw[cicmblue, thin, ->] (-4.1,3.38) -- (-4.1,2.98);
+  \draw[flow] (acoa.east) -- ($(ach.west)+(0,0.08)$);
+  \draw[flow] (chol.east) -- ($(ach.west)+(0,-0.08)$);
+  \node[tag] at (-2.85,3.0) {ChAT};
+  \node[badge] at (-5.55,2.25) {1};
+
+  % --- 2 Storage ---------------------------------------------------------------------
+  \pic at (0.2,3.55) {vesicle};
+  \pic at (-0.35,2.3) {vesicle};
+  \pic at (1.15,2.55) {vesicle};
+  \draw[flow] (ach.east) -- (-0.75,2.3);
+  \node[badge] at (0.2,4.35) {2};
+
+  % --- 3 Depolarisation opens Ca2+ channels ------------------------------------------
+  \draw[cicmaccent, thick, decorate, decoration={zigzag, segment length=2.4mm, amplitude=0.9mm}] (0,7.2) -- (0,6.1);
+  \draw[cicmaccent, thick, ->] (0,6.1) -- (0,5.5);
+  \node[tag, anchor=west, text=cicmaccent] at (1.15,6.6) {Action potential};
+  \filldraw[fill=ca!35, draw=ca, thin] (3.45,0.55) rectangle (3.6,1.05) (3.8,0.55) rectangle (3.95,1.05);
+  \draw[ca, thick, ->] (3.7,0.05) -- (3.7,1.75);
+  \node[mol, text=ca] at (4.55,1.55) {Ca\textsuperscript{2+}};
+  \node[badge] at (3.7,2.2) {3};
+
+  % --- 4 Exocytosis ------------------------------------------------------------------
+  % Vesicle fused with the membrane, opening into the cleft
+  \fill[cicmpaper] (1.85,0.75) rectangle (2.45,0.85);
+  \draw[cicmaccent, thin] (1.85,0.8) arc[start angle=180, end angle=-0, radius=0.3];
+  \foreach \p in {(2.05,1.0),(2.25,0.95),(2.15,1.15)} \node[ach] at \p {};
+  \foreach \p in {(2.0,0.55),(2.3,0.45),(1.75,0.3),(2.6,0.25),(1.45,0.1),(2.15,0.1),(2.85,0.0),(1.1,0.35)} \node[ach] at \p {};
+  \draw[ca, thin, ->] (3.6,1.75) .. controls (3.1,1.9) .. (2.55,1.3);
+  \node[badge] at (2.15,1.75) {4};
+
+  % --- 5 Binding to nicotinic receptors ----------------------------------------------
+  \foreach \x in {0.05,1.2,3.0,5.1,-2.0,-4.7} \pic at (\x,-0.3) {nachr};
+  \node[ach] at (1.2,-0.02) {};
+  \node[ach] at (3.0,-0.02) {};
+  \draw[thin, cicmgrey] (3.0,-0.55) -- (3.0,-1.45) node[tag, anchor=north] {Nicotinic ACh\\receptor};
+  \node[badge] at (0.55,-1.0) {5};
+
+  % --- 6 Hydrolysis and choline reuptake -------------------------------------------
+  \pic at (-1.55,0.25) {ache};
+  \pic at (-2.55,0.3) {ache};
+  \node[ach] at (-1.25,0.25) {};
+  \node[tag, text=cicmblue] at (-2.1,-0.75) {AChE};
+  \draw[thin, cicmblue!70] (-2.1,-0.55) -- (-1.7,0.05);
+  \draw[thin, cicmblue!70] (-2.1,-0.55) -- (-2.5,0.08);
+  \node[badge] at (-2.1,-1.4) {6};
+  % Choline carried back into the terminal
+  \filldraw[fill=cicmbluetint, draw=cicmblue, thin] (-5.2,0.55) rectangle (-4.9,1.05);
+  \draw[rec] (-2.85,0.35) .. controls (-4.0,0.3) and (-5.05,0.1) .. (-5.05,1.45);
+  \node[tag, text=cicmblue, anchor=west] at (-4.85,1.12) {reuptake};
+
+  % --- Key -----------------------------------------------------------------------
+  \node[key, anchor=north west] (k1) at (8.3,6.1) {\textbf{Synthesis} from choline and acetyl-CoA by choline acetyltransferase (ChAT)};
+  \node[key, anchor=north west] (k2) at ([yshift=-2.2mm]k1.south west) {\textbf{Storage} in vesicles};
+  \node[key, anchor=north west] (k3) at ([yshift=-2.2mm]k2.south west) {\textbf{Ca\textsuperscript{2+} influx} through voltage-gated channels as the terminal depolarises};
+  \node[key, anchor=north west] (k4) at ([yshift=-2.2mm]k3.south west) {\textbf{Exocytosis} of vesicles into the cleft};
+  \node[key, anchor=north west] (k5) at ([yshift=-2.2mm]k4.south west) {\textbf{Binding} to nicotinic receptors on the end plate};
+  \node[key, anchor=north west] (k6) at ([yshift=-2.2mm]k5.south west) {\textbf{Hydrolysis} by acetylcholinesterase (AChE); choline is taken back up};
+  \foreach \i in {1,...,6} \node[badge] at ([xshift=-3.2mm, yshift=-2.1mm]k\i.north west) {\i};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,45 @@
+% Neuromuscular junction: a motor axon branching onto a skeletal muscle fibre, with one end bulb
+% enlarged in section to show the nerve terminal, vesicles, synaptic cleft and junctional folds
+% Art credit: Neuromuscular synapse (1) and (2), Neural cells kit, slides 19 and 20:
+%   Servier Medical Art (smart.servier.com), CC BY 4.0 (art/servier-nmj-fibre.pdf, art/servier-nmj-section.pdf)
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usetikzlibrary{calc}
+% \fa{fx}{fy}: point at that fraction of the fibre art; \sa{fx}{fy}: of the section art
+\newcommand\fa[2]{({(#1-0.5)*5.4},{(#2-0.5)*3.72})}
+\newcommand\sa[2]{({7.0+(#1-0.5)*6.2},{0.2+(#2-0.5)*5.26})}
+\tikzset{
+  leader/.style = {thin, cicmgrey},
+  lab/.style    = {font=\small, inner sep=1.5pt, align=left},
+}
+\begin{document}
+\begin{tikzpicture}
+  % Fibre with branching motor axon
+  \node at (0,0) {\includegraphics[width=54mm]{servier-nmj-fibre.pdf}};
+  % Section through one end bulb
+  \node at (7.0,0.2) {\includegraphics[width=62mm]{servier-nmj-section.pdf}};
+
+  % Zoom from the middle end bulb to the section
+  \coordinate (bulb) at (0.08,0);
+  \draw[cicmaccent, thick] (bulb) circle (0.32);
+  \draw[cicmaccent, thin, dashed] ($(bulb)+(0.1,0.3)$) -- (4.1,2.75);
+  \draw[cicmaccent, thin, dashed] ($(bulb)+(0.15,-0.28)$) -- (4.1,-2.35);
+
+  % Fibre labels
+  \draw[leader] \fa{0.93}{0.86} -- ++(0,0.75) node[lab, anchor=south] {Motor axon};
+  \draw[leader] \fa{0.36}{0.66} -- ++(0,1.05) node[lab, anchor=south] {Terminal branches};
+  \draw[leader] \fa{0.12}{0.40} -- ++(0,-1.75) node[lab, anchor=north] {Muscle fibre};
+  \draw[leader] \fa{0.80}{0.25} -- ++(0,-1.25) node[lab, anchor=north] {Myofibrils};
+
+  % Section labels
+  \foreach \fx/\fy/\ly/\txt in {
+      0.555/0.82/2.35/{Synaptic vesicles (ACh)},
+      0.585/0.68/1.65/{Nerve terminal},
+      0.70/0.595/0.95/{Mitochondrion},
+      0.62/0.48/0.25/{Synaptic cleft},
+      0.665/0.425/-0.45/{Junctional folds\\(motor end plate)},
+      0.82/0.20/-1.5/{Muscle fibre}}{
+    \draw[leader] \sa{\fx}{\fy} -- (10.35,\ly) node[lab, anchor=west] {\txt};
+  }
+\end{tikzpicture}
+\end{document}
