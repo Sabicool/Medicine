@@ -1,5 +1,5 @@
 ---
-date: 2026-12-06
+date: 2026-12-11
 ---
 # Structure
 ![[nmj-structure.svg|The neuromuscular junction. The motor axon branches over the muscle fibre; in section, ACh-filled vesicles in the nerve terminal face the synaptic cleft and the junctional folds of the motor end plate. Art adapted from Servier Medical Art, CC BY 4.0]] ^fig-nmj-structure
