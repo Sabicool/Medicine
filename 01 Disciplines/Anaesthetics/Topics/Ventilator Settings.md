@@ -307,3 +307,7 @@ $$
 - **Apnea delay:** About 20 seconds
 
 [^1]: Normal mean inspiratory flow rate at rest is around 15 L/min with a peak of around 30-35 L/min
+
+# Adjusting
+- Check an arterial blood gas 15-20 minutes after making adjustments 
+- Lung protection is more important than pH normalisation (pH of 7.15 or more is acceptable) [@owensVentilatorBook2021]
