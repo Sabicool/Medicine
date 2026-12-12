@@ -5,7 +5,7 @@ Rotations:
   - "[[Anaesthetics]]"
   - "[[02 Rotations/Intensive Care Unit|Intensive Care Unit]]"
   - "[[02 Rotations/Emergency Medicine|Emergency Medicine]]"
-date: 2026-12-12
+date: 2026-12-13
 ---
 # Drugs and Doses
 | Role                     | Drug                                                          | Standard dose      | Shocked patient | Onset   | Duration                                    | Weight basis | Draw up as |
@@ -13,8 +13,8 @@ date: 2026-12-12
 | Induction                | [[Induction Agents#Ketamine\|Ketamine]]                       | 1.5–2 mg/kg        | 0.25-0.5 mg/kg  | 60—90 s | 10—20 min                                   | IBW          | [gap]      |
 | Induction                | [[Induction Agents#Propofol\|Propofol]]                       | 1.5 mg/kg[^1]      |                 | 15—45 s | 5—10 min                                    | TBW          | [gap]      |
 | Induction                | [[Induction Agents#Thiopentone\|Thiopentene]]                 | 3—5 mg/kg          |                 | 30—45 s | 5—10 min                                    | TBW          |            |
-|                          | Fentanyl                                                      | 2—10 mcg/kg        |                 | <60 s   | 30 min for 1—2 mcg/kg<br><br>Dose dependent | TBW          |            |
-|                          | Midazolam                                                     | 0.3 mg/kg          |                 | 60—90 s | 15—30 min                                   | TBW          |            |
+|                          | [[Opioids#Fentanyl\|Fentanyl]]                                | 2—10 mcg/kg        |                 | <60 s   | 30 min for 1—2 mcg/kg<br><br>Dose dependent | TBW          |            |
+|                          | [[Benzodiazepines#Midazolam\|Midazolam]]                      | 0.3 mg/kg          |                 | 60—90 s | 15—30 min                                   | TBW          |            |
 | Paralysis                | [[Neuromuscular Blocking Drugs#Rocuronium\|Rocuronium]]       | 1.0—1.2 mg/kg      | [gap]           |         |                                             | IBW          | [gap]      |
 | Paralysis                | [[Neuromuscular Blocking Drugs#Suxamethonium\|Suxamethonium]] | 1.0—2.0 mg/kg      | [gap]           |         |                                             | TBW          | [gap]      |
 | Pressor in hand          | [[Pressors#^metaraminol\|Metaraminol]]                        | 0.5–2 mg bolus PRN | [gap]           |         |                                             | [gap]        | [gap]      |

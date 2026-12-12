@@ -49,6 +49,9 @@ tags:
 - **M:** active glucuronide metabolite; [gap: site and enzyme]
 - **E:** metabolite is cleared renally, so it accumulates in renal failure; [gap: clearance, half-life]
 
+> [!card]- Why does a midazolam infusion wear off slowly in renal failure?
+> Its active glucuronide metabolite is renally cleared, so it accumulates.
+
 ## Effects
 - **CNS:** sedation, anxiolysis, anterograde amnesia
 - **CVS:** [gap]

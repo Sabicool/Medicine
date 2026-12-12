@@ -66,14 +66,7 @@ tags:
 > - Frailty or advanced age
 
 # Midazolam
-- Benzodiazepine, GABA$_A$ positive modulator
-- Dose: 0.02–0.1 mg/kg IV
-- Sedation, anxiolysis and anterograde amnesia
-- Reversed by flumazenil
-- Accumulates with prolonged infusions and in renal failure (active glucuronide metabolite)
-
-> [!card]- Why does a midazolam infusion wear off slowly in renal failure?
-> Its active glucuronide metabolite is renally cleared, so it accumulates.
+- See [[Benzodiazepines#Midazolam]]
 
 # Sources
 - [Anaesthetic Drugs in 10 minutes! (ALL of them!) [Pharmacology] - YouTube](https://www.youtube.com/watch?v=-UD0y4jdKuc)
