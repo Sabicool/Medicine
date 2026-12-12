@@ -26,7 +26,7 @@ Notes for the anaesthetics rotation, with an emphasis on airway management, indu
     - [[Post-Intubation Checklist]]
     - [[Pre-Intubation]]
     - [[Pre-Intubation Checklist]]
-    - [[Rapid Sequence Induction]]
+    - [[Rapid Sequence Intubation]]
     - [[Video-Assisted Flexible Intubation]]
 
 - Topics: 

@@ -76,7 +76,8 @@ Notes for the emergency department — the undifferentiated patient, time-critic
     - [[Laryngeal Mask Airway Insertion]]
     - [[Lumbar Puncture]]
     - [[Lung POCUS]]
-    - [[Rapid Sequence Induction]]
+    - [[Pre-Intubation Checklist]]
+    - [[Rapid Sequence Intubation]]
     - [[Rush Exam]]
     - [[Video-Assisted Flexible Intubation]]
 
@@ -97,6 +98,8 @@ Notes for the emergency department — the undifferentiated patient, time-critic
     - [[Ventilator Troubleshooting and Alarms]]
     - [[Ventilator Waveform Interpretation]]
     - [[Ventilatory Weaning]]
+    - [[Vortex Approach]]
+
 
 <!-- SerializedQuery END -->
 

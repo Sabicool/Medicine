@@ -1,6 +1,8 @@
-% Intubation timeline: eight steps read top to bottom, with oxygenation and
-% blood pressure as tracks beside steps 5-8 and the apnoea span between induction and
+% Intubation timeline: nine steps read top to bottom, with oxygenation and
+% blood pressure as tracks beside steps 5-9 and the apnoea span between induction and
 % tube confirmation. Plans A-D follow the DAS sequence (tube, SGA, face mask, FONA).
+% Times relative to induction, optional pretreatment and positioning after paralysis are from
+% LITFL, Rapid Sequence Intubation (litfl.com/rapid-sequence-intubation-rsi/); redrawn, no art used.
 \documentclass[11pt, border=2mm]{standalone}
 \usepackage{cicm-figure}
 \begin{document}
@@ -19,6 +21,7 @@
                      inner sep=1mm, font=\footnotesize, anchor=north,
                      execute at begin node={\hyphenpenalty=10000\relax}},
     trackhead/.style = {font=\footnotesize, text=cicmgrey, anchor=south, inner sep=0pt},
+    time/.style   = {font=\footnotesize\bfseries, text=cicmaccent, anchor=east, inner sep=0pt},
     marker/.style = {font=\footnotesize, anchor=south west, inner sep=1pt, fill=white},
   ]
   \def\xbox{3.0}  % left edge of the step boxes
@@ -27,8 +30,8 @@
   \def\hh{0.68}   % half a box height
   % Row centres: 1.52 cm apart, with wider gaps at induction and tube confirmation
   \def\ya{0}\def\yb{-1.52}\def\yc{-3.04}\def\yd{-4.56}\def\ye{-6.43}
-  \def\yf{-8.30}\def\yg{-9.82}\def\yh{-11.69}
-  \def\yind{-7.365}\def\ytube{-10.755}
+  \def\yp{-7.95}\def\yf{-9.82}\def\yg{-11.34}\def\yh{-13.21}
+  \def\yind{-8.885}\def\ytube{-12.275}
 
   % spine through the badges
   \draw[thick, cicmgrey, -Stealth] (0.25,\ya) -- (0.25,\yh-0.9);
@@ -47,29 +50,36 @@
   \node[prep, wide] at (\xbox,\yd) {\textbf{Access:} 2 IV lines $\pm$ arterial line. \textbf{Monitoring:} SpO$_2$ tone, ECG, NIBP, ETCO$_2$. \\ \textbf{Equipment:} suction, BVM, blades, tubes, bougie, SGA, FONA kit. \textbf{Drugs} ready.};
   \step{\ye}{5}{Position, pre-oxygenate}{cicmblue}
   \node[prep] at (\xbox,\ye) {\textbf{Head up,} ear level with sternal notch.\\ \textbf{Nasal prongs} on first.\\ \textbf{$\geq$\,3 min} or 8 VC breaths, ETO$_2$ 90\%.};
-  \step{\yf}{6}{Induce}{cicmaccent}
+  \step{\yp}{6}{Pretreat (optional)}{cicmblue}
+  \node[prep] at (\xbox,\yp) {\textbf{Drugs} such as atropine, fentanyl or lignocaine.};
+  \step{\yf}{7}{Induce}{cicmaccent}
   \node[apnoea] at (\xbox,\yf) {\textbf{Induction agent,} then \textbf{neuromuscular blocker}.\\ Apnoea: no or only gentle bagging.};
-  \step{\yg}{7}{Intubate}{cicmaccent}
-  \node[apnoea] at (\xbox,\yg) {\textbf{Laryngoscopy:} blade placement, lift along the handle.\\ \textbf{Tube} through the cords, cuff up.};
-  \step{\yh}{8}{Confirm, secure}{cicmink}
+  \step{\yg}{8}{Intubate}{cicmaccent}
+  \node[apnoea] at (\xbox,\yg) {\textbf{Reposition} for laryngoscopy if needed.\\ \textbf{Laryngoscopy:} place blade, lift along handle.\\ \textbf{Tube} through the cords, cuff up.};
+  \step{\yh}{9}{Confirm, secure}{cicmink}
   \node[after] at (\xbox,\yh) {\textbf{Capnography} waveform, chest rise.\\ \textbf{Tie,} ventilator, sedation.\\ \textbf{Post-intubation} checklist, CXR.};
+
+  % ---------- markers (drawn first so the tracks cover the lines) ----------
+  \foreach \y/\t in {\yind/Induction, \ytube/Tube confirmed}{
+    \draw[cicmink, dashed, thin] (0.55,\y) -- (14.0,\y);
+    \node[marker] at (0.55,\y) {\t};}
 
   % ---------- tracks ----------
   \node[trackhead] at (\xo,\ye+\hh+0.12) {Oxygenation};
   \node[trackhead] at (\xp,\ye+\hh+0.12) {Blood pressure};
   % oxygenation
-  \node[track, fill=cicmblue, text=white, minimum height=1.36cm] at (\xo,\ye+\hh) {Pre-\\oxygenation};
+  \node[track, fill=cicmblue, text=white, minimum height=2.88cm] at (\xo,\ye+\hh) {Pre-\\oxygenation};
   \node[track, fill=cicmbluetint, draw=cicmblue, thin, text=cicmblue, minimum height=3.29cm] at (\xo,\yind-0.05) {Apnoeic\\oxygenation:\\nasal prongs\\15 L/min};
   \node[track, fill=cicmblue, text=white, minimum height=1.36cm] at (\xo,\yh+\hh) {Ventilate};
   % blood pressure
-  \node[track, fill=cicmaccenttint, draw=cicmaccent, thin, text=cicmaccent, minimum height=1.36cm] at (\xp,\ye+\hh) {Pressor ready};
+  \node[track, fill=cicmaccenttint, draw=cicmaccent, thin, text=cicmaccent, minimum height=2.88cm] at (\xp,\ye+\hh) {Pressor ready};
   \node[track, fill=cicmaccent, text=white, minimum height=4.95cm] at (\xp,\yind-0.05) {Expect\\hypotension:\\[0.5mm]induction\\agent, then\\positive\\pressure};
   % apnoea span
   \draw[cicmgrey, thick, |-|] (13.75,\yind) -- node[sloped, fill=white, inner sep=1.5pt, font=\footnotesize, text=cicmgrey] {Apnoea} (13.75,\ytube);
 
-  % ---------- markers ----------
-  \foreach \y/\t in {\yind/Induction, \ytube/Tube confirmed}{
-    \draw[cicmink, dashed, thin] (0.55,\y) -- (14.0,\y);
-    \node[marker] at (0.55,\y) {\t};}
+  % ---------- times relative to induction (LITFL) ----------
+  \node[font=\footnotesize, text=cicmgrey, anchor=south east, inner sep=0pt] at (-0.2,\ya+0.45) {Time};
+  \foreach \y/\t in {\ya/$-$10 min, \ye/$-$5 min, \yp/$-$3 min, \yind/0, \yg+0.36/{$+$20--30 s}, \yg-0.08/{$+$45 s}}
+    \node[time] at (-0.2,\y) {\t};
 \end{tikzpicture}
 \end{document}

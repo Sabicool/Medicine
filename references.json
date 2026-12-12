@@ -156,6 +156,45 @@
   "type": "book"
  },
  {
+  "id": "scarthDrugsAnaesthesiaIntensive2025",
+  "accessed": {
+   "date-parts": [
+    [
+     "2026",
+     10,
+     2
+    ]
+   ]
+  },
+  "author": [
+   {
+    "family": "Scarth",
+    "given": "Edward"
+   },
+   {
+    "family": "Smith",
+    "given": "Sue"
+   }
+  ],
+  "citation-key": "scarthDrugsAnaesthesiaIntensive2025",
+  "DOI": "10.1093/med/9780198875574.001.0001",
+  "edition": "6",
+  "ISBN": "978-0-19-887557-4 978-0-19-198746-5",
+  "issued": {
+   "date-parts": [
+    [
+     "2025",
+     9
+    ]
+   ]
+  },
+  "language": "en",
+  "publisher": "Oxford University PressOxford",
+  "title": "Drugs in Anaesthesia and Intensive Care",
+  "type": "book",
+  "URL": "https://academic.oup.com/book/61395"
+ },
+ {
   "id": "sprigingsAcuteMedicinePractical2017",
   "author": [
    {

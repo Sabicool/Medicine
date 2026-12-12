@@ -42,7 +42,7 @@ tags:
 # Ketamine
 - Phencyclidine derivative, NMDA antagonist, causing dissociative anaesthesia
 - Releases noradrenaline and adrenaline, so ↑ HR, ↑ cardiac output, ↑ BP
-	- Underneath that it's a direct myocardial depressant, which shows when catecholamines are depleted, so BP can still fall in shocked patients. In the RSI trial, cardiovascular collapse was more common with ketamine than etomidate (see [[Rapid Sequence Induction]])
+	- Underneath that it's a direct myocardial depressant, which shows when catecholamines are depleted, so BP can still fall in shocked patients. In the RSI trial, cardiovascular collapse was more common with ketamine than etomidate (see [[Rapid Sequence Intubation]])
 - Respiratory rate maintained or ↑, bronchodilation, so useful in asthma, trauma and hypotension with the caveat above
 - Emergence phenomena (vivid dreams, agitation)
 

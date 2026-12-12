@@ -10,7 +10,7 @@ tags:
   - notes
 ---
 # Indications
-- Patients requiring [[Rapid Sequence Induction|RSI]] with controlled tube placement *below* the vocal cords for example in:
+- Patients requiring [[Rapid Sequence Intubation|RSI]] with controlled tube placement *below* the vocal cords for example in:
 	- Trauma with:
 		- Suspected or confirmed tracheal disruption
 		- Risk of false passage or worsening tracheal tear
@@ -19,7 +19,7 @@ tags:
 - No suspicion of tracheal injury (no added benefit over standard RSI)
 - RSI not required (e.g. fasted and negligible risk of aspiration)
 # Method
-- Prepare for [[Rapid Sequence Induction|RSI]]
+- Prepare for [[Rapid Sequence Intubation|RSI]]
     - Preoxygenate, optimise patient position, ensure team and equipment readiness
 - Perform rapid induction and paralysis
     - Administer RSI drugs

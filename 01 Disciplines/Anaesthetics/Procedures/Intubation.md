@@ -3,7 +3,7 @@ Rotations:
   - "[[Intensive Care Unit]]"
   - "[[Anaesthetics]]"
   - "[[Emergency Medicine]]"
-date: 2026-12-05
+date: 2026-12-12
 ---
 - Also see [[Airway Assessment]]
 # Indications
@@ -18,7 +18,7 @@ date: 2026-12-05
 - C – decreased RV preload and increased RV afterload, decreased splanchnic blood flow, increased ICP, fluid retention due to decreased Q, decreased renal blood flow  
 - D – neuropsychiatric complications, insomnia, pain, weakness, PTSD
 # Overview
-![[intubation-timeline.svg|Timeline of intubation. Assessment, optimisation, planning and the checklist come before positioning and pre-oxygenation; apnoeic oxygenation runs from induction until the tube is confirmed, and hypotension is expected from induction onwards. Plans A–D follow the Difficult Airway Society sequence]] ^fig-intubation-timeline
+![[intubation-timeline.svg|Timeline of intubation, with times relative to induction. Assessment, optimisation, planning and the checklist come before positioning and pre-oxygenation; apnoeic oxygenation runs from induction until the tube is confirmed, and hypotension is expected from induction onwards. Times are a guide, from LITFL. Plans A–D follow the Difficult Airway Society sequence]] ^fig-intubation-timeline
 # Equipment
 - Working suction system
 - Bag valve mask and oxygen source already attached
@@ -143,6 +143,7 @@ $$
 - [Apnoeic oxygenation SID • LITFL • CCC Airway](https://litfl.com/apnoeic-oxygenation/)
 - [Intubation and Mechanical Ventilation • LITFL • CCC Ventilation](https://litfl.com/intubation-and-mechanical-ventilation/)
 - [Above the Ears • LITFL • Emergency Procedures](https://litfl.com/above-the-ears/)
+- [Rapid Sequence Intubation (RSI) • LITFL](https://litfl.com/rapid-sequence-intubation-rsi/) Accessed 12/12/2026
 - [Adult Intubation Checklist • LITFL • Resuscitation](https://litfl.com/adult-intubation-checklist/)
 - [Intubation for the critically ill patient - EMCrit Project](https://emcrit.org/ibcc/tube/)
 - [Deranged Physiology: Prevention of Hypoxia During Airway Management](https://derangedphysiology.com/main/required-reading/airway-management/Chapter-116/prevention-hypoxia-during-airway-management)
