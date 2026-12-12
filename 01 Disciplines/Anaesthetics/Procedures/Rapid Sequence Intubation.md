@@ -8,17 +8,16 @@ Rotations:
 date: 2026-12-12
 ---
 # Drugs and Doses
-| Role                     | Drug                                                          | Standard dose         | Shocked patient | Weight basis | Draw up as |
-| ------------------------ | ------------------------------------------------------------- | --------------------- | --------------- | ------------ | ---------- |
-| Induction                | [[Induction Agents#Ketamine\|Ketamine]]                       | 1.5–2 mg/kg IV        | [gap]           | IBW          | [gap]      |
-| Induction                | [[Induction Agents#Propofol\|Propofol]]                       | 1.5 mg/kg IV[^1]      | [gap]           | TBW          | [gap]      |
-| Induction                | Etomidate, if stocked                                         | 0.3–0.4 mg/kg IV[^2]  | [gap]           | TBW          | [gap]      |
-| Paralysis                | [[Neuromuscular Blocking Drugs#Rocuronium\|Rocuronium]]       | 0.6 mg/kg             | [gap]           | [gap]        | [gap]      |
-| Paralysis                | [[Neuromuscular Blocking Drugs#Suxamethonium\|Suxamethonium]] | [gap]                 | [gap]           | [gap]        | [gap]      |
-| Pressor in hand          | [[Pressors#^metaraminol\|Metaraminol]]                        | 0.5–2 mg IV bolus PRN | [gap]           | [gap]        | [gap]      |
-| Pressor in hand          | [[Pressors#^adrenaline\|Adrenaline]] push-dose                | [gap]                 | [gap]           | [gap]        | [gap]      |
-| Post-intubation sedation | [gap: the unit's infusions]                                   | [gap]                 | [gap]           | [gap]        | [gap]      |
-| Rescue                   | [[Sugammadex]]                                                | [gap]                 |                 | [gap]        | [gap]      |
+| Role                     | Drug                                                          | Standard dose      | Shocked patient | Weight basis | Draw up as |
+| ------------------------ | ------------------------------------------------------------- | ------------------ | --------------- | ------------ | ---------- |
+| Induction                | [[Induction Agents#Ketamine\|Ketamine]]                       | 1.5–2 mg/kg        | 0.25-0.5 mg/kg  | IBW          | [gap]      |
+| Induction                | [[Induction Agents#Propofol\|Propofol]]                       | 1.5 mg/kg[^1]      | [gap]           | TBW          | [gap]      |
+| Paralysis                | [[Neuromuscular Blocking Drugs#Rocuronium\|Rocuronium]]       | 1.0—1.2 mg/kg      | [gap]           | IBW          | [gap]      |
+| Paralysis                | [[Neuromuscular Blocking Drugs#Suxamethonium\|Suxamethonium]] | 1.0—2.0 mg/kg      | [gap]           | TBW          | [gap]      |
+| Pressor in hand          | [[Pressors#^metaraminol\|Metaraminol]]                        | 0.5–2 mg bolus PRN | [gap]           | [gap]        | [gap]      |
+| Pressor in hand          | [[Pressors#^adrenaline\|Adrenaline]] push-dose                | [gap]              | [gap]           | [gap]        | [gap]      |
+| Post-intubation sedation | [gap: the unit's infusions]                                   | [gap]              | [gap]           | [gap]        | [gap]      |
+| Rescue                   | [[Sugammadex]]                                                | [gap]              |                 | [gap]        | [gap]      |
 
 - Department: [gap: which dose card or drug chart this matches]
 
