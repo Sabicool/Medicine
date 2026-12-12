@@ -100,8 +100,9 @@ $$
 
 ![[bvm-peep-valve-prongs.svg|Sealed bag-valve mask with a PEEP valve. The valve only caps pressure: a breathing patient gets PEEP on expiration but loses it on each inhalation, an apnoeic patient gets none, and nasal prongs under the mask supply the flow that generates CPAP, a makeshift CPAP in a breathing patient (traces qualitative). Bag-valve assembly, PEEP valve and patient adapted from Open Critical Care and WHO, CC BY 4.0]] ^fig-bvm-peep-valve-prongs
 # Induction
-- Typically in rapid sequence intubation, recuronium and ketamine is used
-	- Administer rocuronium immediately before ketamine (without any flushes in between) as this limits the sedation lag time
+- Typically in rapid sequence intubation, rocuronium and ketamine are used
+	- Either can go first if given back to back; agree on the order at the checklist
+	- Rocuronium immediately before ketamine (without any flushes in between) limits the sedation lag time, but needs reliable IV access since the risk is paralysis before sedation
 # Intubation Procedure
 - Remove the patient’s upper and lower dentures if present ensuring they are nearby if needing to return to bag-valve mask ventilation
 - Stand far enough from the patient to facilitate binocular vision
@@ -147,6 +148,8 @@ $$
 - [Adult Intubation Checklist • LITFL • Resuscitation](https://litfl.com/adult-intubation-checklist/)
 - [Intubation for the critically ill patient - EMCrit Project](https://emcrit.org/ibcc/tube/)
 - [Deranged Physiology: Prevention of Hypoxia During Airway Management](https://derangedphysiology.com/main/required-reading/airway-management/Chapter-116/prevention-hypoxia-during-airway-management)
+- [Driver BE et al. Drug Order in Rapid Sequence Intubation. Acad Emerg Med 2019](https://doi.org/10.1111/acem.13723) Accessed 12/12/2026
+- [Catoire P et al. Effect of administration sequence of induction agents on first-attempt failure during emergency intubation. Acad Emerg Med 2025](https://doi.org/10.1111/acem.15031) Accessed 12/12/2026
 - Kabrhel, C., Thomsen, T.W., Setnik, G.S., Walls, R.M., 2007. Orotracheal Intubation. New England Journal of Medicine 356, e15. [https://doi.org/10.1056/NEJMvcm063574](https://doi.org/10.1056/NEJMvcm063574)
 
 [^1]: Bolusing calcium can sometimes elicit emesis, so be cautious with calcium boluses before intubation
