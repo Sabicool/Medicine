@@ -52,6 +52,9 @@ tags:
 	- Critically ill patients requiring full ventilatory support and in whom fluctuations in $V_{\text{T}}$ is undesirable
 
 ![[Pasted image 20260415224535.png]]
+
+- For restrictive lung diseases, assist control with volume or pressure control is the mode of choice [@owensVentilatorBook2021]
+
 # Intermittent Mandatory Ventilation (IMV)
 - Not continuously mandatory, the patient can decide their own respiratory rate and take a number of pressure supported breaths; the machine also gives a set number of mandatory breaths
 - Advantages:

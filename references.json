@@ -133,6 +133,29 @@
   "volume": "0"
  },
  {
+  "id": "owensVentilatorBook2021",
+  "author": [
+   {
+    "family": "Owens",
+    "given": "William"
+   }
+  ],
+  "citation-key": "owensVentilatorBook2021",
+  "issued": {
+   "date-parts": [
+    [
+     "2021",
+     5,
+     19
+    ]
+   ]
+  },
+  "language": "en",
+  "publisher": "First Draught Press",
+  "title": "The Ventilator Book",
+  "type": "book"
+ },
+ {
   "id": "sprigingsAcuteMedicinePractical2017",
   "author": [
    {
