@@ -1,7 +1,7 @@
 ---
 tags:
   - cards
-date: 2026-12-05
+date: 2026-12-12
 ---
 # Definition
 - The purpose of an airway assessment is to predict and plan for a difficult airway
@@ -171,3 +171,4 @@ There are nine core airway management considerations:
 - [Intubation for the critically ill patient - EMCrit Project](https://emcrit.org/ibcc/tube/) - Internet Book of Critical Care - Josh Farkas - Last Updated 12 August 2026 - Accessed 5 December 2026
 
 [^1]: More on the definition of the anatomically difficult airway can be read at [Recognition of the anatomically difficult airway](https://derangedphysiology.com/main/required-reading/airway-management/Chapter-111/recognition-anatomically-difficult-airway)
+
