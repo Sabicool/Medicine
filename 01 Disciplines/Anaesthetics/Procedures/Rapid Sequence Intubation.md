@@ -10,17 +10,17 @@ date: 2026-12-13
 # Drugs and Doses
 | Role                     | Drug                                                          | Standard dose      | Shocked patient | Onset   | Duration                                    | Weight basis | Draw up as |
 | ------------------------ | ------------------------------------------------------------- | ------------------ | --------------- | ------- | ------------------------------------------- | ------------ | ---------- |
-| Induction                | [[Induction Agents#Ketamine\|Ketamine]]                       | 1.5–2 mg/kg        | 0.25-0.5 mg/kg  | 60—90 s | 10—20 min                                   | IBW          | [gap]      |
-| Induction                | [[Induction Agents#Propofol\|Propofol]]                       | 1.5 mg/kg[^1]      |                 | 15—45 s | 5—10 min                                    | TBW          | [gap]      |
+| Induction                | [[Induction Agents#Ketamine\|Ketamine]]                       | 1.5–2 mg/kg        | 0.25-0.5 mg/kg  | 60—90 s | 10—20 min                                   | IBW          |            |
+| Induction                | [[Induction Agents#Propofol\|Propofol]]                       | 1.5 mg/kg[^1]      |                 | 15—45 s | 5—10 min                                    | TBW          |            |
 | Induction                | [[Induction Agents#Thiopentone\|Thiopentene]]                 | 3—5 mg/kg          |                 | 30—45 s | 5—10 min                                    | TBW          |            |
 |                          | [[Opioids#Fentanyl\|Fentanyl]]                                | 2—10 mcg/kg        |                 | <60 s   | 30 min for 1—2 mcg/kg<br><br>Dose dependent | TBW          |            |
 |                          | [[Benzodiazepines#Midazolam\|Midazolam]]                      | 0.3 mg/kg          |                 | 60—90 s | 15—30 min                                   | TBW          |            |
-| Paralysis                | [[Neuromuscular Blocking Drugs#Rocuronium\|Rocuronium]]       | 1.0—1.2 mg/kg      | [gap]           |         |                                             | IBW          | [gap]      |
-| Paralysis                | [[Neuromuscular Blocking Drugs#Suxamethonium\|Suxamethonium]] | 1.0—2.0 mg/kg      | [gap]           |         |                                             | TBW          | [gap]      |
-| Pressor in hand          | [[Pressors#^metaraminol\|Metaraminol]]                        | 0.5–2 mg bolus PRN | [gap]           |         |                                             | [gap]        | [gap]      |
-| Pressor in hand          | [[Pressors#^adrenaline\|Adrenaline]] push-dose                | [gap]              | [gap]           |         |                                             | [gap]        | [gap]      |
-| Post-intubation sedation | [gap: the unit's infusions]                                   | [gap]              | [gap]           |         |                                             | [gap]        | [gap]      |
-| Rescue                   | [[Sugammadex]]                                                | [gap]              |                 |         |                                             | [gap]        | [gap]      |
+| Paralysis                | [[Neuromuscular Blocking Drugs#Rocuronium\|Rocuronium]]       | 1.0—1.2 mg/kg      |                 | 60 s    |                                             | IBW          |            |
+| Paralysis                | [[Neuromuscular Blocking Drugs#Suxamethonium\|Suxamethonium]] | 1.0—2.0 mg/kg      |                 | 45—60 s | 6—10 min                                    | TBW          |            |
+| Pressor in hand          | [[Pressors#^metaraminol\|Metaraminol]]                        | 0.5–2 mg bolus PRN |                 |         |                                             |              |            |
+| Pressor in hand          | [[Pressors#^adrenaline\|Adrenaline]] push-dose                |                    |                 |         |                                             |              |            |
+| Post-intubation sedation |                                                               |                    |                 |         |                                             |              |            |
+| Rescue                   | [[Sugammadex]]                                                |                    |                 |         |                                             |              |            |
 
 - Department: [gap: which dose card or drug chart this matches]
 
