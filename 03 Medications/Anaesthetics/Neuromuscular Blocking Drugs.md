@@ -1,5 +1,5 @@
 ---
-date: 2026-12-06
+date: 2026-12-13
 Rotations:
   - "[[02 Rotations/Anaesthetics|Anaesthetics]]"
   - "[[02 Rotations/Intensive Care Unit|Intensive Care Unit]]"
@@ -109,7 +109,7 @@ tags:
 
 ## Effects
 - [gap]
-
+- Absence of fasciculations decreases oxygen consumption
 ## Adverse
 - [gap]
 

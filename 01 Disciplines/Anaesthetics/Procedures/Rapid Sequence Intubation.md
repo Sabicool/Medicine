@@ -15,7 +15,7 @@ date: 2026-12-13
 | Induction                | [[Induction Agents#Thiopentone\|Thiopentene]]                 | 3—5 mg/kg          |                 | 30—45 s | 5—10 min                                    | TBW          |            |
 |                          | [[Opioids#Fentanyl\|Fentanyl]]                                | 2—10 mcg/kg        |                 | <60 s   | 30 min for 1—2 mcg/kg<br><br>Dose dependent | TBW          |            |
 |                          | [[Benzodiazepines#Midazolam\|Midazolam]]                      | 0.3 mg/kg          |                 | 60—90 s | 15—30 min                                   | TBW          |            |
-| Paralysis                | [[Neuromuscular Blocking Drugs#Rocuronium\|Rocuronium]]       | 1.0—1.2 mg/kg      |                 | 60 s    |                                             | IBW          |            |
+| Paralysis                | [[Neuromuscular Blocking Drugs#Rocuronium\|Rocuronium]]       | 1.0—1.2[^3] mg/kg      |                 | 60 s    |                                             | IBW          |            |
 | Paralysis                | [[Neuromuscular Blocking Drugs#Suxamethonium\|Suxamethonium]] | 1.0—2.0 mg/kg      |                 | 45—60 s | 6—10 min                                    | TBW          |            |
 | Pressor in hand          | [[Pressors#^metaraminol\|Metaraminol]]                        | 0.5–2 mg bolus PRN |                 |         |                                             |              |            |
 | Pressor in hand          | [[Pressors#^adrenaline\|Adrenaline]] push-dose                |                    |                 |         |                                             |              |            |
@@ -51,3 +51,4 @@ Ketamine or Etomidate for Tracheal Intubation of Critically Ill Adults Casey. NE
 
 [^1]: Typically calculated using 1-2.5 mg/kg IBW + 0.4 x TBW but 1.5 x TBW is the simplified version
 [^2]: Reduce to 0.15-0.2 mg/kg in the elderly
+[^3]: As per the video in this video on this website [Paralytics for Intubation of the Critically Ill SID • LITFL • CCC Airway](https://litfl.com/paralytics-for-intubation-of-the-critically-ill/), there is a faster onset of action with higher doses of rocuronium; hence why 0.6 mg/kg is not listed as the dose for RSI for rocuronium
