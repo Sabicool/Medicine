@@ -3,7 +3,7 @@ Rotations:
   - "[[Intensive Care Unit]]"
   - "[[Anaesthetics]]"
   - "[[Emergency Medicine]]"
-date: 2026-12-05
+date: 2026-12-13
 ---
 # Overview
 - Run as a team timeout immediately before induction: team leader reads each item aloud and the responsible person answers "check"
@@ -42,6 +42,7 @@ date: 2026-12-05
 - 10 mL syringe and tie
 - Rescue: SGA with size chosen, difficult airway trolley, front of neck access kit located
 - Ventilator checked with settings ready
+- Stethoscope
 # Team
 - Roles allocated:
 	- Team leader and scribe
@@ -76,6 +77,13 @@ date: 2026-12-05
 > - **C:** two-person bag-mask ventilation with adjuncts
 > - **D:** CICO and front of neck access
 
+- Other elements to discuss with the team:
+	- Features suggestive of a difficult airway
+	- Interventions if blood pressure or haemodynamics worsen
+	- Whether senior medical staff are aware, if the duty anaesthetist is aware 
+	- Location of a difficult airway trolley
 # Sources
 - [ACI ECI Airway Checklist](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/621661/ACI-ECI-Airway-checklist.pdf) Accessed 05/12/2026
+- [Rapid Sequence Induction in ICU Part 1: Equipment & Preparation - YouTube](https://www.youtube.com/watch?v=gpyZ1smNje0&list=TLPQMTMxMjIwMjb8tPjQ6ET15Q&index=3)
+- [Rapid Sequence Induction in ICU Part 2: Intubation - YouTube](https://www.youtube.com/watch?v=qoxp5cUmdJk&list=TLPQMTMxMjIwMjb8tPjQ6ET15Q&index=3)
 - [Janz DR et al. A Multicenter Randomized Trial of a Checklist for Endotracheal Intubation of Critically Ill Adults. Chest 2018](https://doi.org/10.1016/j.chest.2017.08.1163) Accessed 05/12/2026 Found via Heidi Evidence

@@ -13,14 +13,14 @@ date: 2026-12-13
 | Induction                | [[Induction Agents#Ketamine\|Ketamine]]                       | 1.5–2 mg/kg        | 0.25-0.5 mg/kg  | 60—90 s | 10—20 min                                   | IBW          |            |
 | Induction                | [[Induction Agents#Propofol\|Propofol]]                       | 1.5 mg/kg[^1]      |                 | 15—45 s | 5—10 min                                    | TBW          |            |
 | Induction                | [[Induction Agents#Thiopentone\|Thiopentene]]                 | 3—5 mg/kg          |                 | 30—45 s | 5—10 min                                    | TBW          |            |
-|                          | [[Opioids#Fentanyl\|Fentanyl]]                                | 2—10 mcg/kg        |                 | <60 s   | 30 min for 1—2 mcg/kg<br><br>Dose dependent | TBW          |            |
-|                          | [[Benzodiazepines#Midazolam\|Midazolam]]                      | 0.3 mg/kg          |                 | 60—90 s | 15—30 min                                   | TBW          |            |
-| Paralysis                | [[Neuromuscular Blocking Drugs#Rocuronium\|Rocuronium]]       | 1.0—1.2[^3] mg/kg      |                 | 60 s    |                                             | IBW          |            |
+| Analgesia                | [[Opioids#Fentanyl\|Fentanyl]]                                | 2—10 mcg/kg        |                 | <60 s   | 30 min for 1—2 mcg/kg<br><br>Dose dependent | TBW          |            |
+| Sedation                 | [[Benzodiazepines#Midazolam\|Midazolam]]                      | 0.3 mg/kg          |                 | 60—90 s | 15—30 min                                   | TBW          |            |
+| Paralysis                | [[Neuromuscular Blocking Drugs#Rocuronium\|Rocuronium]]       | 1.0—1.2[^3] mg/kg  |                 | 60 s    |                                             | IBW          |            |
 | Paralysis                | [[Neuromuscular Blocking Drugs#Suxamethonium\|Suxamethonium]] | 1.0—2.0 mg/kg      |                 | 45—60 s | 6—10 min                                    | TBW          |            |
-| Pressor in hand          | [[Pressors#^metaraminol\|Metaraminol]]                        | 0.5–2 mg bolus PRN |                 |         |                                             |              |            |
+| Pressor in hand          | [[Pressors#^metaraminol\|Metaraminol]]                        | 0.5–2 mg bolus PRN |                 | 1—2 min | 20—60 min                                   |              |            |
 | Pressor in hand          | [[Pressors#^adrenaline\|Adrenaline]] push-dose                |                    |                 |         |                                             |              |            |
 | Post-intubation sedation |                                                               |                    |                 |         |                                             |              |            |
-| Rescue                   | [[Sugammadex]]                                                |                    |                 |         |                                             |              |            |
+| Rescue                   | [[Sugammadex]]                                                | 16 mg/kg           |                 | ~90 s   |                                             |              |            |
 
 - Department: 
 
@@ -48,6 +48,7 @@ Ketamine or Etomidate for Tracheal Intubation of Critically Ill Adults Casey. NE
 # Source
 - [RSI Drug Dose Calculator \| Rapid Sequence Intubation](https://dosepilot.com/calc/rsi-drug-dose-calculator/)
 - [@scarthDrugsAnaesthesiaIntensive2025]
+- [Rapid Sequence Induction in ICU Part 1: Equipment & Preparation - YouTube](https://www.youtube.com/watch?v=gpyZ1smNje0&list=TLPQMTMxMjIwMjb8tPjQ6ET15Q&index=3)
 
 [^1]: Typically calculated using 1-2.5 mg/kg IBW + 0.4 x TBW but 1.5 x TBW is the simplified version
 [^2]: Reduce to 0.15-0.2 mg/kg in the elderly

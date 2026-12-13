@@ -1,5 +1,5 @@
 ---
-date: 2026-11-06
+date: 2026-12-13
 Rotations:
   - "[[Intensive Care Unit]]"
   - "[[Emergency Medicine]]"
@@ -45,7 +45,7 @@ aliases:
 ^metaraminol
 
 > [!NOTE] Ephedrine
-> Bolus: [gap]
+> Bolus: 
 > - Mixed-acting: direct $\alpha$ and $\beta$ agonist, also releases noradrenaline from nerve terminals
 > - ↑ HR, ↑ cardiac output, ↑ BP, ↑ coronary blood flow, bronchodilation
 > - Tachyphylaxis with repeated doses as noradrenaline stores deplete
