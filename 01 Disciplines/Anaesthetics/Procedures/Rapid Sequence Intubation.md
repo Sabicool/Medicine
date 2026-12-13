@@ -22,7 +22,7 @@ date: 2026-12-13
 | Post-intubation sedation |                                                               |                    |                 |         |                                             |              |            |
 | Rescue                   | [[Sugammadex]]                                                |                    |                 |         |                                             |              |            |
 
-- Department: [gap: which dose card or drug chart this matches]
+- Department: 
 
 ## Doses by Weight
 | Drug          | 60 kg | 80 kg | 100 kg |
@@ -34,9 +34,9 @@ date: 2026-12-13
 | Metaraminol   | [gap] | [gap] | [gap]  |
 
 ## Shocked Patient
-- Lower induction dose: [gap: by how much, and why]
-- Paralytic dose: [gap: what changes, and why]
-- Pressor drawn up or running before induction: [gap: which one, and at what dose]
+- Lower induction dose: 
+- Paralytic dose: 
+- Pressor drawn up or running before induction: 
 - Ketamine still caused more cardiovascular collapse than etomidate in the RSI trial, see [[#Induction Agent Choice]]
 - Non-drug preparation (risk factors, fluids, low PEEP, calcium) is in [[Pre-Intubation#Optimise Haemodynamics]]
 
