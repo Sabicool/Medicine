@@ -6,6 +6,7 @@ Rotations:
   - "[[02 Rotations/Intensive Care Unit|Intensive Care Unit]]"
   - "[[02 Rotations/Emergency Medicine|Emergency Medicine]]"
 date: 2026-12-13
+nocite: "@scarthDrugsAnaesthesiaIntensive2025"
 ---
 # Drugs and Doses
 | Role                     | Drug                                                          | Standard dose      | Shocked patient | Onset   | Duration                                    | Weight basis | Draw up as |
@@ -47,7 +48,6 @@ Ketamine or Etomidate for Tracheal Intubation of Critically Ill Adults Casey. NE
 - These findings warrant reconsideration of current practice, although the trial does not clarify whether reduced‑dose ketamine, etomidate, or delayed sequence intubation offers a safer alternative for critically ill patients at high risk of cardiovascular collapse
 # Source
 - [RSI Drug Dose Calculator \| Rapid Sequence Intubation](https://dosepilot.com/calc/rsi-drug-dose-calculator/)
-- [@scarthDrugsAnaesthesiaIntensive2025]
 - [Rapid Sequence Induction in ICU Part 1: Equipment & Preparation - YouTube](https://www.youtube.com/watch?v=gpyZ1smNje0&list=TLPQMTMxMjIwMjb8tPjQ6ET15Q&index=3)
 
 [^1]: Typically calculated using 1-2.5 mg/kg IBW + 0.4 x TBW but 1.5 x TBW is the simplified version
