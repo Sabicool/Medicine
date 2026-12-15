@@ -1,7 +1,6 @@
 ---
 date: 2026-08-30
 tags:
-  - cards
 ---
 ![Pyramid dressing overview](https://litfl.com/wp-content/uploads/2026/06/Pyramid-dressing-overview-1024x674.png)
 

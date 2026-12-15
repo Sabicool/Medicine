@@ -3,7 +3,6 @@ date: 2026-11-11
 aliases:
   - TXA
 tags:
-  - cards
 ---
 - Antifibrinolytic: lysine analogue that blocks plasminogen's lysine binding sites, so fibrin isn't broken down
 - Used in trauma, orthopaedics and surgery with significant oozing or blood loss

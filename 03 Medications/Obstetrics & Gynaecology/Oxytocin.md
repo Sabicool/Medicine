@@ -1,7 +1,6 @@
 ---
 date: 2026-11-11
 tags:
-  - cards
 ---
 - Synthetic posterior pituitary hormone
 - Stimulates uterine contraction, for induction of labour and controlling bleeding after caesarean section
