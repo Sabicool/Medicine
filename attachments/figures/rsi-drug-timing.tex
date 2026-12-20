@@ -1,0 +1,52 @@
+% Onset and duration of the RSI drugs on a log time axis: the induction agents,
+% fentanyl and the two paralytics. Values from the RSI note's table (LITFL, Scarth & Smith)
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+  % x = s * log10(minutes / 0.25), so the axis starts at 15 s
+  \def\s{4.0}
+  \newcommand\tx[1]{\s*log10((#1)/0.25)}
+  \def\ybot{-8.1}
+
+  % Grid and axis
+  \foreach \m/\l in {0.25/15 s, 0.5/30 s, 1/1 min, 2/2 min, 5/5 min, 10/10 min, 20/20 min, 60/1 h} {
+    \draw[thin, cicmgrey!35] ({\tx{\m}},0.35) -- ({\tx{\m}},\ybot);
+    \node[label, color=cicmgrey, anchor=north] at ({\tx{\m}},\ybot-0.05) {\l};
+  }
+  \draw[thin, cicmgrey] (0,\ybot) -- ({\tx{60}},\ybot);
+  \node[label, anchor=north] at ({\tx{4}},\ybot-0.55) {time from injection (log scale)};
+
+  % \drug{y}{colour}{onset from}{onset to}{lasts from}{lasts to}{name}{sub}{range text}
+  \newcommand\drug[9]{%
+    \draw[thin, #2!45] (0,#1) -- ({\tx{#3}},#1);
+    \fill[#2!22, rounded corners=0.5mm] ({\tx{#3}},#1-0.26) rectangle ({\tx{#4}},#1+0.26);
+    \fill[#2, rounded corners=0.5mm] ({\tx{#4}},#1-0.26) rectangle ({\tx{#5}},#1+0.26);
+    \fill[#2!40, rounded corners=0.5mm] ({\tx{#5}-0.05},#1-0.26) rectangle ({\tx{#6}},#1+0.26);
+    \node[anchor=east, align=right, font=\small] at (-0.2,#1) {\textbf{#7}\\{\footnotesize\color{cicmgrey}#8}};
+    \node[label, anchor=west] at ({\tx{#6}+0.1},#1) {#9};}
+
+  % Group headings
+  \node[font=\footnotesize\bfseries, color=cicmaccent, anchor=west] at (0,0.15) {Induction};
+  \drug{-0.55}{cicmaccent}{0.25}{0.75}{5}{10}{Propofol}{1.5 mg/kg}{5--10 min}
+  \drug{-1.55}{cicmaccent}{0.5}{0.75}{5}{10}{Thiopentone}{3--5 mg/kg}{5--10 min}
+  \drug{-2.55}{cicmaccent}{1}{1.5}{10}{20}{Ketamine}{1.5--2 mg/kg}{10--20 min}
+  \drug{-3.55}{cicmaccent}{1}{1.5}{15}{30}{Midazolam}{0.1--0.3 mg/kg}{15--30 min}
+
+  \node[font=\footnotesize\bfseries, color=cicmochre, anchor=west] at (0,-4.25) {Analgesia};
+  \drug{-4.95}{cicmochre}{0.5}{1}{30}{30}{Fentanyl}{1--2 mcg/kg}{30 min, dose dependent}
+
+  \node[font=\footnotesize\bfseries, color=cicmblue, anchor=west] at (0,-5.65) {Paralysis};
+  \drug{-6.35}{cicmblue}{0.75}{1}{6}{10}{Suxamethonium}{1--2 mg/kg}{6--10 min}
+  \drug{-7.35}{cicmblue}{1}{1}{17}{60}{Rocuronium}{0.6 mg/kg}{17--60 min}
+
+  % Key
+  \def\yk{-9.55}
+  \fill[cicmgrey!22, rounded corners=0.5mm] (0.4,\yk-0.2) rectangle (1.0,\yk+0.2);
+  \node[label, anchor=west] at (1.1,\yk) {onset};
+  \fill[cicmgrey, rounded corners=0.5mm] (2.6,\yk-0.2) rectangle (3.2,\yk+0.2);
+  \node[label, anchor=west] at (3.3,\yk) {working};
+  \fill[cicmgrey!40, rounded corners=0.5mm] (5.1,\yk-0.2) rectangle (5.7,\yk+0.2);
+  \node[label, anchor=west] at (5.8,\yk) {wearing off};
+\end{tikzpicture}
+\end{document}
