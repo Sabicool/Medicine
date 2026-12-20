@@ -7,6 +7,7 @@ Rotations:
   - "[[02 Rotations/Emergency Medicine|Emergency Medicine]]"
 date: 2026-12-20
 nocite: "@scarthDrugsAnaesthesiaIntensive2025"
+anki-deck: ICU Clinical
 ---
 # Drugs and Doses
 | Role            | Drug                                                          | Standard dose                                                      | Shocked patient                                                                           | Onset   | Duration                                                     | Weight basis | Draw up as                                |
@@ -28,25 +29,32 @@ Post-intubation: analgesia then sedation, see [[Post-Intubation Care]]
 
 > [!cloze]
 > Ketamine dose for RSI is ==1.5–2 mg/kg IBW==, dropping to ==0.25–0.5 mg/kg IBW== in the shocked patient
+> %% anki: 1797765540723 %%
 
 > [!cloze]
 > Rocuronium dose for RSI is ==1.0–1.2 mg/kg IBW==, going up to ==1.6 mg/kg IBW== in the shocked patient
+> %% anki: 1797765540836 %%
 
 > [!cloze]
 > Suxamethonium dose for RSI is ==1–2 mg/kg TBW==, and ==2 mg/kg TBW== in the shocked patient
+> %% anki: 1797765540937 %%
 
 > [!card]- Which RSI drugs are dosed by IBW rather than TBW?
 > Ketamine and rocuronium. Propofol (the simplified dose), thiopentone, fentanyl, midazolam, suxamethonium and sugammadex all go by TBW
+> %% anki: 1797765541039 %%
 
 > [!card]- Why is rocuronium given at 1.0–1.2 mg/kg for RSI rather than the 0.6 mg/kg intubating dose?
 > Onset is faster at the higher dose, which is the point of an RSI
+> %% anki: 1797765541138 %%
 
 > [!cloze]
 > Rescue reversal dose of rocuronium with sugammadex is ==16 mg/kg TBW==
+> %% anki: 1797765541238 %%
 
 > [!card]- Why does post-intubation sedation need to start early after an RSI with rocuronium?
 > Propofol and thiopentone wear off in 5–10 min but rocuronium lasts 17–60 min, so without sedation the patient can be paralysed and aware
 > ![[rsi-drug-timing.svg|Onset and duration of the RSI drugs]]
+> %% anki: 1797765541338 %%
 
 
 ## Doses by Height and Weight
@@ -61,9 +69,11 @@ On the fly, Broca's rule of thumb is height in cm minus 100 for men and minus 10
 
 > [!cloze]
 > IBW (Devine) is ==50 kg== for men or ==45.5 kg== for women, plus ==0.91 × (height in cm − 152.4)==
+> %% anki: 1797765541439 %%
 
 > [!cloze]
 > Broca's rule of thumb for IBW is height in cm minus ==100== for men and minus ==105== for women
+> %% anki: 1797765541538 %%
 
 | Sex | Height | IBW | Ketamine | Ketamine, shocked | Rocuronium | Rocuronium, shocked |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -98,6 +108,7 @@ On the fly, Broca's rule of thumb is height in cm minus 100 for men and minus 10
 
 > [!card]- Why are induction doses lowered but paralytic doses raised in the shocked patient?
 > Induction agents drop the BP further, so as little as 10% of the usual propofol or thiopentone dose may be enough. Onset for any given dose is also slower in shock, hence paralytic doses go up to keep the onset quick
+> %% anki: 1797765541639 %%
 
 # Induction Agent Choice
 Ketamine or Etomidate for Tracheal Intubation of Critically Ill Adults Casey. NEJM. 2025. doi: 10.1056/NEJMoa2511420
@@ -107,6 +118,7 @@ Ketamine or Etomidate for Tracheal Intubation of Critically Ill Adults Casey. NE
 
 > [!cloze]
 > In the RSI trial, cardiovascular collapse was more common with ==ketamine== than with ==etomidate==, with no difference in ==28-day mortality==
+> %% anki: 1797765541738 %%
 
 # Source
 - [RSI Drug Dose Calculator \| Rapid Sequence Intubation](https://dosepilot.com/calc/rsi-drug-dose-calculator/)
