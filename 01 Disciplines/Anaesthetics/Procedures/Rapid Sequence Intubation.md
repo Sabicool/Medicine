@@ -43,10 +43,9 @@ IBW from height and sex:
 | Metaraminol                | 0.5–2 mg (1–4 mL), not weight-based | same                   | same                  |
 
 ## Shocked Patient
-- Lower induction dose because of the risk of haemodynamic compromise but not that onset is slower in patients with shock
+- Lower induction dose because of the risk of haemodynamic compromise but note that onset is slower in patients with shock
 - Paralytic doses are increased as the usual onset for any given dose will be slower
 - Metabolic acidosis compounded with uncorrected respiratory acidosis from apnoea can be life-threatening and so supported ventilation may be necessary during induction
-- Pressor drawn up or running before induction: 
 - Ketamine still caused more cardiovascular collapse than etomidate in the RSI trial, see [[#Induction Agent Choice]]
 - Non-drug preparation (risk factors, fluids, low PEEP, calcium) is in [[Pre-Intubation#Optimise Haemodynamics]]
 
