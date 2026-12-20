@@ -9,7 +9,10 @@
   \newcommand\tx[1]{\s*log10((#1)/0.25)}
   \def\ybot{-8.1}
 
-  % Grid and axis
+  % Grid and axis. Minor ticks at 3, 4, 6, 7, 8, 9 of each decade, as on log paper,
+  % so the bunching towards each labelled line shows the scale is logarithmic
+  \foreach \m in {0.3, 0.4, 0.6, 0.7, 0.8, 0.9, 3, 4, 6, 7, 8, 9, 30, 40, 50}
+    \draw[thin, cicmgrey] ({\tx{\m}},\ybot) -- ({\tx{\m}},\ybot+0.1);
   \foreach \m/\l in {0.25/15 s, 0.5/30 s, 1/1 min, 2/2 min, 5/5 min, 10/10 min, 20/20 min, 60/1 h} {
     \draw[thin, cicmgrey!35] ({\tx{\m}},0.35) -- ({\tx{\m}},\ybot);
     \node[label, color=cicmgrey, anchor=north] at ({\tx{\m}},\ybot-0.05) {\l};
