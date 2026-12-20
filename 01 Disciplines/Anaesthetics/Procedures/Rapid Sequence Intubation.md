@@ -13,26 +13,35 @@ nocite: "@scarthDrugsAnaesthesiaIntensive2025"
 | ------------------------ | ------------------------------------------------------------- | ------------------ | --------------- | ------- | ------------------------------------------- | ------------ | ---------- |
 | Induction                | [[Induction Agents#Ketamine\|Ketamine]]                       | 1.5–2 mg/kg        | 0.25-0.5 mg/kg  | 60—90 s | 10—20 min                                   | IBW          |            |
 | Induction                | [[Induction Agents#Propofol\|Propofol]]                       | 1.5 mg/kg[^1]      |                 | 15—45 s | 5—10 min                                    | TBW          |            |
-| Induction                | [[Induction Agents#Thiopentone\|Thiopentene]]                 | 3—5 mg/kg          |                 | 30—45 s | 5—10 min                                    | TBW          |            |
+| Induction                | [[Induction Agents#Thiopentone\|Thiopentone]]                 | 3—5 mg/kg          |                 | 30—45 s | 5—10 min                                    | TBW          |            |
 | Analgesia                | [[Opioids#Fentanyl\|Fentanyl]]                                | 2—10 mcg/kg        |                 | <60 s   | 30 min for 1—2 mcg/kg<br><br>Dose dependent | TBW          |            |
-| Sedation                 | [[Benzodiazepines#Midazolam\|Midazolam]]                      | 0.3 mg/kg          |                 | 60—90 s | 15—30 min                                   | TBW          |            |
-| Paralysis                | [[Neuromuscular Blocking Drugs#Rocuronium\|Rocuronium]]       | 1.0—1.2[^3] mg/kg  | 1.6 mg/kg       | 60 s    |                                             | IBW          |            |
-| Paralysis                | [[Neuromuscular Blocking Drugs#Suxamethonium\|Suxamethonium]] | 1.0—2.0 mg/kg      | 2 mg/kg         | 45—60 s | 6—10 min                                    | TBW          |            |
-| Pressor in hand          | [[Pressors#^metaraminol\|Metaraminol]]                        | 0.5–2 mg bolus PRN |                 | 1—2 min | 20—60 min                                   |              |            |
-| Pressor in hand          | [[Pressors#^adrenaline\|Adrenaline]] push-dose                |                    |                 |         |                                             |              |            |
-| Post-intubation sedation |                                                               |                    |                 |         |                                             |              |            |
+| Induction                | [[Benzodiazepines#Midazolam\|Midazolam]]                      | 0.1–0.3 mg/kg      |                 | 60—90 s | 15—30 min                                   | TBW          |            |
+| Paralysis                | [[Neuromuscular Blocking Drugs#Rocuronium\|Rocuronium]]       | 1.0—1.2 mg/kg[^3][^2] | 1.6 mg/kg       | 60 s    |                                             | IBW          | 50 mg/5 mL (10 mg/mL) |
+| Paralysis                | [[Neuromuscular Blocking Drugs#Suxamethonium\|Suxamethonium]] | 1.0—2.0 mg/kg      | 2 mg/kg         | 45—60 s | 6—10 min                                    | TBW          | 100 mg/2 mL (50 mg/mL) |
+| Pressor in hand          | [[Pressors#^metaraminol\|Metaraminol]]                        | 0.5–2 mg bolus PRN |                 | 1—2 min | 20—60 min                                   |              | Premade syringe, 3 mg in 6 mL (0.5 mg/mL) |
+| Pressor in hand          | [[Pressors#^adrenaline\|Adrenaline]] push-dose                |                    |                 |         |                                             |              | 1:1000 (1 mg/mL); push-dose dilution [gap: ask Blacktown] |
 | Rescue                   | [[Sugammadex]]                                                | 16 mg/kg           |                 | ~90 s   |                                             |              |            |
+
+Post-intubation: analgesia then sedation, see [[Post-Intubation Care]]
 
 - Department: 
 
 ## Doses by Weight
-| Drug          | 60 kg | 80 kg | 100 kg |
-| ------------- | ----- | ----- | ------ |
-| Ketamine      | [gap] | [gap] | [gap]  |
-| Propofol      | [gap] | [gap] | [gap]  |
-| Rocuronium    | [gap] | [gap] | [gap]  |
-| Suxamethonium | [gap] | [gap] | [gap]  |
-| Metaraminol   | [gap] | [gap] | [gap]  |
+Columns are the dosing weight from the Weight basis column, not the patient's weight. mL at the trolley concentrations where known.
+
+IBW from height and sex: [gap]
+
+| Drug                     | 60 kg                               | 80 kg                  | 100 kg                 |
+| ------------------------ | ----------------------------------- | ---------------------- | ---------------------- |
+| Ketamine (IBW)           | 90–120 mg                           | 120–160 mg             | 150–200 mg             |
+| Propofol (TBW, simplified) | 90 mg                             | 120 mg                 | 150 mg                 |
+| Thiopentone (TBW)        | 180–300 mg                          | 240–400 mg             | 300–500 mg             |
+| Fentanyl (TBW)           | 120–600 mcg                         | 160–800 mcg            | 200–1000 mcg           |
+| Midazolam (TBW)          | 6–18 mg                             | 8–24 mg                | 10–30 mg               |
+| Rocuronium (IBW)         | 60–72 mg (6–7.2 mL)                 | 80–96 mg (8–9.6 mL)    | 100–120 mg (10–12 mL)  |
+| Suxamethonium (TBW)      | 60–120 mg (1.2–2.4 mL)              | 80–160 mg (1.6–3.2 mL) | 100–200 mg (2–4 mL)    |
+| Sugammadex ([gap] basis) | 960 mg                              | 1280 mg                | 1600 mg                |
+| Metaraminol              | 0.5–2 mg (1–4 mL), not weight-based | same                   | same                   |
 
 ## Shocked Patient
 - Lower induction dose: 
@@ -49,6 +58,7 @@ Ketamine or Etomidate for Tracheal Intubation of Critically Ill Adults Casey. NE
 # Source
 - [RSI Drug Dose Calculator \| Rapid Sequence Intubation](https://dosepilot.com/calc/rsi-drug-dose-calculator/)
 - [Rapid Sequence Induction in ICU Part 1: Equipment & Preparation - YouTube](https://www.youtube.com/watch?v=gpyZ1smNje0&list=TLPQMTMxMjIwMjb8tPjQ6ET15Q&index=3)
+- [Paralytics for Intubation of the Critically Ill • LITFL](https://litfl.com/paralytics-for-intubation-of-the-critically-ill/)
 
 [^1]: Typically calculated using 1-2.5 mg/kg IBW + 0.4 x TBW but 1.5 x TBW is the simplified version
 [^2]: Reduce to 0.15-0.2 mg/kg in the elderly
