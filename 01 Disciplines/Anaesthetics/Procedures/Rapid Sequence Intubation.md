@@ -19,7 +19,7 @@ nocite: "@scarthDrugsAnaesthesiaIntensive2025"
 | Paralysis       | [[Neuromuscular Blocking Drugs#Rocuronium\|Rocuronium]]       | 1.0—1.2 mg/kg[^3][@nicksonRapidSequenceIntubation2019]             | 1.6 mg/kg [@nicksonIntubationHypotensionShock2019]                                        | 60 s    | 17—60 min at 0.6 mg/kg[@scarthDrugsAnaesthesiaIntensive2025] | IBW          | 50 mg/5 mL (10 mg/mL)                     |
 | Paralysis       | [[Neuromuscular Blocking Drugs#Suxamethonium\|Suxamethonium]] | 1.0—2.0 mg/kg[@nicksonRapidSequenceIntubation2019]                 | 2 mg/kg [@nicksonIntubationHypotensionShock2019]                                          | 45—60 s | 6—10 min                                                     | TBW          | 100 mg/2 mL (50 mg/mL)                    |
 | Pressor in hand | [[Pressors#^metaraminol\|Metaraminol]]                        | 0.5–2 mg bolus PRN[@nicksonRapidSequenceIntubation2019]            |                                                                                           | 1—2 min | 20—60 min                                                    |              | Premade syringe, 3 mg in 6 mL (0.5 mg/mL) |
-| Pressor in hand | [[Pressors#^adrenaline\|Adrenaline]] push-dose                | [gap: push-dose bolus; not the 0.1–1 mg arrest dose]               |                                                                                           |         |                                                              |              | 1:1000 (1 mg/mL); push-dose dilution      |
+| Pressor in hand | [[Pressors#^adrenaline\|Adrenaline]] push-dose                |                                                                    |                                                                                           |         |                                                              |              | 1:1000 (1 mg/mL); push-dose dilution      |
 | Rescue          | [[Sugammadex]]                                                | 16 mg/kg for rescue reversal[@scarthDrugsAnaesthesiaIntensive2025] |                                                                                           | ~90 s   |                                                              | TBW[^4]      |                                           |
 
 Post-intubation: analgesia then sedation, see [[Post-Intubation Care]]
@@ -27,13 +27,13 @@ Post-intubation: analgesia then sedation, see [[Post-Intubation Care]]
 ![[rsi-drug-timing.svg|Onset and duration of the RSI drugs on a log time axis, at the doses shown. Propofol and thiopentone wear off in 5–10 minutes while rocuronium lasts 17–60 minutes even at 0.6 mg/kg, so post-intubation sedation has to be running before the induction agent wears off. Values from the table above]] ^fig-rsi-drug-timing
 
 > [!cloze]
-> Ketamine for RSI is ==1.5–2 mg/kg IBW==, dropping to ==0.25–0.5 mg/kg IBW== in the shocked patient
+> Ketamine dose for RSI is ==1.5–2 mg/kg IBW==, dropping to ==0.25–0.5 mg/kg IBW== in the shocked patient
 
 > [!cloze]
-> Rocuronium for RSI is ==1.0–1.2 mg/kg IBW==, going up to ==1.6 mg/kg IBW== in the shocked patient
+> Rocuronium dose for RSI is ==1.0–1.2 mg/kg IBW==, going up to ==1.6 mg/kg IBW== in the shocked patient
 
 > [!cloze]
-> Suxamethonium for RSI is ==1–2 mg/kg TBW==, and ==2 mg/kg TBW== in the shocked patient
+> Suxamethonium dose for RSI is ==1–2 mg/kg TBW==, and ==2 mg/kg TBW== in the shocked patient
 
 > [!card]- Which RSI drugs are dosed by IBW rather than TBW?
 > Ketamine and rocuronium. Propofol (the simplified dose), thiopentone, fentanyl, midazolam, suxamethonium and sugammadex all go by TBW
@@ -42,45 +42,52 @@ Post-intubation: analgesia then sedation, see [[Post-Intubation Care]]
 > Onset is faster at the higher dose, which is the point of an RSI
 
 > [!cloze]
-> Rescue reversal of rocuronium with sugammadex is ==16 mg/kg TBW==
+> Rescue reversal dose of rocuronium with sugammadex is ==16 mg/kg TBW==
 
 > [!card]- Why does post-intubation sedation need to start early after an RSI with rocuronium?
 > Propofol and thiopentone wear off in 5–10 min but rocuronium lasts 17–60 min, so without sedation the patient can be paralysed and aware
 > ![[rsi-drug-timing.svg|Onset and duration of the RSI drugs]]
 
 
-## Doses by Weight
-Columns are the dosing weight from the Weight basis column, not the patient's weight. mL at the trolley concentrations where known.
+## Doses by Height and Weight
+Ketamine and rocuronium are dosed by IBW, which comes from height and sex, so they're tabled by height. Everything else goes by TBW, so those are tabled by the patient's actual weight. mL at the trolley concentrations where known.
 
+### IBW Drugs by Height
 IBW from height and sex (Devine formula, the same as predicted body weight for ventilator settings):
 - **Male:** 50 + 0.91 × (height in cm − 152.4)
 - **Female:** 45.5 + 0.91 × (height in cm − 152.4)
 
-So a 175 cm man is about 71 kg IBW and a 165 cm woman about 57 kg.
+On the fly, Broca's rule of thumb is height in cm minus 100 for men and minus 105 for women. It runs a few kg high (75 kg rather than 71 kg for a 175 cm man) and more so the taller the patient, although that's still within the 1.0–1.2 mg/kg range for rocuronium.
 
 > [!cloze]
 > IBW (Devine) is ==50 kg== for men or ==45.5 kg== for women, plus ==0.91 × (height in cm − 152.4)==
 
+> [!cloze]
+> Broca's rule of thumb for IBW is height in cm minus ==100== for men and minus ==105== for women
 
-| Drug                       | 60 kg                               | 80 kg                  | 100 kg                |
-| -------------------------- | ----------------------------------- | ---------------------- | --------------------- |
-| Ketamine (IBW)             | 90–120 mg                           | 120–160 mg             | 150–200 mg            |
-| Propofol (TBW, simplified) | 90 mg                               | 120 mg                 | 150 mg                |
-| Thiopentone (TBW)          | 180–300 mg                          | 240–400 mg             | 300–500 mg            |
-| Fentanyl (TBW)             | 120–600 mcg                         | 160–800 mcg            | 200–1000 mcg          |
-| Midazolam (TBW)            | 6–18 mg                             | 8–24 mg                | 10–30 mg              |
-| Rocuronium (IBW)           | 60–72 mg (6–7.2 mL)                 | 80–96 mg (8–9.6 mL)    | 100–120 mg (10–12 mL) |
-| Suxamethonium (TBW)        | 60–120 mg (1.2–2.4 mL)              | 80–160 mg (1.6–3.2 mL) | 100–200 mg (2–4 mL)   |
-| Sugammadex (TBW)           | 960 mg                              | 1280 mg                | 1600 mg               |
-| Metaraminol                | 0.5–2 mg (1–4 mL), not weight-based | same                   | same                  |
+| Sex | Height | IBW | Ketamine | Ketamine, shocked | Rocuronium | Rocuronium, shocked |
+| --- | --- | --- | --- | --- | --- | --- |
+| Male | 155 cm | 52 kg | 80–105 mg | 13–26 mg | 52–62 mg (5.2–6.2 mL) | 83 mg (8.3 mL) |
+| Male | 165 cm | 61 kg | 90–120 mg | 15–30 mg | 61–73 mg (6.1–7.3 mL) | 98 mg (9.8 mL) |
+| Male | 175 cm | 71 kg | 105–140 mg | 18–36 mg | 71–85 mg (7.1–8.5 mL) | 114 mg (11.4 mL) |
+| Male | 185 cm | 80 kg | 120–160 mg | 20–40 mg | 80–96 mg (8.0–9.6 mL) | 128 mg (12.8 mL) |
+| Female | 155 cm | 48 kg | 70–95 mg | 12–24 mg | 48–58 mg (4.8–5.8 mL) | 77 mg (7.7 mL) |
+| Female | 165 cm | 57 kg | 85–115 mg | 14–28 mg | 57–68 mg (5.7–6.8 mL) | 91 mg (9.1 mL) |
+| Female | 175 cm | 66 kg | 100–130 mg | 16–33 mg | 66–79 mg (6.6–7.9 mL) | 106 mg (10.6 mL) |
+| Female | 185 cm | 75 kg | 110–150 mg | 19–38 mg | 75–90 mg (7.5–9.0 mL) | 120 mg (12.0 mL) |
 
-In the shocked patient:
+### TBW Drugs by Weight
 
-| Drug                | 60 kg                   | 80 kg                   | 100 kg                 |
-| ------------------- | ----------------------- | ----------------------- | ---------------------- |
-| Ketamine (IBW)      | 15–30 mg                | 20–40 mg                | 25–50 mg               |
-| Rocuronium (IBW)    | 96 mg (9.6 mL)          | 128 mg (12.8 mL)        | 160 mg (16 mL)         |
-| Suxamethonium (TBW) | 120 mg (2.4 mL)         | 160 mg (3.2 mL)         | 200 mg (4 mL)          |
+| Drug                          | 60 kg                               | 80 kg                  | 100 kg                |
+| ----------------------------- | ----------------------------------- | ---------------------- | --------------------- |
+| Propofol (simplified)         | 90 mg                               | 120 mg                 | 150 mg                |
+| Thiopentone                   | 180–300 mg                          | 240–400 mg             | 300–500 mg            |
+| Fentanyl                      | 120–600 mcg                         | 160–800 mcg            | 200–1000 mcg          |
+| Midazolam                     | 6–18 mg                             | 8–24 mg                | 10–30 mg              |
+| Suxamethonium                 | 60–120 mg (1.2–2.4 mL)              | 80–160 mg (1.6–3.2 mL) | 100–200 mg (2–4 mL)   |
+| Suxamethonium, shocked        | 120 mg (2.4 mL)                     | 160 mg (3.2 mL)        | 200 mg (4 mL)         |
+| Sugammadex                    | 960 mg                              | 1280 mg                | 1600 mg               |
+| Metaraminol (not weight-based) | 0.5–2 mg (1–4 mL)                  | same                   | same                  |
 
 ## Shocked Patient
 - Lower induction dose because of the risk of haemodynamic compromise but note that onset is slower in patients with shock
