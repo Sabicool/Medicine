@@ -13,13 +13,13 @@ tags:
 	- Aminosteroids: rocuronium, vecuronium, pancuronium
 	- Benzylisoquinoliniums: atracurium, cisatracurium, mivacurium
 - Suxamethonium is the only depolarising drug
-- Doses are typically based on lean body weight
+- Weight basis differs by drug: IBW for rocuronium and TBW for suxamethonium (LITFL)
 - Non-depolarising blockade is reversed by neostigmine with glycopyrrolate (see [[Acetylcholinesterase Inhibitor]]), or by [[Sugammadex]] for rocuronium and vecuronium
 
 | Drug          | Onset      | Duration | Elimination           | Key feature                               |
 | ------------- | ---------- | -------- | --------------------- | ----------------------------------------- |
-| Suxamethonium | Very rapid | Short    | Plasma cholinesterase | Depolarising; fasciculations, ↑ K⁺        |
-| Rocuronium    | [gap]      | [gap]    | [gap]                 | Reversed by sugammadex                    |
+| Suxamethonium | 45–60 s    | 6–10 min | Plasma cholinesterase | Depolarising; fasciculations, ↑ K⁺        |
+| Rocuronium    | 60 s       | [gap]    | [gap]                 | Reversed by sugammadex                    |
 | Vecuronium    | [gap]      | [gap]    | [gap]                 | Reversed by sugammadex                    |
 | Pancuronium   | [gap]      | [gap]    | [gap]                 | [gap]                                     |
 | Atracurium    | [gap]      | [gap]    | Hofmann elimination   | Independent of renal and hepatic function |
@@ -37,11 +37,11 @@ tags:
 
 # Suxamethonium
 ## Doses
-| Context | Dose  | Notes |
-| ------- | ----- | ----- |
-| RSI     | [gap] |       |
+| Context | Dose          | Notes |
+| ------- | ------------- | ----- |
+| RSI     | 1.0–2.0 mg/kg |       |
 
-- **Weight basis:** [gap]
+- **Weight basis:** TBW (LITFL)
 - **Adjust in:** [gap]
 - **Monitor:** [gap]
 
@@ -84,13 +84,13 @@ tags:
 
 # Rocuronium
 ## Doses
-| Context             | Dose  | Notes |
-| ------------------- | ----- | ----- |
-| RSI                 | [gap] |       |
-| Standard intubation | [gap] |       |
-| Maintenance         | [gap] |       |
+| Context             | Dose          | Notes                                    |
+| ------------------- | ------------- | ---------------------------------------- |
+| RSI                 | 1.0–1.2 mg/kg | Faster onset at higher doses (LITFL)     |
+| Standard intubation | 0.6 mg/kg     | [@scarthDrugsAnaesthesiaIntensive2025]   |
+| Maintenance         | [gap]         |                                          |
 
-- **Weight basis:** [gap]
+- **Weight basis:** IBW (LITFL)
 - **Adjust in:** [gap]
 - **Monitor:** [gap]
 
@@ -237,3 +237,4 @@ tags:
 
 # Sources
 - [Anaesthetic Drugs in 10 minutes! (ALL of them!) [Pharmacology] - YouTube](https://www.youtube.com/watch?v=-UD0y4jdKuc)
+- [Paralytics for Intubation of the Critically Ill • LITFL](https://litfl.com/paralytics-for-intubation-of-the-critically-ill/)
