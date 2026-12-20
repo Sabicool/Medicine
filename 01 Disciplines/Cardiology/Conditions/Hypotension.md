@@ -2,7 +2,7 @@
 Rotations:
   - "[[02 Rotations/Emergency Medicine|Emergency Medicine]]"
   - "[[02 Rotations/Common Ward Calls|Common Ward Calls]]"
-date: 2025-01-28
+date: 2026-12-20
 ---
 -  If considering that the patient is in shock see shock notes: [Shock](01%20Disciplines/Clinical/Emergencies/Shock.md)
 - Note that it is not the absolute BP level that dictates the need to intervention but rather the threat to end-organ function; therefore the **priority is to assess for tissue hypoperfusion**
@@ -282,6 +282,5 @@ date: 2025-01-28
 # Sources
 1. FRCEM AFTBAFFF, FFSEM MCMMbcF, FACEM ACMMc. Marshall & Ruedy’s On Call: Principles & Protocols. 3rd edition. Elsevier; 2016. 648 p. 157
 2. Common reasons for review lecture Pre-internship teaching 2024
-# Footnotes
 
 [^1]: According to On Call
