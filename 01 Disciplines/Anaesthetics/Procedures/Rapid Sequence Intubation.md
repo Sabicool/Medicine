@@ -30,20 +30,20 @@ Columns are the dosing weight from the Weight basis column, not the patient's we
 
 IBW from height and sex: 
 
-| Drug                     | 60 kg                               | 80 kg                  | 100 kg                 |
-| ------------------------ | ----------------------------------- | ---------------------- | ---------------------- |
-| Ketamine (IBW)           | 90–120 mg                           | 120–160 mg             | 150–200 mg             |
-| Propofol (TBW, simplified) | 90 mg                             | 120 mg                 | 150 mg                 |
-| Thiopentone (TBW)        | 180–300 mg                          | 240–400 mg             | 300–500 mg             |
-| Fentanyl (TBW)           | 120–600 mcg                         | 160–800 mcg            | 200–1000 mcg           |
-| Midazolam (TBW)          | 6–18 mg                             | 8–24 mg                | 10–30 mg               |
-| Rocuronium (IBW)         | 60–72 mg (6–7.2 mL)                 | 80–96 mg (8–9.6 mL)    | 100–120 mg (10–12 mL)  |
-| Suxamethonium (TBW)      | 60–120 mg (1.2–2.4 mL)              | 80–160 mg (1.6–3.2 mL) | 100–200 mg (2–4 mL)    |
-| Sugammadex ([gap] basis) | 960 mg                              | 1280 mg                | 1600 mg                |
-| Metaraminol              | 0.5–2 mg (1–4 mL), not weight-based | same                   | same                   |
+| Drug                       | 60 kg                               | 80 kg                  | 100 kg                |
+| -------------------------- | ----------------------------------- | ---------------------- | --------------------- |
+| Ketamine (IBW)             | 90–120 mg                           | 120–160 mg             | 150–200 mg            |
+| Propofol (TBW, simplified) | 90 mg                               | 120 mg                 | 150 mg                |
+| Thiopentone (TBW)          | 180–300 mg                          | 240–400 mg             | 300–500 mg            |
+| Fentanyl (TBW)             | 120–600 mcg                         | 160–800 mcg            | 200–1000 mcg          |
+| Midazolam (TBW)            | 6–18 mg                             | 8–24 mg                | 10–30 mg              |
+| Rocuronium (IBW)           | 60–72 mg (6–7.2 mL)                 | 80–96 mg (8–9.6 mL)    | 100–120 mg (10–12 mL) |
+| Suxamethonium (TBW)        | 60–120 mg (1.2–2.4 mL)              | 80–160 mg (1.6–3.2 mL) | 100–200 mg (2–4 mL)   |
+| Sugammadex                 | 960 mg                              | 1280 mg                | 1600 mg               |
+| Metaraminol                | 0.5–2 mg (1–4 mL), not weight-based | same                   | same                  |
 
 ## Shocked Patient
-- Lower induction dose: 
+- Lower induction dose because of the risk of haemodynamic compromise but not that onset is slower in patients with shock
 - Paralytic doses are increased as the usual onset for any given dose will be slower
 - Metabolic acidosis compounded with uncorrected respiratory acidosis from apnoea can be life-threatening and so supported ventilation may be necessary during induction
 - Pressor drawn up or running before induction: 
