@@ -9,18 +9,18 @@ date: 2026-12-20
 nocite: "@scarthDrugsAnaesthesiaIntensive2025"
 ---
 # Drugs and Doses
-| Role            | Drug                                                          | Standard dose         | Shocked patient | Onset   | Duration                                    | Weight basis | Draw up as                                                |
-| --------------- | ------------------------------------------------------------- | --------------------- | --------------- | ------- | ------------------------------------------- | ------------ | --------------------------------------------------------- |
-| Induction       | [[Induction Agents#Ketamine\|Ketamine]]                       | 1.5–2 mg/kg           | 0.25-0.5 mg/kg  | 60—90 s | 10—20 min                                   | IBW          |                                                           |
-| Induction       | [[Induction Agents#Propofol\|Propofol]]                       | 1.5 mg/kg[^1]         |                 | 15—45 s | 5—10 min                                    | TBW          |                                                           |
-| Induction       | [[Induction Agents#Thiopentone\|Thiopentone]]                 | 3—5 mg/kg             |                 | 30—45 s | 5—10 min                                    | TBW          |                                                           |
-| Analgesia       | [[Opioids#Fentanyl\|Fentanyl]]                                | 2—10 mcg/kg           |                 | <60 s   | 30 min for 1—2 mcg/kg<br><br>Dose dependent | TBW          |                                                           |
-| Induction       | [[Benzodiazepines#Midazolam\|Midazolam]]                      | 0.1–0.3 mg/kg         |                 | 60—90 s | 15—30 min                                   | TBW          |                                                           |
-| Paralysis       | [[Neuromuscular Blocking Drugs#Rocuronium\|Rocuronium]]       | 1.0—1.2 mg/kg[^3][^2] | 1.6 mg/kg       | 60 s    |                                             | IBW          | 50 mg/5 mL (10 mg/mL)                                     |
-| Paralysis       | [[Neuromuscular Blocking Drugs#Suxamethonium\|Suxamethonium]] | 1.0—2.0 mg/kg         | 2 mg/kg         | 45—60 s | 6—10 min                                    | TBW          | 100 mg/2 mL (50 mg/mL)                                    |
-| Pressor in hand | [[Pressors#^metaraminol\|Metaraminol]]                        | 0.5–2 mg bolus PRN    |                 | 1—2 min | 20—60 min                                   |              | Premade syringe, 3 mg in 6 mL (0.5 mg/mL)                 |
-| Pressor in hand | [[Pressors#^adrenaline\|Adrenaline]] push-dose                |                       |                 |         |                                             |              | 1:1000 (1 mg/mL); push-dose dilution [gap: ask Blacktown] |
-| Rescue          | [[Sugammadex]]                                                | 16 mg/kg              |                 | ~90 s   |                                             |              |                                                           |
+| Role            | Drug                                                          | Standard dose         | Shocked patient | Onset   | Duration                                    | Weight basis | Draw up as                                |
+| --------------- | ------------------------------------------------------------- | --------------------- | --------------- | ------- | ------------------------------------------- | ------------ | ----------------------------------------- |
+| Induction       | [[Induction Agents#Ketamine\|Ketamine]]                       | 1.5–2 mg/kg           | 0.25-0.5 mg/kg  | 60—90 s | 10—20 min                                   | IBW          |                                           |
+| Induction       | [[Induction Agents#Propofol\|Propofol]]                       | 1.5 mg/kg[^1]         |                 | 15—45 s | 5—10 min                                    | TBW          |                                           |
+| Induction       | [[Induction Agents#Thiopentone\|Thiopentone]]                 | 3—5 mg/kg             |                 | 30—45 s | 5—10 min                                    | TBW          |                                           |
+| Analgesia       | [[Opioids#Fentanyl\|Fentanyl]]                                | 2—10 mcg/kg           |                 | <60 s   | 30 min for 1—2 mcg/kg<br><br>Dose dependent | TBW          |                                           |
+| Induction       | [[Benzodiazepines#Midazolam\|Midazolam]]                      | 0.1–0.3 mg/kg         |                 | 60—90 s | 15—30 min                                   | TBW          |                                           |
+| Paralysis       | [[Neuromuscular Blocking Drugs#Rocuronium\|Rocuronium]]       | 1.0—1.2 mg/kg[^3][^2] | 1.6 mg/kg       | 60 s    |                                             | IBW          | 50 mg/5 mL (10 mg/mL)                     |
+| Paralysis       | [[Neuromuscular Blocking Drugs#Suxamethonium\|Suxamethonium]] | 1.0—2.0 mg/kg         | 2 mg/kg         | 45—60 s | 6—10 min                                    | TBW          | 100 mg/2 mL (50 mg/mL)                    |
+| Pressor in hand | [[Pressors#^metaraminol\|Metaraminol]]                        | 0.5–2 mg bolus PRN    |                 | 1—2 min | 20—60 min                                   |              | Premade syringe, 3 mg in 6 mL (0.5 mg/mL) |
+| Pressor in hand | [[Pressors#^adrenaline\|Adrenaline]] push-dose                |                       |                 |         |                                             |              | 1:1000 (1 mg/mL); push-dose dilution      |
+| Rescue          | [[Sugammadex]]                                                | 16 mg/kg              |                 | ~90 s   |                                             |              |                                           |
 
 Post-intubation: analgesia then sedation, see [[Post-Intubation Care]]
 
