@@ -133,6 +133,72 @@
   "volume": "0"
  },
  {
+  "id": "nicksonIntubationHypotensionShock2019",
+  "accessed": {
+   "date-parts": [
+    [
+     "2026",
+     12,
+     20
+    ]
+   ]
+  },
+  "author": [
+   {
+    "family": "Nickson",
+    "given": "Chris"
+   }
+  ],
+  "citation-key": "nicksonIntubationHypotensionShock2019",
+  "container-title": "Life in the Fast Lane • LITFL",
+  "issued": {
+   "date-parts": [
+    [
+     "2019",
+     1,
+     1
+    ]
+   ]
+  },
+  "language": "en-US",
+  "title": "Intubation, Hypotension and Shock CCC •",
+  "type": "post-weblog",
+  "URL": "https://litfl.com/intubation-hypotension-and-shock/"
+ },
+ {
+  "id": "nicksonRapidSequenceIntubation2019",
+  "accessed": {
+   "date-parts": [
+    [
+     "2026",
+     12,
+     20
+    ]
+   ]
+  },
+  "author": [
+   {
+    "family": "Nickson",
+    "given": "Chris"
+   }
+  ],
+  "citation-key": "nicksonRapidSequenceIntubation2019",
+  "container-title": "Life in the Fast Lane • LITFL",
+  "issued": {
+   "date-parts": [
+    [
+     "2019",
+     1,
+     1
+    ]
+   ]
+  },
+  "language": "en-US",
+  "title": "Rapid Sequence Intubation (RSI) CCC •",
+  "type": "post-weblog",
+  "URL": "https://litfl.com/rapid-sequence-intubation-rsi/"
+ },
+ {
   "id": "owensVentilatorBook2021",
   "author": [
    {
