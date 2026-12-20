@@ -44,7 +44,8 @@ IBW from height and sex:
 
 ## Shocked Patient
 - Lower induction dose: 
-- Paralytic dose: 
+- Paralytic doses are increased as the usual onset for any given dose will be slower
+- Metabolic acidosis compounded with uncorrected respiratory acidosis from apnoea can be life-threatening and so supported ventilation may be necessary during induction
 - Pressor drawn up or running before induction: 
 - Ketamine still caused more cardiovascular collapse than etomidate in the RSI trial, see [[#Induction Agent Choice]]
 - Non-drug preparation (risk factors, fluids, low PEEP, calcium) is in [[Pre-Intubation#Optimise Haemodynamics]]
