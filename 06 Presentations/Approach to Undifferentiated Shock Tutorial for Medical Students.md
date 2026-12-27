@@ -4,7 +4,7 @@ aliases:
 Rotations:
   - "[[02 Rotations/Emergency Medicine|Emergency Medicine]]"
   - "[[02 Rotations/Intensive Care Unit|Intensive Care Unit]]"
-date: 2026-12-15
+date: 2026-12-27
 description: A case-based tutorial for final year medical students
 author: Sabiqul Hoque
 slides: true
