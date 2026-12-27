@@ -1,0 +1,21 @@
+% The central venous pressure waveform timed against the ECG
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}\begin{tikzpicture}
+\draw[cicmgrey!60!cicmink] (0.000,3.900) -- (0.490,3.900) -- (0.770,4.108) -- (1.050,3.900) -- (1.575,3.900) -- (1.645,3.744) -- (1.785,5.200) -- (1.925,3.614) -- (2.030,3.900) -- (2.940,3.900) -- (3.500,4.238) -- (3.990,3.900) -- (7.000,3.900) -- (7.000,3.900) -- (7.490,3.900) -- (7.770,4.108) -- (8.050,3.900) -- (8.575,3.900) -- (8.645,3.744) -- (8.785,5.200) -- (8.925,3.614) -- (9.030,3.900) -- (9.940,3.900) -- (10.500,4.238) -- (10.990,3.900) -- (14.000,3.900);
+\draw[thick,cicmaccent] plot[smooth,tension=0.55] coordinates { (0.000,1.350) (0.700,1.410) (1.190,2.760) (1.610,1.650) (1.890,1.560) (2.135,2.040) (2.450,1.260) (2.940,0.360) (3.500,0.960) (4.200,2.160) (4.550,1.860) (5.180,0.660) (5.950,1.080) (7.000,1.350) (7.700,1.410) (8.190,2.760) (8.610,1.650) (8.890,1.560) (9.135,2.040) (9.450,1.260) (9.940,0.360) (10.500,0.960) (11.200,2.160) (11.550,1.860) (12.180,0.660) (12.950,1.080) (14.000,1.350)};
+\foreach \x in {1.75,8.75} \draw[thin,dashed,cicmgrey] (\x,-0.1)--(\x,5.4);
+\foreach \x in {3.99,10.99} \draw[thin,dashed,cicmgrey] (\x,-0.1)--(\x,4.6);
+\node[label] at (0.77,4.4) {P}; \node[label] at (2.15,5.1) {QRS}; \node[label] at (3.5,4.55) {T};
+\node[label,text=cicmaccent] at (1.19,3.1) {\textbf{a}}; \node[label,text=cicmaccent] at (2.25,2.35) {\textbf{c}};
+\node[label,text=cicmaccent] at (2.95,0.0) {\textbf{x}}; \node[label,text=cicmaccent] at (4.2,2.5) {\textbf{v}}; \node[label,text=cicmaccent] at (5.18,0.3) {\textbf{y}};
+\begin{scope}[xshift=7cm]
+\node[font=\footnotesize,align=center,anchor=south] at (1.0,2.95) {atrial\\[-0.6ex]contraction};
+\node[font=\footnotesize,align=left,anchor=south west] at (1.95,2.1) {tricuspid\\[-0.4ex]bulges back};
+\node[font=\footnotesize,align=center,anchor=north] at (2.87,0.22) {atrium relaxes,\\[-0.4ex]RV base descends};
+\node[font=\footnotesize,align=left,anchor=west] at (4.65,2.05) {atrium fills against\\[-0.4ex]a closed tricuspid};
+\node[font=\footnotesize,align=center,anchor=north] at (5.9,0.62) {tricuspid opens};
+\end{scope}
+\draw[<->,thin] (1.75,-0.6)--node[below,label]{RV systole}(3.99,-0.6); \draw[<->,thin] (3.99,-0.6)--node[below,label]{RV diastole}(8.75,-0.6);
+\node[label,rotate=90,anchor=south] at (-0.2,1.4) {CVP}; \node[label,rotate=90,anchor=south] at (-0.2,4.1) {ECG};
+\end{tikzpicture}\end{document}
