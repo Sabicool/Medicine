@@ -72,20 +72,20 @@ $$
 - The volume of blood ejected from the left ventricle during systole
 
 $$
-\begin{align*}
+\begin{aligned}
 \text{SV}&=\text{EDV}-\text{ESV}\\
 \text{EF}&=\frac{\text{SV}}{\text{EDV}}
-\end{align*}
+\end{aligned}
 $$
 # Cardiac Output and Cardiac Index
 - Cardiac output is volume of blood ejected forward from heart per unit time (L/min)
 - Cardiac index is the cardiac output adjusted for estimated body surface area (L/min/m^2)
 	- Normal is 2.5-4.0 L/min/m2
 $$
-\begin{align*}
+\begin{aligned}
 \text{CO} & = \text{SV}\times \text{HR} \\
 \text{CI} & = \frac{\text{CO}}{\text{BSA}}
-\end{align*}
+\end{aligned}
 $$
 - Oxygen delivery ($D\ce{O2}$) is the product of cardiac output and the oxygen content of arterial blood:
 $$
@@ -93,6 +93,36 @@ D\ce{O2}=\text{CO}\times\left(\underbrace{\underset{\text{Hüfner's constant}}{1
 $$
 - If there is adequate arterial $\ce{O2}$ concentration, then cardiac output is the main determinant of $D\ce{O2}$
 	- Inadequate $D\ce{O2}$ to meet $\dot{V}\ce{O2}$ (oxygen uptake) defines [[Shock]]
+# Manipulating Cardiac Output
+- Work through rate, preload, contractility and afterload, and ask whether each is too high or too low ([[#^fig-cardiac-output-levers|Figure]])
+
+![[cardiac-output-levers.svg|The four determinants of cardiac output and what to do when each is too high or too low]] ^fig-cardiac-output-levers
+
+- **Heart rate** (see [[Arrhythmias]])
+	- Too fast shortens diastole, so there's less filling and less coronary perfusion. First decide whether the tachycardia is compensating for something else (e.g. hypovolaemia), as slowing it then drops the cardiac output
+	- Too slow limits output even if stroke volume is normal
+- **Preload** (see [[Fluid Responsiveness]])
+	- Too low: replace volume, but only if they need it and will respond to it
+	- Too high: diuretics, venodilators, or fluid removal with dialysis
+- **Contractility**
+	- Too high raises myocardial oxygen demand, which can cause angina and a type 2 MI
+	- Too low: treat the cause first (e.g. ischaemia, acidosis), then an inotrope (see [[Pressors]]), then mechanical support such as an Impella
+- **Afterload** (see [[Pulmonary Artery Catheterisation#Calculations]] for SVR)
+	- Too high: vasodilators, or a balloon pump, which deflates just before systole so the LV ejects against a lower pressure
+	- Too low: vasopressors
+
+> [!card]- Cardiac output is low. Which four determinants do you work through, and what do you do if each is the problem?
+> - Heart rate: rate control or cardioversion if too fast; atropine, adrenaline, isoprenaline or pacing if too slow
+> - Preload: usually too low, so give volume if they're responsive
+> - Contractility: treat the cause, then an inotrope, then mechanical support
+> - Afterload: usually too high, so a vasodilator or balloon pump
+
+> [!card]- Why shouldn't you slow a compensatory tachycardia?
+> The stroke volume is low, so cardiac output depends on the rate. Slowing it drops the output, so treat the cause instead.
+
+> [!card]- How does an intra-aortic balloon pump reduce afterload?
+> It deflates just before systole, which lowers the aortic pressure the LV has to eject against.
+
 # Frank-Starling Mechanism
 - Stoke volume is dependent upon LV end-diastolic volume
 
@@ -138,4 +168,5 @@ $$
 \end{align*}
 $$
 # Sources
+[Manipulation & Optimization \| Hemodynamics (Part 6) - YouTube](https://www.youtube.com/watch?v=3MkdxjGSdA0)
 [Cardiac Mechanics (preload, afterload, contractility, ejection fraction, and cardiac output) - YouTube](https://www.youtube.com/watch?v=emmf2JYAD-0&list=PLYojB5NEEakWY3ZS0acDMw4nbEZV-y7pk&index=4)

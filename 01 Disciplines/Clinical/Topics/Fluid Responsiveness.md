@@ -71,8 +71,14 @@ Rotations:
 
 ## Pulse Contour Cardiac Output
 - Computer does uses some proprietary formulas to analyse the waveform of the arterial line to estimate stroke volume variation or cardiac output (e.g. FloTrac, LiDCO, PiCCO)
-- Can be performed in spontaneously breathing patients
-- Optimal threshold to predict fluid responsiveness varies by device but generally good predictor
+- **Stroke volume variation (SVV)** is the swing in stroke volume with each ventilator breath. It works the same way as PPV
+	- SVV > 13% suggests the patient is fluid responsive, although the threshold varies by device
+	- Needs the same conditions as PPV, so it's unreliable with spontaneous breaths, arrhythmias or an open chest
+- The cardiac output reading itself can be used in spontaneously breathing patients (e.g. before and after a passive leg raise)
+
+> [!card]- When is stroke volume variation unreliable?
+> Spontaneous breaths, arrhythmias or an open chest, as for PPV.
+
 ## Thermodilution Measurement of Cardiac Output or Index
 - Pulmonary artery catheter used to inject cold saline proximally and measure temperature distally. Formulas are then used to calculate the amount of blood required to dilute the cold bolus based on the temperature to figure out cardiac output and index
 - A 10-15% increase in cardiac output/index before & after a challenge

@@ -1,0 +1,25 @@
+% The four determinants of cardiac output, how each is measured, and what changes it
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}[
+    det/.style = {box, text width=31mm, minimum height=17mm},
+    high/.style = {accent box, text width=31mm, minimum height=23mm},
+    low/.style = {box, fill=cicmpaper, draw=cicmgrey, text width=31mm, minimum height=23mm},
+    side/.style = {label, rotate=90, align=center},
+  ]
+  \node[box, fill=cicmpaper, minimum width=44mm, minimum height=11mm] (co) at (5.7,2.5) {$\mathrm{CO}=\mathrm{HR}\times\mathrm{SV}$};
+  \foreach \x/\n/\t/\s/\h/\l in {
+    0/hr/Heart rate/ECG/{Rate control or\\cardioversion}/{Treat the cause,\\atropine, adrenaline\\or isoprenaline, pacing},
+    3.8/pre/Preload/{CVP, PCWP, IVC}/{Diuretics,\\venodilators (GTN),\\dialysis or CRRT}/{Fluid or blood,\\restore sinus rhythm},
+    7.6/con/Contractility/{EF, LVOT VTI}/{$\beta$-blockers,\\calcium channel\\blockers}/{Treat the cause,\\inotropes,\\mechanical support},
+    11.4/aft/Afterload/SVR/{Vasodilators,\\balloon pump}/{Vasopressors}}{
+    \node[det] (\n) at (\x,0) {\textbf{\t}\\[0.3ex]{\footnotesize\s}};
+    \node[high] (\n h) at (\x,-2.7) {\footnotesize\h};
+    \node[low] (\n l) at (\x,-5.4) {\footnotesize\l};
+    \draw[->, thick, cicmgrey] (co.south) -- ++(0,-0.4) -| (\n.north);
+  }
+  \node[side, text=cicmaccent] at (-2.1,-2.7) {Too high};
+  \node[side, text=cicmgrey!60!cicmink] at (-2.1,-5.4) {Too low};
+\end{tikzpicture}
+\end{document}

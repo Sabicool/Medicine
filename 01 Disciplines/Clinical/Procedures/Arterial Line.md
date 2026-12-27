@@ -32,7 +32,7 @@ date: 2026-07-10
 - Skin-preparation solution (e.g. chlorhexidine)
 - Sterile drain
 - 1% lidocaine (no adrenaline), 5mL syringe and 25 guage needle
-- Angiocatheter
+- Angiocatheter, usually 20G (sometimes 18G). Axillary and femoral lines need a longer catheter (15 cm or more)
 - Sterile probe cover and sterile gel
 - Sterile gauze
 - Dressing
@@ -66,5 +66,6 @@ date: 2026-07-10
 23. Apply pressure proximal to the needle and attach the catheter to the transducer
 24. Apply a sterile dressing
 # Sources
+- [Insertion & Removal of Arterial Lines! - YouTube](https://www.youtube.com/watch?v=K_7Gb1OU1Ms)
 - Tegtmeyer, K., Brady, G., Lai, S., Hodo, R., Braner, D., 2006. Placement of an Arterial Line. New England Journal of Medicine 354, e13. [https://doi.org/10.1056/NEJMvcm044149](https://doi.org/10.1056/NEJMvcm044149)
 - Ailon, J., Mourad, O., Chien, V., Saun, T., Dev, S.P., 2014. Ultrasound-Guided Insertion of a Radial Arterial Catheter. New England Journal of Medicine 371, e21. [https://doi.org/10.1056/NEJMvcm1213181](https://doi.org/10.1056/NEJMvcm1213181)

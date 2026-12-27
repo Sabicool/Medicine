@@ -113,6 +113,16 @@ $$
 	- **?**: is it real (check the BP measurement, is the arterial line really in an artery and is the transducer at the correct height)
 
 # Clinical Features
+- Signs tend to appear in the order that organs lose flow, since vasoconstriction protects the heart and brain at the expense of the skin and gut
+	- **First, skin and gut:** cool, clammy and pale, with reduced bowel sounds and high NG output
+	- **Then kidneys, liver and lungs:** low and concentrated urine output, rising LFTs and coags, falling $S_\text{p}\ce{O2}$
+	- **Last, brain and heart:** falling level of consciousness, chest pain, ST changes, bradycardia
+	- Tachycardia and tachypnoea are compensatory, so they come early
+	- Distributive shock doesn't follow this order, as the skin is often warm
+
+> [!card]- In what order do organs show signs of shock, and why?
+> Skin and gut, then kidneys, liver and lungs, then brain and heart. Vasoconstriction diverts flow to the heart and brain, so they're protected until late.
+
 - Haemodynamics
 	- Hypotension (MAP < 65 mmHg or significant drop from baseline)
 	- Elevated shock index (HR/SBP) >0.8
@@ -134,6 +144,8 @@ $$
 	- ↓ oxygen saturation
 - Hepatological
 	- ↑ bilirubin, AST, ALT
+- Gastrointestinal
+	- ↓ bowel sounds, ↑ NG output, diarrhoea or constipation
 - Nephrology
 	- ↓ Urine output
 	- ↑ Creatine
