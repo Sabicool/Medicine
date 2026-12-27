@@ -1,0 +1,22 @@
+% The three questions before a fluid bolus, and when to stop
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}[
+    q/.style = {box, text width=48mm, minimum height=19mm},
+    no/.style = {box, fill=cicmpaper, draw=cicmgrey, text width=46mm, minimum height=13mm},
+    yes/.style = {->, thick, cicmaccent}, nay/.style = {->, cicmgrey},
+    yl/.style = {right, label, text=cicmaccent}, nl/.style = {above, label, text=cicmgrey!60!cicmink},
+  ]
+  \node[q] (n) at (0,0) {\textbf{1. Do they need it?}\\[0.4ex]{\footnotesize Hypoperfused: CRT, mottling, lactate, mental state, urine output}};
+  \node[q] (r) at (0,-2.9) {\textbf{2. Will they respond?}\\[0.4ex]{\footnotesize PLR with CO or VTI $\geq$ 10\%, or PPV $>$ 12\% if its conditions are met}};
+  \node[q] (t) at (0,-5.8) {\textbf{3. Will they tolerate it?}\\[0.4ex]{\footnotesize Lung ultrasound (A or B lines), oxygen needs, RV size}};
+  \node[accent box, text width=48mm, minimum height=14mm] (g) at (0,-8.5) {\textbf{Give 250--500 mL}\\{\footnotesize then look at the patient again}};
+  \node[no] (n1) at (7.6,0) {No bolus\\{\footnotesize responsive isn't the same as needing it}};
+  \node[no] (n2) at (7.6,-2.9) {Vasopressor or inotrope\\{\footnotesize flat part of the Starling curve}};
+  \node[no] (n3) at (7.6,-5.8) {Vasopressor first\\{\footnotesize harm outweighs the extra output}};
+  \draw[yes] (n)--node[yl]{yes}(r); \draw[yes] (r)--node[yl]{yes}(t); \draw[yes] (t)--node[yl]{yes}(g);
+  \draw[nay] (n)--node[nl]{no}(n1); \draw[nay] (r)--node[nl]{no}(n2); \draw[nay] (t)--node[nl]{no}(n3);
+  \draw[yes, rounded corners=2mm] (g.west) -- ++(-1.1,0) |- node[pos=0.25, above, rotate=90, label, text=cicmaccent]{reassess after every bolus} (n.west);
+\end{tikzpicture}
+\end{document}

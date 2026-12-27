@@ -10,13 +10,30 @@ Rotations:
 	1. Use **Static Indices** (physical exam markers, lactate, basic static ultrasound) as a screening tool to establish a high **pre-test probability** of shock or tissue hypoperfusion
 	2. Once a perfusion deficit is confirmed, deploy **Dynamic Science** (PLR, EEOT, PPV, or echo stroke volume calculations) to confirm if a fluid bolus will successfully increase cardiac output or if you must switch to early vasoactive medications
 
-![[Pasted image 20260502230540.png]]
+
+![[fluid-bolus-decision.svg|Three questions before a fluid bolus]] ^fig-fluid-bolus-decision
+
 - Fluid responsiveness is 10-15% increase in cardiac output in response to a fluid challenge (500 mL of crystalloid over 10-15 minutes) or pre-load augmentation manoeuvre
 - Not the same as needing fluid:
 	- **Is the patient fluid responsive?** (Will CO rise with fluid?)
 	- **Does the patient need fluid?** (Is tissue perfusion inadequate and likely to improve with more preload?)
 - Clinical parameters (e.g. hourly urine output and MAP) tend to lag and do not reliably predict fluid responsiveness
 - Do not be part of the blind who determines a patient is fluid responsive (using any of the measures below) and then gives a fluid bolus; does the patient actually get better
+
+![[frank-starling-fluid.svg|The same bolus on the steep and flat parts of the Frank-Starling curve, with the lung water it costs]] ^fig-frank-starling-fluid
+
+> [!card]- What are the three questions to ask before giving a fluid bolus?
+> Do they need it (hypoperfused)? Will they respond (CO up by ≥ 10%)? Will they tolerate it (lungs, RV)?
+
+# When to Stop
+- Perfusion has recovered (CRT, lactate, mental state, urine output)
+- The last bolus didn't improve the patient
+- They're no longer fluid responsive
+- Signs of harm: new B-lines, rising oxygen needs, a dilating RV
+
+> [!card]- When do you stop giving fluid in shock?
+> Perfusion has recovered, the last bolus didn't help, they're no longer responsive, or there are signs of harm (new B-lines, rising oxygen needs, a dilating RV).
+
 # Fluid Tolerance
  - Fluid tolerance is the absence of harm (e.g. pulmonary oedema) when fluid is administered
 ## Pulmonary A vs B Line Pattern
@@ -40,7 +57,17 @@ Rotations:
 	- PEEP of 5-10 cm of $\ce{H2O}$
 	- Closed chest (open chest post-cardiotomy invalidates)
 - PPV > 12% means the patient is probably fluid responsive
-![[Pasted image 20260612222728.png]]
+
+![[pulse-pressure-variation.svg|Pulse pressure variation over the ventilator cycle]] ^fig-pulse-pressure-variation
+
+- A positive pressure breath squeezes blood out of the pulmonary veins into the LV, so pulse pressure peaks in inspiration. It also cuts venous return to the RV, which reaches the LV a few beats later, so pulse pressure is lowest in expiration
+
+> [!card]- What has to be true before you can trust PPV?
+> Sinus rhythm, fully ventilated with no spontaneous breaths, tidal volume 8 mL/kg, closed chest, normal abdominal pressure and no RV dysfunction.
+
+> [!cloze]
+> A PPV above ==12==% suggests the patient is fluid responsive.
+
 
 ## Pulse Contour Cardiac Output
 - Computer does uses some proprietary formulas to analyse the waveform of the arterial line to estimate stroke volume variation or cardiac output (e.g. FloTrac, LiDCO, PiCCO)
@@ -191,7 +218,7 @@ $$
 ## Passive leg raise
 - Method
 	- Start with the patient semi-recumbent at 45°
-	- Raise legs to 45° while simultaneously lowering the torso to flat (or raise legs from flat if already supine)
+	- Raise legs to 45° while simultaneously lowering the torso to flat (starting flat moves less blood, since only the legs contribute)
 	- This transfers ~300 mL of venous blood from the lower limbs into the central circulation — an autologous, reversible fluid challenge
 	- Assess CO or a surrogate at baseline and at **60–90 seconds** after position change (effect is transient)
 	- Return patient to original position — the effect is fully reversible
@@ -202,6 +229,10 @@ $$
 	- Must measure CO response within 60–90 seconds (effect wanes)
 - Advantages
 	- Don’t have to be in sinus rhythm and don’t have to be mechanically ventilated
+
+> [!card]- How do you do a passive leg raise, and what counts as positive?
+> From 45° semi-recumbent, drop the torso flat and raise the legs to 45°. Positive is a ≥ 10% rise in cardiac output (e.g. LVOT VTI) within 60–90 seconds. BP alone isn't enough.
+
 ## Mini-Bolus & Micro Bolus
 - Technique: Give 100 mL of crystalloid over 1 minute and assess CO response (via arterial PP or POCUS VTI)
 - Positive: ≥6% increase in PP or VTI → likely fluid responsive
@@ -211,7 +242,7 @@ $$
 - A 8% decrease in MAP or 10% decrease in cardiac output suggests fluid responsiveness
 ## End Expiratory Occlusion Test
 - Perform an expiratory pause for 15s
-- Look for a pulse pressure variation >5% which predicts fluid responsiveness
+- Look for a rise in cardiac output or pulse pressure of ≥5%, which predicts fluid responsiveness
 - Requires
 	- Mechanical ventilation at 8 mL/kg tidal volume
 	- A patient who is able to tolerate 15 seconds of apnoea

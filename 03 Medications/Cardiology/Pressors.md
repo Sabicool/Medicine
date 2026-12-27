@@ -10,12 +10,25 @@ aliases:
   - Vasopressors
   - Ionotropes
 ---
-![[Pasted image 20251207162214.png]]
+# Classes
+- **Vasopressors** raise SVR and **inotropes** raise contractility, and several drugs do both ([[#^fig-inotrope-vasopressor-classes|Figure]])
 
-![[Pasted image 20260503104603.png]]
+![[inotrope-vasopressor-classes.svg|Vasoactive drugs by their effect on contractility and vascular tone]] ^fig-inotrope-vasopressor-classes
 
-![[Pasted image 20260607220132.png]]
+# Mechanisms
+- $\alpha_1$ and $V_1$ receptors are both $G_q$-coupled, so they raise intracellular $\ce{Ca^2+}$ and constrict vascular smooth muscle ([[#^fig-vasoactive-signalling|Figure]])
+- $\beta_1$ and $\beta_2$ are both $G_s$-coupled and raise cAMP. In the heart that means more $\ce{Ca^2+}$ entry and more contractility, but in vascular smooth muscle it means relaxation
+- Milrinone raises cAMP without a receptor, by blocking its breakdown by PDE3. Hence it still works when $\beta$ receptors are downregulated, and it dilates as well
 
+![[vasoactive-signalling.svg|How the vasoactive drugs signal in vascular smooth muscle and the cardiomyocyte]] ^fig-vasoactive-signalling
+
+> [!card]- Why does a rise in cAMP increase contractility in the heart but relax vascular smooth muscle?
+> In the cardiomyocyte PKA increases $\ce{Ca^2+}$ entry. In vascular smooth muscle it reduces myosin light chain kinase activity, so the muscle relaxes.
+
+> [!card]- Why does milrinone still work when β receptors are downregulated?
+> It blocks PDE3, which breaks down cAMP, so it doesn't need the receptor.
+
+# Drugs
 > [!NOTE] Noradrenaline
 > 0.01-3 mcg/kg/min IV infusion (central line preferred)
 > - First line vasopressor in distributive and most forms of shock
@@ -81,12 +94,33 @@ aliases:
 > Adrenaline is ==β==-predominant at low doses and ==α==-predominant at high doses.
 
 
+> [!NOTE] Vasopressin (argipressin)
+> 0.6–2.4 units/h IV infusion (0.01–0.04 units/min), usually run at a fixed rate rather than titrated
+> - $V_1$ ($G_q$): vasoconstriction. $V_2$ ($G_s$): aquaporin insertion in the collecting duct, so water retention
+> - Second agent in septic shock when noradrenaline is escalating, commonly at 0.25–0.5 mcg/kg/min
+> - Works through a different receptor to the catecholamines, so it's noradrenaline-sparing
+> - Raises pulmonary artery pressure much less than catecholamines, so useful with a struggling RV
+> - No inotropy, so the rise in SVR can drop cardiac output if the LV is failing
+> - Half-life 17–35 min, so changes take a while to show
+> - Risk: digital, mesenteric and coronary ischaemia, more so at higher doses; hyponatraemia
+
+^vasopressin
+
+> [!card]- When and why do you add vasopressin in septic shock?
+> When noradrenaline is escalating (commonly 0.25–0.5 mcg/kg/min). It constricts through $V_1$ rather than $\alpha_1$, so it spares noradrenaline.
+
+> [!cloze]
+> Vasopressin runs at ==0.6–2.4== units/h, usually at a fixed rate.
+
+> [!card]- Why is vasopressin a poor choice on its own in cardiogenic shock?
+> It raises SVR with no inotropy, so a failing LV faces more afterload and cardiac output can fall.
+
 > [!NOTE] Terlipressin
 > Bolus: 0.85–2.5 mg IV bolus q4–6h | Infusion: 1.3–5 mg/24h 
 > - $V_{1}$ receptor agonist (smooth muscle vasoconstriction)
 > - Hepatorenal syndrome type 1: terlipressin + albumin is first line
 > - Variceal bleeding: 2mg IV bolus then 1 mg q4-6h for up to 5 days
-> - Used in refractory septic shock as noradrenaline-sparing agent (off-label in Australia)
+> - Has been used in refractory septic shock as a noradrenaline-sparing agent (off-label in Australia), but the 2026 Surviving Sepsis guideline suggests against it. Vasopressin is the one to add
 > - Risk: digital/skin ischaemia, bradycardia, mesenteric ischaemia — monitor carefully
 > - Avoid in ischaemic heart disease, peripheral vascular disease
 
@@ -125,4 +159,8 @@ aliases:
 ^phenylephrine
 
 
-![[Pasted image 20260322110500.png]]
+# Sources
+- [Vasopressors — ICU One Pager](https://onepagericu.com/vasopressors)
+- [Vasopressin - Deranged Physiology](https://derangedphysiology.com/main/cicm-primary-exam/cardiovascular-system/Chapter-978/vasopressin)
+- [Vasopressin (argipressin) - Safer Care Victoria](https://www.safercare.vic.gov.au/clinical-guidance/critical-care/vasopressin-argipressin)
+- [Surviving Sepsis Campaign adult guidelines 2026](https://survivingsepsis.org/guidelines/adult-patients)

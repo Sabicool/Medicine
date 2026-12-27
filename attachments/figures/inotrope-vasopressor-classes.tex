@@ -1,0 +1,23 @@
+% Vasoactive drugs sorted by their effect on contractility and vascular tone
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}[
+    cell/.style = {box, minimum width=56mm, minimum height=31mm, text width=51mm},
+  ]
+  \node[cell, draw=cicmaccent, fill=cicmaccenttint] (ic) at (0,0)
+    {\textbf{Inoconstrictors}\\[0.8ex]Noradrenaline {\footnotesize(mostly $\alpha_1$)}\\Adrenaline {\footnotesize($\beta$ low dose, $\alpha$ high dose)}\\Dopamine {\footnotesize(high dose)}};
+  \node[cell] (vc) at (6,0)
+    {\textbf{Pure vasoconstrictors}\\[0.8ex]Vasopressin, terlipressin {\footnotesize($V_1$)}\\Phenylephrine {\footnotesize($\alpha_1$)}\\Metaraminol {\footnotesize($\alpha_1$, some indirect $\beta_1$)}};
+  \node[cell, fill=cicmpaper] (id) at (0,-3.5)
+    {\textbf{Inodilators}\\[0.8ex]Dobutamine {\footnotesize($\beta_1 > \beta_2$)}\\Milrinone {\footnotesize(PDE3)}, levosimendan\\Isoprenaline {\footnotesize($\beta_1$, $\beta_2$)}};
+  \node[cell, fill=white, draw=cicmgrey] (vd) at (6,-3.5)
+    {\textbf{Vasodilators}\\[0.8ex]Glyceryl trinitrate\\Sodium nitroprusside\\Hydralazine};
+  \node[label, above=1mm] at (ic.north) {Raises contractility};
+  \node[label, above=1mm] at (vc.north) {Little or no direct effect on contractility};
+  \node[label, rotate=90, above=1mm] at (ic.west) {Constricts};
+  \node[label, rotate=90, above=1mm] at (id.west) {Dilates};
+  \draw[decorate, decoration={brace, amplitude=2mm}, cicmaccent] ([xshift=2mm]vc.north east) -- ([xshift=2mm]vc.south east) node[midway, right=2.5mm, label, rotate=90, anchor=north] {Vasopressors};
+  \draw[decorate, decoration={brace, amplitude=2mm, mirror}, cicmblue] ([yshift=-2mm]id.south west) -- ([yshift=-2mm]id.south east) node[midway, below=2.5mm, label] {Inotropes (with the inoconstrictors)};
+\end{tikzpicture}
+\end{document}

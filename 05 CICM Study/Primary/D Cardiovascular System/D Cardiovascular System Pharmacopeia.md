@@ -6,14 +6,18 @@ date: 2026-10-02
 ## Adrenergic inotropes and vasopressors
 
 ### Adrenaline (epinephrine)
+![[Pressors#^adrenaline]]
 
 ### Noradrenaline (norepinephrine)
+![[Pressors#^noradrenaline]]
 
 ## Non-adrenergic inotropes and vasopressors
 
 ### Phosphodiesterase III inhibitors – milrinone
+![[Pressors#^milrinone]]
 
 ### Vasopressin
+![[Pressors#^vasopressin]]
 
 ## Antiarrhythmics
 
@@ -32,8 +36,10 @@ date: 2026-10-02
 ## Adrenergic inotropes and vasopressors
 
 ### Dobutamine
+![[Pressors#^dobutamine]]
 
 ### Metaraminol
+![[Pressors#^metaraminol]]
 
 ## Non-adrenergic inotropes and vasopressors
 
@@ -60,12 +66,14 @@ date: 2026-10-02
 ### Dopamine
 
 ### Ephedrine
+![[Pressors#^ephedrine]]
 
 ### Isoprenaline (isoproterenol)
 
 ### Midodrine
 
 ### Phenylephrine
+![[Pressors#^phenylephrine]]
 
 ## Antihypertensives
 

@@ -5,6 +5,7 @@ Rotations:
   - "[[Anaesthetics]]"
 date: 2026-07-10
 ---
+- See [[Arterial Pressure Monitoring]] for the setup, levelling, damping and waveforms
 # Contraindications
 - Coagulopathy
 - Advanced Atherosclerosis

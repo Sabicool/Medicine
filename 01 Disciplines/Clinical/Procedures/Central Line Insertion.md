@@ -5,7 +5,20 @@ Rotations:
   - "[[Anaesthetics]]"
 date: 2026-08-26
 ---
+- See [[Central Venous Pressure Monitoring]] for the waveform
+# Indications
+> [!NOTE]
+> Large bore peripheral IV lines, RICC lines, Swan sheaths or IO access are preferred for rapid fluid resuscitation
+
+- Difficult peripheral access
+- Irritant infusions (e.g. vasoactive agents, chemotherapy, parenteral nutrition)
+- CVP monitoring, from the distal (brown) lumen
+- $S_\text{cv}\ce{O2}$ sampling
+- Renal replacement therapy, plasmapheresis and apheresis (through a vascath)
+- Transvenous pacing
 # Site Selection
+- Femoral is still useful with coagulopathy, respiratory failure, or raised ICP (can't tilt head down)
+- Position head down for internal jugular and subclavian, head up for femoral
 ![[Pasted image 20260826204551.png]]
 # Subclavian Vein
 - Line related infections appear to be lower with the subclavian approach
@@ -36,7 +49,7 @@ date: 2026-08-26
 14. Make a small superficial incision at the insertion site to facilitate entry of the dilator
 15. Place the dilator over the wire ensuring to have control over the wire at all times
 16. Advance the dilator 1-2cm with a rotating motion, being careful not to cause a bend or kink in the wire 
-17. Remove the guidewire and maintain a grip on the wire
+17. Remove the dilator and maintain a grip on the wire
 18. Feed the catheter over the guidewire making sure the end of the guidewire can be seen outside the catheter hub
 19. Grasp the external end of the guidewire, advance the catheter over the guidewire using a rotating motion
 20. If the catheter does not advance smoothly, the track may not have been adequately dilated; remove the catheter and insert the dilator

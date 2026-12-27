@@ -1,0 +1,47 @@
+% Cardiac function and venous return curves in the four types of shock
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}\begin{tikzpicture}
+\begin{axis}[cicm, at={(0cm,6.6cm)}, anchor=south west, scale only axis, width=59mm, height=38mm, xmin=-2.6, xmax=10.5, ymin=0, ymax=9.6, xtick=\empty, ytick=\empty, clip=false,
+  xlabel={Right atrial pressure}, ylabel={CO or venous return}, label style={font=\footnotesize}, title={\textbf{Hypovolaemic}\\{\footnotesize $\downarrow$ MSFP, so venous return shifts left}}, title style={align=center, font=\small, yshift=-1mm}]
+  \addplot[cicmgrey, thin, line width=0.6pt, domain=-2:10] {6.8*(1-exp(-(x+2)/3))};
+  \addplot[cicmgrey, line width=0.6pt, domain=-2:7] {min(7,7-x)};
+  \addplot[cicmaccent, line width=1.2pt, domain=-2:10] {6.8*(1-exp(-(x+2)/3))};
+  \addplot[cicmblue, line width=1.2pt, dashed, domain=-2:4] {min(4,4-x)};
+  \addplot[only marks, mark=*, mark size=1.7pt, cicmgrey] coordinates {(2.0,5.0)};
+  \addplot[only marks, mark=*, mark size=2.2pt, cicmink] coordinates {(0.33,3.67)};
+\end{axis}
+\begin{axis}[cicm, at={(7.6cm,6.6cm)}, anchor=south west, scale only axis, width=59mm, height=38mm, xmin=-2.6, xmax=10.5, ymin=0, ymax=9.6, xtick=\empty, ytick=\empty, clip=false,
+  xlabel={Right atrial pressure}, ylabel={CO or venous return}, label style={font=\footnotesize}, title={\textbf{Distributive (hyperdynamic)}\\{\footnotesize $\downarrow$ MSFP, $\downarrow$ resistance to venous return, $\downarrow$ afterload}}, title style={align=center, font=\small, yshift=-1mm}]
+  \addplot[cicmgrey, thin, line width=0.6pt, domain=-2:10] {6.8*(1-exp(-(x+2)/3))};
+  \addplot[cicmgrey, line width=0.6pt, domain=-2:7] {min(7,7-x)};
+  \addplot[cicmaccent, line width=1.2pt, domain=-2:10] {8.5*(1-exp(-(x+2)/3))};
+  \addplot[cicmblue, line width=1.2pt, dashed, domain=-2:5] {min(8.33,(5-x)/0.6)};
+  \addplot[only marks, mark=*, mark size=1.7pt, cicmgrey] coordinates {(2.0,5.0)};
+  \addplot[only marks, mark=*, mark size=2.2pt, cicmink] coordinates {(1.5,5.84)};
+\end{axis}
+\begin{axis}[cicm, at={(0cm,0cm)}, anchor=south west, scale only axis, width=59mm, height=38mm, xmin=-2.6, xmax=10.5, ymin=0, ymax=9.6, xtick=\empty, ytick=\empty, clip=false,
+  xlabel={Right atrial pressure}, ylabel={CO or venous return}, label style={font=\footnotesize}, title={\textbf{Cardiogenic}\\{\footnotesize $\downarrow$ contractility, MSFP rises to compensate}}, title style={align=center, font=\small, yshift=-1mm}]
+  \addplot[cicmgrey, thin, line width=0.6pt, domain=-2:10] {6.8*(1-exp(-(x+2)/3))};
+  \addplot[cicmgrey, line width=0.6pt, domain=-2:7] {min(7,7-x)};
+  \addplot[cicmaccent, line width=1.2pt, domain=-2:10] {3.4*(1-exp(-(x+2)/3))};
+  \addplot[cicmblue, line width=1.2pt, dashed, domain=-2:9] {min(9,9-x)};
+  \addplot[only marks, mark=*, mark size=1.7pt, cicmgrey] coordinates {(2.0,5.0)};
+  \addplot[only marks, mark=*, mark size=2.2pt, cicmink] coordinates {(5.84,3.16)};
+\end{axis}
+\begin{axis}[cicm, at={(7.6cm,0cm)}, anchor=south west, scale only axis, width=59mm, height=38mm, xmin=-2.6, xmax=10.5, ymin=0, ymax=9.6, xtick=\empty, ytick=\empty, clip=false,
+  xlabel={Right atrial pressure}, ylabel={CO or venous return}, label style={font=\footnotesize}, title={\textbf{Obstructive (tamponade)}\\{\footnotesize cardiac curve shifts right and flattens}}, title style={align=center, font=\small, yshift=-1mm}]
+  \addplot[cicmgrey, thin, line width=0.6pt, domain=-2:10] {6.8*(1-exp(-(x+2)/3))};
+  \addplot[cicmgrey, line width=0.6pt, domain=-2:7] {min(7,7-x)};
+  \addplot[cicmaccent, line width=1.2pt, domain=4:10] {5*(1-exp(-(x-4)/3))};
+  \addplot[cicmblue, line width=1.2pt, dashed, domain=-2:9] {min(9,9-x)};
+  \addplot[only marks, mark=*, mark size=1.7pt, cicmgrey] coordinates {(2.0,5.0)};
+  \addplot[only marks, mark=*, mark size=2.2pt, cicmink] coordinates {(6.3,2.69)};
+\end{axis}
+\begin{scope}[yshift=-13mm, xshift=4mm]
+\draw[cicmaccent, thick] (0,0)--(0.8,0); \node[label,anchor=west,text height=1.5ex,text depth=0.4ex] at (0.85,0) {cardiac function};
+\draw[cicmblue, thick, dashed] (4.2,0)--(5,0); \node[label,anchor=west,text height=1.5ex,text depth=0.4ex] at (5.05,0) {venous return};
+\draw[cicmgrey] (8,0)--(8.8,0); \node[label,anchor=west,text height=1.5ex,text depth=0.4ex] at (8.85,0) {normal};
+\fill[cicmink] (11,0) circle (0.8mm); \node[label,anchor=west,text height=1.5ex,text depth=0.4ex] at (11.15,0) {operating point};
+\end{scope}
+\end{tikzpicture}\end{document}

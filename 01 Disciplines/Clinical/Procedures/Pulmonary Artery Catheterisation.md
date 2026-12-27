@@ -29,6 +29,12 @@ date: 2026-08-26
 		- Intubate the patient with a dual-lumen endotracheal tube
 		- Lateral decubitus position with affected side down
 		- Emergency consultation with cardiothoracic surgeon and interventional radiology
+# Normal Values
+- RAP: 2–10 mmHg
+- PAP: 20–30/10–20 mmHg, raised in [[Pulmonary Hypertension]], LV failure and mitral valve disease
+- PCWP: 8–12 mmHg, an estimate of left-sided preload
+	- Raised in fluid overload, LV failure, aortic or mitral valve disease, tamponade and constriction
+	- Low in hypovolaemia and vasodilation
 # Calculations
 - Fick equation where:
 	- $\text{CO}$ is the cardiac output (L) which is normally 4.8 - 7.3 L

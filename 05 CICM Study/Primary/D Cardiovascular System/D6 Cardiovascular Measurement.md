@@ -14,22 +14,30 @@ date: 2026-10-02
 # D6.ii Describe the measurement and interpretation of blood pressure monitoring including:
 
 ## D6.ii.a methods of measurement; invasive and non-invasive,
+![[Arterial Pressure Monitoring#Methods of Measurement]]
 
 ## D6.ii.b limitations and potential sources of error of each,
+![[Arterial Pressure Monitoring#Sources of Error]]
 
 ## D6.ii.c methods used to minimise error and artefact including the need for calibration,
+![[Arterial Pressure Monitoring#Reducing Error]]
 
 ## D6.ii.d normal and abnormal values and waveforms where relevant.
+![[Arterial Pressure Monitoring#The Waveform]]
 
 # D6.iii Describe the measurement and interpretation of central venous pressure monitoring including:
 
 ## D6.iii.a method of measurement,
+![[Central Venous Pressure Monitoring#Method of Measurement]]
 
 ## D6.iii.b limitations and potential sources of error,
+![[Central Venous Pressure Monitoring#Sources of Error]]
 
 ## D6.iii.c methods used to minimise error and artefact including the need for calibration,
+![[Central Venous Pressure Monitoring#Reducing Error]]
 
 ## D6.iii.d normal and abnormal values and waveforms where relevant.
+![[Central Venous Pressure Monitoring#The Waveform]]
 
 # D6.iv Describe the measurement and interpretation of cardiac output monitoring including:
 

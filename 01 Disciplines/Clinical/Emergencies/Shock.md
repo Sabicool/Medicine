@@ -38,11 +38,41 @@ $$
 	- Other types:
 		- Toxin-mediated shock (e.g. cyanide and carbon monoxide)
 
-![[Pasted image 20260819191450.png]]
-# Classification
-![[Pasted image 20260228192323.png|358]]
+![[shock-equation.svg|Perfusion pressure broken into its determinants, with the shock type that follows from a fall in each]] ^fig-shock-equation
 
-![[ICU_one_pager_undifferentiated_shock.png]]
+- The same four types can be drawn on the cardiac function and venous return curves (see [[Cardiovascular Mechanics#Venous Return]])
+
+![[guyton-shock-types.svg|Cardiac function and venous return curves in the four types of shock]] ^fig-guyton-shock-types
+
+> [!card]- What happens to the venous return and cardiac function curves in hypovolaemic and cardiogenic shock?
+> - Hypovolaemic: MSFP falls, so venous return shifts left. RAP and CO both fall
+> - Cardiogenic: the cardiac function curve flattens. CO falls and RAP rises
+
+# Classification
+![[haemodynamic-profiles.svg|Bedside haemodynamic profiles: peripheries against filling]] ^fig-haemodynamic-profiles
+
+| | Hypovolaemic | Distributive | Cardiogenic | Obstructive |
+| --- | --- | --- | --- | --- |
+| **CVP / SVR / CO** | ↓ / ↑ / ↓ | ↓ / ↓ / ↑ or ↓ | ↑ / ↑ / ↓ | ↑ / ↑ / ↓ |
+| **Peripheries** | Cold | Usually warm | Cold | Cold |
+| **Pulse pressure** | Narrow | Wide | Narrow | Narrow |
+| **JVP** | Flat | Low or variable | Raised | Raised |
+| **Chest** | Clear | Clear, or focal if pneumonia | Crackles, B-lines | Clear; no sliding if tension PTX |
+| **IVC** | Small, collapsing | Small or variable | Plethoric | Plethoric |
+| **Heart on POCUS** | Small, hyperdynamic | Hyperdynamic, may be depressed later | Poor LV, or a valve problem | Big RV (PE), effusion (tamponade) |
+| **Clues** | Bleeding, GI losses | Fever, allergen, spinal injury | Chest pain, ECG, troponin | DVT, cancer, chest procedure |
+
+^bedside-table
+
+> [!card]- A shocked patient is cold with a raised JVP. How do you tell cardiogenic from obstructive?
+> The chest and POCUS. Cardiogenic: crackles, B-lines, poor LV. Obstructive: usually a clear chest, with a dilated RV (PE), an effusion (tamponade) or no lung sliding (tension pneumothorax).
+
+> [!card]- Which type of shock has warm peripheries and a wide pulse pressure?
+> Distributive.
+
+> [!card]- What are CVP, SVR and CO doing in hypovolaemic compared with cardiogenic shock?
+> Both have ↑ SVR and ↓ CO. CVP is low in hypovolaemic and high in cardiogenic.
+
 - Cardiogenic shock
 	- Depressed contractility: ACS, myocarditis, myocardial contusion, cardiomyopathy, drug overdose (e.g. CCB or beta-blocker)
 	- Acute valvular dysfunction: Papillary muscle or chordae tendinae rupture, infective endocarditis, severe aortic stenosis or mitral stenosis
@@ -82,7 +112,6 @@ $$
 	- **D**istributive
 	- **?**: is it real (check the BP measurement, is the arterial line really in an artery and is the transducer at the correct height)
 
-![400](Attachments/Pasted%20image%2020241216122047.png)
 # Clinical Features
 - Haemodynamics
 	- Hypotension (MAP < 65 mmHg or significant drop from baseline)
@@ -93,7 +122,7 @@ $$
 - Skin perfusion
 	- Cool hands and knees are an early sign of vasoconstriction with reduced cardiac output
 	- Mottling
-		- Suggests active endogenous vasoconstriction, implying that the patient would benefit from ionotropy not vasopressors
+		- Suggests active endogenous vasoconstriction, so look for a low cardiac output that needs an inotrope or fluid before adding more vasopressor
 	- Capillary refill time (>5 seconds)
 
 ![[Pasted image 20260502190527.png]]
@@ -112,7 +141,6 @@ $$
 	- ↑/↓ platelets
 	- ↑ INR which can lead to DIC
 	- ↑ lactate and ↓ $\ce{HCO3-}$
-![[Pasted image 20260502200408.png]]
 # Approach to Undifferentiated Shock
 ## Primary Survey
 - Call early for a senior doctor to help
@@ -150,7 +178,6 @@ $$
 - Mobile Chest X-ray
 - Assess neurology (i.e. spinal injury)
     - Exclude neurogenic ("spinal") shock
-![[Pasted image 20260502191306.png]]
 ## Empirical Resuscitation
 - Ventilate the intubated patient with low-moderate PEEP (0.1 cm $\ce{H2O}$/kg)
 - Commence fluid bolus: 10 ml/kg
@@ -159,7 +186,6 @@ $$
 		- Assess MAP response and dnyamic predictors (PP variations, PLR)
 	- Balanced crystalloid (hartmann’s or plasmalyte) generally preferred to normal saline unless:
 		- Hypochloraemic alkalosis (e.g. vomiting, NGT losses)
-		- Hyperkalaemia
 		- Traumatic brain injury
 		- Meningitis
 	- Albumin
@@ -209,13 +235,7 @@ $$
 	- Coagulation studies and D-dimer
 	- Cortisol level
 	- TSH and free T4 level
-![[Pasted image 20260426102157.png]]
-
-![[Pasted image 20260228202223.png]]
-
-![[Pasted image 20260426192018.png]]
-
-![[Pasted image 20260502191854.png]]
+- Put the findings together with the [[#^bedside-table|bedside table]]
 
 - More than one type of shock may co-exist in the same patient for example:
 	- Sepsis + hypovolaemia
@@ -259,7 +279,7 @@ $$
 			- Probably treat with T3 to achieve more rapid improvement
 	- Vasopressor optimisation
 		- High dose noradrenaline
-		- Can consider second vasopressor (e.g. terlipressin)
+		- Add vasopressin, then adrenaline if MAP is still inadequate
 		- If mottling present: pivot from vasopressors to inotropes
 		- Consider right heart catheterisation for refractory or diagnostically unclear shock
 	- RV optimisation
@@ -276,8 +296,6 @@ $$
 		- Impella
 		- VA-ECMO
 # Trauma Related Shock
-![[Pasted image 20260426103530.png]]
-
 ## Haemorrhagic Shock
 - Assessing severity
 	- Hypotension is a late sign, particularly in young patients who compensate with tachycardia and vasoconstriction
@@ -331,7 +349,7 @@ $$
 # Vasopressors and Ionotropes
 - Start noradrenaline early — don't wait for large volumes of fluid; fluid overload is harmful
 - Peripheral vasopressor use (short-term, large proximal vein) is acceptable to avoid delaying treatment while CVC inserted
-- Corticosteroids for vasopressor-refractory septic shock: hydrocortisone 200 mg/day IV (APROCCHSS, ADRENAL trials)
+- Corticosteroids in septic shock with an ongoing vasopressor requirement: hydrocortisone 200 mg/day IV (see [[#Steroids]])
 - Titrate to MAP 65 (not higher in most cases — SEPSISPAM trial: no benefit at MAP 80–85)
 
 
@@ -342,6 +360,9 @@ $$
 
 
 ![[Pressors#^adrenaline]]
+
+
+![[Pressors#^vasopressin]]
 
 
 ![[Pressors#^terlipressin]]
@@ -355,28 +376,49 @@ $$
 
 ![[Pressors#^phenylephrine]]
 
-| Situation                           | First agent                       | Add / escalate to                                                             | Avoid                                                 |
-| ----------------------------------- | --------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------- |
-| Undifferentiated shock              | Noradrenaline                     | Fluid trial first; escalate based on 6-step framework                         | —                                                     |
-| Septic shock (vasodilatory)         | Noradrenaline                     | Terlipressin (refractory); hydrocortisone; adrenaline if inotrope also needed | Excess fluid, dopamine                                |
-| Cardiogenic shock (LV)              | Noradrenaline (MAP support)       | Dobutamine or milrinone (inotropy); IABP/Impella/VA-ECMO escalation           | Dopamine, excessive adrenaline                        |
-| RV failure                          | Noradrenaline                     | Milrinone (reduces PVR + inotrope); adrenaline; inhaled iloprost/NO           | Vasodilators, aggressive fluid loading in RV dilation |
-| Anaphylaxis                         | Adrenaline 0.5 mg IM              | Adrenaline IV infusion; fluids; glucagon if on β-blockers                     | Any delay to adrenaline                               |
-| Peri-operative / spinal hypotension | Metaraminol 0.5–2 mg IV bolus     | Noradrenaline infusion once CVC placed; phenylephrine if bradycardic          | —                                                     |
-| Bradycardic shock                   | Atropine → isoprenaline infusion  | Temporary transvenous pacing                                                  | Phenylephrine, metaraminol (worsen bradycardia)       |
-| LVOTO / HOCM                        | Phenylephrine + fluid bolus       | Esmolol infusion (rate control)                                               | Inotropes, vasodilators, tachycardia-promoting agents |
-| Adrenal crisis                      | Hydrocortisone 100 mg IV + saline | Noradrenaline if MAP not restored                                             | Delaying hydrocortisone for investigations            |
+| Type | Fix first | First agent, then add | Why | Avoid |
+| --- | --- | --- | --- | --- |
+| **Undifferentiated** | Exclude tension pneumothorax, tamponade, bleeding, anaphylaxis | Noradrenaline; then by type once known | Restores MAP with some $\beta_1$ support while you find the cause | Repeated boluses without reassessing |
+| **Septic** | Antibiotics, source control, fluid | Noradrenaline; then vasopressin, then adrenaline. Hydrocortisone | The problem is low SVR. Vasopressin uses a different receptor, and adrenaline adds inotropy if the heart is depressed | Dopamine, excess fluid |
+| **Anaphylaxis** | Remove the trigger | Adrenaline 0.5 mg IM; then adrenaline infusion, fluid, glucagon if on β-blockers | $\alpha_1$ constricts, $\beta_2$ bronchodilates and settles mast cells | Any delay to adrenaline |
+| **Neurogenic** | Exclude bleeding | Noradrenaline; then atropine if bradycardic | Replaces lost sympathetic tone to vessels and heart | Phenylephrine, metaraminol (reflex bradycardia) |
+| **Hypovolaemic / haemorrhagic** | Stop the bleeding, give blood or fluid | None: volume is the treatment; noradrenaline only as a bridge | The tank is empty, so constricting it raises MAP but not flow | A vasopressor in place of volume |
+| **Cardiogenic (LV)** | Revascularise, fix the rhythm or valve | Noradrenaline; then dobutamine or milrinone, then mechanical support | Protects coronary perfusion pressure first, then adds inotropy | Fluid boluses, dopamine, vasopressin alone |
+| **RV failure** | Oxygen, CO₂, acidosis, PEEP | Noradrenaline; then vasopressin, milrinone or dobutamine, inhaled NO or iloprost | Keeps the RV perfused, and vasopressin barely raises PVR | Large fluid boluses, high PEEP |
+| **Obstructive: massive PE** | Thrombolysis or clot retrieval | Noradrenaline; then vasopressin, dobutamine | As for RV failure | Large fluid boluses, intubation if avoidable |
+| **Obstructive: tamponade** | Drain it | Fluid, then noradrenaline as a bridge | Preload and heart rate are what's keeping them going | Positive pressure ventilation, slowing the heart |
+| **Obstructive: tension pneumothorax** | Decompress it | None | Nothing else works until it's decompressed | Waiting for a CXR |
+| **Bradycardic** | Reversible causes (drugs, K⁺, ischaemia) | Atropine; then isoprenaline or adrenaline, pacing | CO is rate-limited | Phenylephrine, metaraminol |
+| **LVOTO / HOCM** | Stop inotropes, give fluid | Phenylephrine; then esmolol | A bigger, slower ventricle obstructs less | Inotropes, vasodilators, tachycardia |
+| **Adrenal crisis** | Hydrocortisone 100 mg IV and saline | Noradrenaline if MAP not restored | Cortisol is needed for the response to catecholamines | Delaying hydrocortisone for tests |
+| **Peri-operative / spinal** | Reduce the anaesthetic | Metaraminol 0.5–2 mg IV; then a noradrenaline infusion | Replaces lost vascular tone | Metaraminol if bradycardic: use ephedrine |
 
-![[Pasted image 20260228203914.png|448]]
+^agents-table
 
+> [!card]- Septic shock: what's the first agent, the second and the third?
+> Noradrenaline, then vasopressin, then adrenaline.
+
+> [!card]- Cardiogenic shock with a low MAP: which agents, in what order and why?
+> Noradrenaline first to protect coronary perfusion pressure, then dobutamine or milrinone for inotropy.
+
+> [!card]- What's the role of a vasopressor in haemorrhagic shock?
+> Only a bridge. The treatment is stopping the bleeding and giving blood.
+
+> [!card]- Obstructive shock: what comes before any drug?
+> Relieving the obstruction. Drain the tamponade, decompress the chest, or lyse/retrieve the clot.
+
+> [!card]- Why is noradrenaline or vasopressin preferred over large fluid boluses in RV failure?
+> The RV is on the flat part of its curve, so more volume dilates it and bows the septum into the LV. A vasopressor restores RV coronary perfusion.
+
+> [!cloze]
+> The usual starting MAP target in shock is ==65== mmHg.
 
 # Fluid Responsiveness
 - See [[Fluid Responsiveness]]
 # Steroids
-- Corticosteroids should not be used routinely for patients with septic shock
-	- the weight of evidence does not support a benefit in terms of patient-orientated outcomes
-	- ACTH stimulation tests are not useful in this patients
-	- hydrocortisone 200 mg IV daily is an option for septic shock patients who are refractory to vasopressors (e.g. adults requiring IV noradrenaline at 20-30 micrograms/h) and no other cause found; despite an absence of convincing supportive evidence of benefit
+- The 2026 Surviving Sepsis guideline suggests IV corticosteroids in septic shock (conditional recommendation, low certainty)
+	- Hydrocortisone 200 mg IV daily, considered once noradrenaline is at about 20–30 micrograms/min and no other cause is found
+	- ACTH stimulation tests are not useful in these patients
 - Corticosteroids should be used in patients who have shock and a specific indication for corticosteroid therapy
 	- e.g. anaphylaxis, known steroid dependence (e.g. for chronic immunosuppression), known hypoadrenalism, other steroid-responsive conditions like asthma or rheumatoid arthritis
 # Fluid Replacement in Dehydrated Patients

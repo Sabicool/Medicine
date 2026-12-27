@@ -8,6 +8,7 @@ date: 2026-10-02
 ## D5.i.b hypovolaemia,
 
 ## D5.i.c following a fluid bolus,
+![[Fluid Responsiveness#^fig-frank-starling-fluid]]
 
 ## D5.i.d anaemia,
 
