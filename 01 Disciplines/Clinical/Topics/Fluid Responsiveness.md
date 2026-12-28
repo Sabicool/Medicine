@@ -1,5 +1,5 @@
 ---
-date: 2026-08-19
+date: 2026-12-28
 Rotations:
   - "[[Emergency Medicine]]"
   - "[[Intensive Care Unit]]"
@@ -18,9 +18,7 @@ Rotations:
 	- **Is the patient fluid responsive?** (Will CO rise with fluid?)
 	- **Does the patient need fluid?** (Is tissue perfusion inadequate and likely to improve with more preload?)
 - Clinical parameters (e.g. hourly urine output and MAP) tend to lag and do not reliably predict fluid responsiveness
-- Do not be part of the blind who determines a patient is fluid responsive (using any of the measures below) and then gives a fluid bolus; does the patient actually get better
-
-![[frank-starling-fluid.svg|The same bolus on the steep and flat parts of the Frank-Starling curve, with the lung water it costs]] ^fig-frank-starling-fluid
+![[frank-starling-fluid.svg|The same bolus on the steep and flat parts of the Frank-Starling curve, with risk of pulmonary oedema]] ^fig-frank-starling-fluid
 
 > [!card]- What are the three questions to ask before giving a fluid bolus?
 > Do they need it (hypoperfused)? Will they respond (CO up by ≥ 10%)? Will they tolerate it (lungs, RV)?
@@ -41,11 +39,11 @@ Rotations:
 - An A-line predominant lung US pattern suggests fluid tolerance (see [[Lung POCUS]])
 # Measures
 - There exists dynamic and static measures
-	- Dynamic measures rely on the respiratory cycle and how it effects changes with cardiac preload buy generally require mechanical ventilation
+	- Dynamic measures rely on the respiratory cycle and how it effects changes with cardiac preload but generally require mechanical ventilation
 		- Increasing intrathoracic pressure with positive pressure (mechanical ventilation) → ↓ venous return → ↑ RV afterload → ↓ LV filling
 	- Static measures do not require this
-- Generally dynamic predictors are better than static predictors (e.g. CVP[^2], PCWP, RAP/LVEDP)
-- Some measures can predict fluid responsiveness in isolation but some need to be combined with a challenge; with the level of evidence varying for each combination (see ICU one pager top right)
+- Generally dynamic predictors are better than static predictors (e.g. CVP, PCWP, RAP/LVEDP)
+- Some measures can predict fluid responsiveness in isolation but some need to be combined with a challenge; with the level of evidence varying for each combination (see ICU one pager in sources)
 ## Pulse Pressure Variation
 - Swing of the A-line
 - Requirements
