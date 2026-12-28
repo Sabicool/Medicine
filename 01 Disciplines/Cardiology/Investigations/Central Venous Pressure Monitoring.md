@@ -17,6 +17,7 @@ tags:
 
 > [!card]- When in the respiratory cycle do you read the CVP, and why?
 > End-expiration, because intrathoracic pressure is then closest to atmospheric.
+> %% anki: 1798460769777 %%
 
 # Sources of Error
 - **Level:** a CVP is only a few mmHg, so a 10 cm height error (about 7.5 mmHg) can be bigger than the number itself
@@ -28,10 +29,12 @@ tags:
 
 > [!card]- Why does levelling matter more for a CVP than for an arterial line?
 > A 10 cm error shifts both by about 7.5 mmHg, which is small next to a MAP but can be larger than the whole CVP.
+> %% anki: 1798460769878 %%
 
 > [!card]- Why doesn't CVP predict fluid responsiveness?
 > It's a pressure and not a volume. What it says about preload depends on RV compliance, and it doesn't tell you where the patient is on the Starling curve.
 > ![[cvp-fluid-responsiveness.svg|The same CVP with different RV compliance and on different Starling curves]]
+> %% anki: 1798460769978 %%
 
 # Reducing Error
 - Level at the phlebostatic axis (4th intercostal space, mid-axillary line) and zero to air
@@ -54,10 +57,12 @@ tags:
 
 > [!cloze]
 > On a CVP trace the a wave is ==atrial contraction==, and the v wave is the atrium ==filling against a closed tricuspid valve==.
+> %% anki: 1798460770078 %%
 
 > [!card]- What causes the x and y descents of the CVP waveform?
 > x: the atrium relaxes and the RV base descends in systole. y: the tricuspid valve opens and the atrium empties.
 > ![[cvp-waveform.svg|The central venous pressure waveform]]
+> %% anki: 1798460770179 %%
 
 ## Abnormal
 
@@ -73,15 +78,18 @@ tags:
 > [!card]- What do cannon a waves on a CVP trace mean?
 > The atrium is contracting against a closed tricuspid valve: complete heart block, VT with AV dissociation, or a junctional rhythm.
 > ![[cvp-cannon-a.svg|A cannon a wave against normal]]
+> %% anki: 1798460770365 %%
 
 > [!card]- How does the y descent tell tamponade from constriction?
 > Tamponade: blunted or absent. Constriction: steep.
 > ![[cvp-y-descent.svg|The y descent in tamponade and constriction]]
+> %% anki: 1798460770465 %%
 
 > [!cloze]
 > ![[cvp-cv-wave.svg|A central venous pressure trace]]
 >
 > Large fused cv waves with no x descent suggest ==tricuspid regurgitation==.
+> %% anki: 1798460770550 %%
 
 ## High and Low
 - High in fluid overload, right heart failure, tamponade, tension pneumothorax and high PEEP

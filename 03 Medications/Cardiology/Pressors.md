@@ -1,4 +1,5 @@
 ---
+anki-deck: "CICM Primary::D Cardiovascular System::D7 Cardiovascular Pharmacology"
 date: 2026-12-28
 Rotations:
   - "[[Intensive Care Unit]]"
@@ -42,9 +43,13 @@ aliases:
 
 > [!card]- Why does a rise in cAMP increase contractility in the heart but relax vascular smooth muscle?
 > In the cardiomyocyte PKA increases $\ce{Ca^2+}$ entry. In vascular smooth muscle it reduces myosin light chain kinase activity, so the muscle relaxes.
+> ![[vasoactive-signalling.svg|How the vasoactive drugs signal]]
+> %% anki: 1798460781230 %%
 
 > [!card]- Why does milrinone still work when β receptors are downregulated?
 > It blocks PDE3, which breaks down cAMP, so it doesn't need the receptor.
+> ![[vasoactive-signalling.svg|How the vasoactive drugs signal]]
+> %% anki: 1798460782135 %%
 
 ## Direct and Indirect Sympathomimetics
 
@@ -55,6 +60,7 @@ aliases:
 > - Metaraminol: direct α1 plus noradrenaline release
 > - Ephedrine: direct α and β plus noradrenaline release
 > ![[sympathomimetic-mechanisms.svg|Direct and indirect sympathomimetics]]
+> %% anki: 1798460783098 %%
 
 ### With MAO Inhibitors
 - MAO breaks down noradrenaline in the nerve terminal (see [[Enzymes]]), so blocking it lets noradrenaline build up ([[#^fig-maoi-sympathomimetics|Figure]])
@@ -67,6 +73,7 @@ aliases:
 > [!card]- Why can metaraminol cause a hypertensive crisis in a patient on an MAO inhibitor, and what do you use instead?
 > Noradrenaline builds up in the nerve terminal when MAO is blocked, and metaraminol displaces it. Use a direct-acting drug such as noradrenaline, starting low and titrating.
 > ![[maoi-sympathomimetics.svg|Indirect sympathomimetics with and without an MAO inhibitor]]
+> %% anki: 1798460784001 %%
 
 # Noradrenaline
 
@@ -108,9 +115,11 @@ aliases:
 
 > [!card]- Why is noradrenaline made up as 6 mg in 100 mL?
 > It gives 60 mcg/mL, so 1 mL/h = 1 mcg/min.
+> %% anki: 1798460784905 %%
 
 > [!card]- What happens if you change from single to double strength noradrenaline without changing the rate?
 > The dose doubles, because each mL has twice the drug.
+> %% anki: 1798460785882 %%
 
 ## Kinetics
 - **A:** Noradrenaline undergoes significant first-pass metabolism and is inactive when administered orally
@@ -214,6 +223,7 @@ aliases:
 > [!cloze]
 > Adrenaline is ==β==-predominant at low doses and ==α==-predominant at high doses.
 > %% cloze: 1 1 %%
+> %% anki: 1798460786784 %%
 
 ## Doses
 | Context | Dose | Notes |
@@ -269,12 +279,15 @@ aliases:
 
 > [!card]- When and why do you add vasopressin in septic shock?
 > When noradrenaline is escalating (commonly 0.25–0.5 mcg/kg/min). It constricts through $V_1$ rather than $\alpha_1$, so it spares noradrenaline.
+> %% anki: 1798460787804 %%
 
 > [!cloze]
 > Vasopressin runs at ==0.6–2.4== units/h, usually at a fixed rate.
+> %% anki: 1798460788737 %%
 
 > [!card]- Why is vasopressin a poor choice on its own in cardiogenic shock?
 > It raises SVR with no inotropy, so a failing LV faces more afterload and cardiac output can fall.
+> %% anki: 1798460789657 %%
 
 ## Doses
 - **Weight basis:** none, as it runs in units/h
@@ -445,6 +458,7 @@ aliases:
 
 > [!cloze]
 > Phenylephrine raises BP by pure α1 vasoconstriction, so it can cause a ==reflex bradycardia==.
+> %% anki: 1798460790591 %%
 
 ## Mechanism
 - Pure $\alpha_1$ ($G_q$) agonist, direct-acting only

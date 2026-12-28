@@ -50,6 +50,7 @@ $$
 > - Cardiogenic: the cardiac function curve flattens. CO falls and RAP rises
 > 
 > ![[guyton-shock-types.svg|Cardiac function and venous return curves in the four types of shock]]
+> %% anki: 1798460770751 %%
 
 # Classification
 ![[haemodynamic-profiles.svg|Bedside haemodynamic profiles: peripheries against filling]] ^fig-haemodynamic-profiles
@@ -69,12 +70,15 @@ $$
 
 > [!card]- A shocked patient is cold with a raised JVP. How do you tell cardiogenic from obstructive?
 > The chest and POCUS. Cardiogenic: crackles, B-lines, poor LV. Obstructive: usually a clear chest, with a dilated RV (PE), an effusion (tamponade) or no lung sliding (tension pneumothorax).
+> %% anki: 1798460770855 %%
 
 > [!card]- Which type of shock has warm peripheries and a wide pulse pressure?
 > Distributive.
+> %% anki: 1798460772086 %%
 
 > [!card]- What are CVP, SVR and CO doing in hypovolaemic compared with cardiogenic shock?
 > Both have ↑ SVR and ↓ CO. CVP is low in hypovolaemic and high in cardiogenic.
+> %% anki: 1798460773102 %%
 
 - Cardiogenic shock
 	- Depressed contractility: ACS, myocarditis, myocardial contusion, cardiomyopathy, drug overdose (e.g. CCB or beta-blocker)
@@ -125,6 +129,7 @@ $$
 
 > [!card]- In what order do organs show signs of shock, and why?
 > Skin and gut, then kidneys, liver and lungs, then brain and heart. Vasoconstriction diverts flow to the heart and brain, so they're protected until late.
+> %% anki: 1798460774042 %%
 
 - Haemodynamics
 	- Hypotension (MAP < 65 mmHg or significant drop from baseline)
@@ -423,21 +428,27 @@ $$
 
 > [!card]- Septic shock: what's the first agent, the second and the third?
 > Noradrenaline, then vasopressin, then adrenaline.
+> %% anki: 1798460774936 %%
 
 > [!card]- Cardiogenic shock with a low MAP: which agents, in what order and why?
 > Noradrenaline first to protect coronary perfusion pressure, then dobutamine or milrinone for inotropy.
+> %% anki: 1798460775796 %%
 
 > [!card]- What's the role of a vasopressor in haemorrhagic shock?
 > Only a bridge. The treatment is stopping the bleeding and giving blood.
+> %% anki: 1798460776772 %%
 
 > [!card]- Obstructive shock: what comes before any drug?
 > Relieving the obstruction. Drain the tamponade, decompress the chest, or lyse/retrieve the clot.
+> %% anki: 1798460777714 %%
 
 > [!card]- Why is noradrenaline or vasopressin preferred over large fluid boluses in RV failure?
 > The RV is on the flat part of its curve, so more volume dilates it and bows the septum into the LV. A vasopressor restores RV coronary perfusion.
+> %% anki: 1798460778622 %%
 
 > [!cloze]
 > The usual starting MAP target in shock is ==65== mmHg.
+> %% anki: 1798460779538 %%
 
 # Fluid Responsiveness
 - See [[Fluid Responsiveness]]
