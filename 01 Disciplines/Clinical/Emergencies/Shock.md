@@ -47,6 +47,8 @@ $$
 > [!card]- What happens to the venous return and cardiac function curves in hypovolaemic and cardiogenic shock?
 > - Hypovolaemic: MSFP falls, so venous return shifts left. RAP and CO both fall
 > - Cardiogenic: the cardiac function curve flattens. CO falls and RAP rises
+> 
+> ![[guyton-shock-types.svg|Cardiac function and venous return curves in the four types of shock]]
 
 # Classification
 ![[haemodynamic-profiles.svg|Bedside haemodynamic profiles: peripheries against filling]] ^fig-haemodynamic-profiles
