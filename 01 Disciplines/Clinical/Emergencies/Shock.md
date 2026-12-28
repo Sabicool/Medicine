@@ -4,7 +4,7 @@ aliases:
 Rotations:
   - "[[02 Rotations/Emergency Medicine|Emergency Medicine]]"
   - "[[02 Rotations/Intensive Care Unit|Intensive Care Unit]]"
-date: 2026-11-03
+date: 2026-12-28
 tags:
   - cards
 slides: true
@@ -21,7 +21,7 @@ $$
 \underset{\text{Perfusion Pressure}}{\text{MAP} - \text{CVP}} = \text{CO} \times \text{SVR}
 $$
 - MAP = mean arterial pressure
-- CVP = central venous pressure (pressure in the vena cava)
+- CVP = central venous pressure
 - CO = cardiac output
 	- $\text{CO}=\text{HR}\times \text{SV}$
 	- Stroke volume is dependent upon preload, contractility and afterload
