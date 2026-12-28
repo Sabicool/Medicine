@@ -1,4 +1,5 @@
 ---
+anki-deck: ICU Clinical
 aliases:
   - Acute Circulatory Failure
 Rotations:
