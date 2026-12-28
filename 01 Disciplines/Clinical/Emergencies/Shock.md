@@ -360,10 +360,10 @@ $$
 ^neurogenic
 
 # Vasopressors and Ionotropes
-- Start noradrenaline early — don't wait for large volumes of fluid; fluid overload is harmful
+- Start noradrenaline early
 - Peripheral vasopressor use (short-term, large proximal vein) is acceptable to avoid delaying treatment while CVC inserted
 - Corticosteroids in septic shock with an ongoing vasopressor requirement: hydrocortisone 200 mg/day IV (see [[#Steroids]])
-- Titrate to MAP 65 (not higher in most cases — SEPSISPAM trial: no benefit at MAP 80–85)
+- Titrate to MAP 65 (SEPSISPAM trial: no benefit at MAP 80–85)
 
 
 ![[Pressors#^noradrenaline]]
@@ -389,22 +389,22 @@ $$
 
 ![[Pressors#^phenylephrine]]
 
-| Type | Fix first | First agent, then add | Why | Avoid |
-| --- | --- | --- | --- | --- |
-| **Undifferentiated** | Exclude tension pneumothorax, tamponade, bleeding, anaphylaxis | Noradrenaline; then by type once known | Restores MAP with some $\beta_1$ support while you find the cause | Repeated boluses without reassessing |
-| **Septic** | Antibiotics, source control, fluid | Noradrenaline; then vasopressin, then adrenaline. Hydrocortisone | The problem is low SVR. Vasopressin uses a different receptor, and adrenaline adds inotropy if the heart is depressed | Dopamine, excess fluid |
-| **Anaphylaxis** | Remove the trigger | Adrenaline 0.5 mg IM; then adrenaline infusion, fluid, glucagon if on β-blockers | $\alpha_1$ constricts, $\beta_2$ bronchodilates and settles mast cells | Any delay to adrenaline |
-| **Neurogenic** | Exclude bleeding | Noradrenaline; then atropine if bradycardic | Replaces lost sympathetic tone to vessels and heart | Phenylephrine, metaraminol (reflex bradycardia) |
-| **Hypovolaemic / haemorrhagic** | Stop the bleeding, give blood or fluid | None: volume is the treatment; noradrenaline only as a bridge | The tank is empty, so constricting it raises MAP but not flow | A vasopressor in place of volume |
-| **Cardiogenic (LV)** | Revascularise, fix the rhythm or valve | Noradrenaline; then dobutamine or milrinone, then mechanical support | Protects coronary perfusion pressure first, then adds inotropy | Fluid boluses, dopamine, vasopressin alone |
-| **RV failure** | Oxygen, CO₂, acidosis, PEEP | Noradrenaline; then vasopressin, milrinone or dobutamine, inhaled NO or iloprost | Keeps the RV perfused, and vasopressin barely raises PVR | Large fluid boluses, high PEEP |
-| **Obstructive: massive PE** | Thrombolysis or clot retrieval | Noradrenaline; then vasopressin, dobutamine | As for RV failure | Large fluid boluses, intubation if avoidable |
-| **Obstructive: tamponade** | Drain it | Fluid, then noradrenaline as a bridge | Preload and heart rate are what's keeping them going | Positive pressure ventilation, slowing the heart |
-| **Obstructive: tension pneumothorax** | Decompress it | None | Nothing else works until it's decompressed | Waiting for a CXR |
-| **Bradycardic** | Reversible causes (drugs, K⁺, ischaemia) | Atropine; then isoprenaline or adrenaline, pacing | CO is rate-limited | Phenylephrine, metaraminol |
-| **LVOTO / HOCM** | Stop inotropes, give fluid | Phenylephrine; then esmolol | A bigger, slower ventricle obstructs less | Inotropes, vasodilators, tachycardia |
-| **Adrenal crisis** | Hydrocortisone 100 mg IV and saline | Noradrenaline if MAP not restored | Cortisol is needed for the response to catecholamines | Delaying hydrocortisone for tests |
-| **Peri-operative / spinal** | Reduce the anaesthetic | Metaraminol 0.5–2 mg IV; then a noradrenaline infusion | Replaces lost vascular tone | Metaraminol if bradycardic: use ephedrine |
+| Type                                  | Fix first                                                      | First agent, then add                                                            | Why                                                                                                                   | Avoid                                            |
+| ------------------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ |
+| **Undifferentiated**                  | Exclude tension pneumothorax, tamponade, bleeding, anaphylaxis | Noradrenaline; then by type once known                                           | Restores MAP with some $\beta_1$ support while you find the cause                                                     | Repeated boluses without reassessing             |
+| **Septic**                            | Antibiotics, source control, fluid                             | Noradrenaline; then vasopressin, then adrenaline. Hydrocortisone                 | The problem is low SVR. Vasopressin uses a different receptor, and adrenaline adds inotropy if the heart is depressed | Dopamine, excess fluid                           |
+| **Anaphylaxis**                       | Remove the trigger                                             | Adrenaline 0.5 mg IM; then adrenaline infusion, fluid, glucagon if on β-blockers | $\alpha_1$ constricts, $\beta_2$ bronchodilates and settles mast cells                                                | Any delay to adrenaline                          |
+| **Neurogenic**                        | Exclude bleeding                                               | Noradrenaline; then atropine if bradycardic                                      | Replaces lost sympathetic tone to vessels and heart                                                                   | Phenylephrine, metaraminol (reflex bradycardia)  |
+| **Hypovolaemic / haemorrhagic**       | Stop the bleeding, give blood or fluid                         | None: volume is the treatment; noradrenaline only as a bridge                    | The tank is empty, so constricting it raises MAP but not flow                                                         | A vasopressor in place of volume                 |
+| **Cardiogenic (LV)**                  | Revascularise, fix the rhythm or valve                         | Noradrenaline; then dobutamine or milrinone, then mechanical support             | Protects coronary perfusion pressure first, then adds inotropy                                                        | Fluid boluses, dopamine, vasopressin alone       |
+| **RV failure**                        | Oxygen, CO₂, acidosis, PEEP                                    | Noradrenaline; then vasopressin, milrinone or dobutamine, inhaled NO or iloprost | Keeps the RV perfused, and vasopressin barely raises PVR                                                              | Large fluid boluses, high PEEP                   |
+| **Obstructive: massive PE**           | Thrombolysis or clot retrieval                                 | Noradrenaline; then vasopressin, dobutamine                                      | As for RV failure                                                                                                     | Large fluid boluses, intubation if avoidable     |
+| **Obstructive: tamponade**            | Drain it                                                       | Fluid, then noradrenaline as a bridge                                            | Preload and heart rate are what's keeping them going                                                                  | Positive pressure ventilation, slowing the heart |
+| **Obstructive: tension pneumothorax** | Decompress it                                                  | None                                                                             | Nothing else works until it's decompressed                                                                            | Waiting for a CXR                                |
+| **Bradycardic**                       | Reversible causes (drugs, K⁺, ischaemia)                       | Atropine; then isoprenaline or adrenaline, pacing                                | CO is rate-limited                                                                                                    | Phenylephrine, metaraminol                       |
+| **LVOTO / HOCM**                      | Stop inotropes, give fluid                                     | Phenylephrine; then esmolol                                                      | A bigger, slower ventricle obstructs less                                                                             | Inotropes, vasodilators, tachycardia             |
+| **Adrenal crisis**                    | Hydrocortisone 100 mg IV and saline                            | Noradrenaline if MAP not restored                                                | Cortisol is needed for the response to catecholamines                                                                 | Delaying hydrocortisone for tests                |
+| **Peri-operative / spinal**           | Reduce the anaesthetic                                         | Metaraminol 0.5–2 mg IV; then a noradrenaline infusion                           | Replaces lost vascular tone                                                                                           | Metaraminol if bradycardic: use ephedrine        |
 
 ^agents-table
 
