@@ -163,7 +163,7 @@ $$
 - Start monitoring (pulse oximetry, ECG, BP)
 - Assess breathing:
     - Oxygenation (saturation probe)
-    - Ventilation (end tidal CO2, chest auscultation)
+    - Ventilation (end tidal $\ce{CO2}$, chest auscultation)
     - Exclude tension pneumothorax and massive haemothorax
 - Assess circulation
     - Peripheral and central temperature/capillary refill
@@ -174,7 +174,7 @@ $$
         - Exclude externally obvious haemorrhage
         - Exclude anaphylaxis/angioedema
 	- 12-lead ECG
-    - Point of care TTE: rapid assessment with cardiac echo and RUSH exam
+    - Point of care TTE: rapid assessment with [[Echocardiogram|cardiac echo]] and [[Rush Exam]]
         - Exclude cardiac tamponade
         - Exclude massive PE
 
