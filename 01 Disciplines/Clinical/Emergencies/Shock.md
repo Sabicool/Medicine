@@ -9,7 +9,8 @@ tags:
   - cards
 slides: true
 ---
-- See:
+- See also:
+	- [[Pressors]]
 	- [[Sepsis]]
 	- [[Acute Heart Failure]]
 	- [[Approach to Undifferentiated Shock Tutorial for Medical Students|Approach to Undifferentiated Shock]]: a case-based tutorial for final year medical students
