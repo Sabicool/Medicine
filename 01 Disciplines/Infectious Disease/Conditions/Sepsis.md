@@ -2,7 +2,7 @@
 Rotations:
   - "[[02 Rotations/Intensive Care Unit|Intensive Care Unit]]"
   - "[[02 Rotations/Emergency Medicine|Emergency Medicine]]"
-date: 2026-10-09
+date: 2026-12-28
 aliases:
   - Septicaemia
   - Septic Shock
@@ -96,6 +96,9 @@ Also see: [[Shock]] for the management of undifferentiated shock
 ## Vasopressors
 - If no further fluid resuscitation can be provided and haemodynamics still suboptimal start pressors
 - Noradrenaline remains first choice
+- Vasopressin would be second line because it acts through the same Gq linked pathway as noradrenaline but uses a different receptor
+![[vasoactive-signalling.svg|How the vasoactive drugs signal in vascular smooth muscle and the cardiomyocyte]]
+
 - Start vasopressors peripherally (e.g. with metaraminol) to avoid delaying initiation of vasopressors until central venous access is secured
 ## Assess Adequacy of Cardiac Output
 - Features of septic cardiomyopathy
