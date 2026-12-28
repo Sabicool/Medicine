@@ -81,9 +81,8 @@ aliases:
 
 ## Presentation
 - 1 mg/mL (1:1000) ampoules of 2 mL and 4 mL, labelled as noradrenaline base. Always diluted
-- [gap: additives, storage]
 - Single strength here is 6 mg in 100 mL of glucose 5%, so 6 mL of the 1 mg/mL ampoules (one 4 mL and one 2 mL). This makes 1 mL/h = 1 mcg/min
-- Start at 8–12 mcg/min and titrate to MAP in steps of 2–4 mcg/min, with a usual range of 1–20 mcg/min (local policy)
+- Start at 8–12 mcg/min and titrate to MAP in steps of 2–4 mcg/min, with a usual range of 1–20 mcg/min
 - Double and quadruple strength have more drug in the same volume, so they run at a lower rate for the same dose. This means less fluid and fewer bag changes at high doses
 
 | Strength | Noradrenaline in 100 mL | Concentration | 1 mL/h delivers | Rate for 10 mcg/min |
