@@ -59,6 +59,8 @@ Rotations:
 ![[pulse-pressure-variation.svg|Pulse pressure variation over the ventilator cycle]] ^fig-pulse-pressure-variation
 
 - A positive pressure breath squeezes blood out of the pulmonary veins into the LV, so pulse pressure peaks in inspiration. It also cuts venous return to the RV, which reaches the LV a few beats later, so pulse pressure is lowest in expiration
+- Do not mistake pulsus paradoxus for fluid responsiveness
+	- **Pulsus paradoxus:** systolic falls >10 mmHg on inspiration in a spontaneously breathing patient; seen in tamponade, severe asthma/COPD, and sometimes hypovolaemia or massive PE
 
 > [!card]- What has to be true before you can trust PPV?
 > Sinus rhythm, fully ventilated with no spontaneous breaths, tidal volume 8 mL/kg, closed chest, normal abdominal pressure and no RV dysfunction.
