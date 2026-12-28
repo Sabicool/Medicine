@@ -101,8 +101,8 @@ aliases:
 > The dose doubles, because each mL has twice the drug.
 
 ## Kinetics
-- **A:** [gap]
-- **D:** [gap]
+- **A:** Noradrenaline undergoes significant first-pass metabolism and is inactive when administered orally
+- **D:** $V_D$ is 0.09–0.4 l/kg
 - **M:** monoamine oxidase, see [[Enzymes]]; [gap: site, COMT, metabolites]
 - **E:** [gap]
 
