@@ -250,7 +250,6 @@ $$
 	- Cortisol level
 	- TSH and free T4 level
 - Put the findings together with the [[#^bedside-table|bedside table]]
-
 - More than one type of shock may co-exist in the same patient for example:
 	- Sepsis + hypovolaemia
 	- Sepsis + sepsis induced cardiomyopathy
