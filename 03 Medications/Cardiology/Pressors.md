@@ -11,20 +11,22 @@ aliases:
   - Ionotropes
 ---
 
+- See also:
+	- [[Shock]]
 # Overview
 - Usual doses are in each drug's callout
 
-| Drug          | Acts on | Onset | Duration | Elimination | Key feature |
-| ------------- | ------- | ----- | -------- | ----------- | ----------- |
-| Noradrenaline | $\alpha_1$, some $\beta_1$ | [gap] | [gap] | MAO | First line in most shock |
-| Metaraminol   | $\alpha_1$, releases noradrenaline | [gap] | 20–60 min | [gap] | Can be given peripherally as a bridge |
-| Ephedrine     | $\alpha$ and $\beta$, releases noradrenaline | [gap] | [gap] | Resists MAO | ↑ HR as well as ↑ BP |
-| Adrenaline    | $\beta$ at low doses, $\alpha$ at high doses | [gap] | [gap] | MAO | Anaphylaxis and cardiac arrest |
-| Vasopressin   | $V_1$, $V_2$ | [gap] | Half-life 17–35 min | [gap] | Noradrenaline-sparing, fixed rate |
-| Terlipressin  | $V_1$ | [gap] | [gap] | [gap] | Hepatorenal syndrome and variceal bleeding |
-| Dobutamine    | $\beta_1$, $\beta_2$ | [gap] | [gap] | [gap] | Inotrope that ↓ SVR |
-| Milrinone     | PDE3 | [gap] | Longer than dobutamine | Renal | Inotrope that ↓ PVR, works without $\beta$ receptors |
-| Phenylephrine | $\alpha_1$ only | [gap] | Shorter than metaraminol | [gap] | ↑ SVR with no inotropy |
+| Drug          | Acts on                                      | Onset | Duration                 | Elimination | Key feature                                          |
+| ------------- | -------------------------------------------- | ----- | ------------------------ | ----------- | ---------------------------------------------------- |
+| Noradrenaline | $\alpha_1$, some $\beta_1$                   | [gap] | 30–40 min                | MAO & COMT  | First line in most shock                             |
+| Metaraminol   | $\alpha_1$, releases noradrenaline           | [gap] | 20–60 min                | [gap]       | Can be given peripherally as a bridge                |
+| Ephedrine     | $\alpha$ and $\beta$, releases noradrenaline | [gap] | [gap]                    | Resists MAO | ↑ HR as well as ↑ BP                                 |
+| Adrenaline    | $\beta$ at low doses, $\alpha$ at high doses | [gap] | [gap]                    | MAO         | Anaphylaxis and cardiac arrest                       |
+| Vasopressin   | $V_1$, $V_2$                                 | [gap] | Half-life 17–35 min      | [gap]       | Noradrenaline-sparing, fixed rate                    |
+| Terlipressin  | $V_1$                                        | [gap] | [gap]                    | [gap]       | Hepatorenal syndrome and variceal bleeding           |
+| Dobutamine    | $\beta_1$, $\beta_2$                         | [gap] | [gap]                    | [gap]       | Inotrope that ↓ SVR                                  |
+| Milrinone     | PDE3                                         | [gap] | Longer than dobutamine   | Renal       | Inotrope that ↓ PVR, works without $\beta$ receptors |
+| Phenylephrine | $\alpha_1$ only                              | [gap] | Shorter than metaraminol | [gap]       | ↑ SVR with no inotropy                               |
 
 ## Classes
 - **Vasopressors** raise SVR and **inotropes** raise contractility, and several drugs do both ([[#^fig-inotrope-vasopressor-classes|Figure]])
@@ -102,7 +104,7 @@ aliases:
 ## Kinetics
 - **A:** Noradrenaline undergoes significant first-pass metabolism and is inactive when administered orally
 - **D:** $V_D$ is 0.09–0.4 L/kg
-- **M:** monoamine oxidase, see [[Enzymes]]; [gap: site, COMT, metabolites]
+- **M:** oxidative deamination to the aldehyde by mitochondrial monoamine oxidase (liver, brain and kidney, see [[Enzymes]]; methylation by cytoplasmic catechol-O-methyl transferase (COMT) to normetanephrine
 - **E:** 5% of an administered dose is excreted unchanged; clearance is 27.9-100 mL/min/kg and $t_{\frac{1}{2}}$ is 0.57-2.4 minutes
 
 ## Effects
@@ -111,13 +113,6 @@ aliases:
 - **Resp:** Slight ↑ minute volume and bronchodilation
 - **Other:** ↓ hepatic, splanchnic and renal blood flow but GFR is well maintained
 	- Increases contractility of pregnant uterus which may lead to fetal bradycardia and asphyxia
-
-## Adverse
-- [gap]
-
-## Reversal
-- [gap: overdose and extravasation]
-
 # Metaraminol
 
 > [!NOTE] Metaraminol
@@ -137,9 +132,9 @@ aliases:
 ^metaraminol
 
 ## Doses
-| Context | Dose | Notes |
-| ------- | ---- | ----- |
-| RSI | See [[Rapid Sequence Intubation#Drugs and Doses\|RSI]] | |
+| Context | Dose                                                   | Notes |
+| ------- | ------------------------------------------------------ | ----- |
+| RSI     | See [[Rapid Sequence Intubation#Drugs and Doses\|RSI]] |       |
 
 - **Weight basis:** [gap]
 - **Adjust in:** [gap]
