@@ -22,6 +22,7 @@ Rotations:
 
 > [!card]- What are the three questions to ask before giving a fluid bolus?
 > Do they need it (hypoperfused)? Will they respond (CO up by ≥ 10%)? Will they tolerate it (lungs, RV)?
+> %% anki: 1798462481444 %%
 
 # When to Stop
 - Perfusion has recovered (CRT, lactate, mental state, urine output)
@@ -31,6 +32,7 @@ Rotations:
 
 > [!card]- When do you stop giving fluid in shock?
 > Perfusion has recovered, the last bolus didn't help, they're no longer responsive, or there are signs of harm (new B-lines, rising oxygen needs, a dilating RV).
+> %% anki: 1798462481532 %%
 
 # Fluid Tolerance
  - Fluid tolerance is the absence of harm (e.g. pulmonary oedema) when fluid is administered
@@ -64,9 +66,11 @@ Rotations:
 
 > [!card]- What has to be true before you can trust PPV?
 > Sinus rhythm, fully ventilated with no spontaneous breaths, tidal volume 8 mL/kg, closed chest, normal abdominal pressure and no RV dysfunction.
+> %% anki: 1798462481633 %%
 
 > [!cloze]
 > A PPV above ==12==% suggests the patient is fluid responsive.
+> %% anki: 1798462481734 %%
 
 
 ## Pulse Contour Cardiac Output
@@ -78,6 +82,7 @@ Rotations:
 
 > [!card]- When is stroke volume variation unreliable?
 > Spontaneous breaths, arrhythmias or an open chest, as for PPV.
+> %% anki: 1798462481839 %%
 
 ## Thermodilution Measurement of Cardiac Output or Index
 - Pulmonary artery catheter used to inject cold saline proximally and measure temperature distally. Formulas are then used to calculate the amount of blood required to dilute the cold bolus based on the temperature to figure out cardiac output and index
@@ -238,6 +243,7 @@ $$
 
 > [!card]- How do you do a passive leg raise, and what counts as positive?
 > From 45° semi-recumbent, drop the torso flat and raise the legs to 45°. Positive is a ≥ 10% rise in cardiac output (e.g. LVOT VTI) within 60–90 seconds. BP alone isn't enough.
+> %% anki: 1798462481962 %%
 
 ## Mini-Bolus & Micro Bolus
 - Technique: Give 100 mL of crystalloid over 1 minute and assess CO response (via arterial PP or POCUS VTI)
