@@ -35,6 +35,7 @@ aliases:
 > - Predominantly $\alpha_{1}$ agonist with some $\beta_{1}$ ⇒ ↑ SVR and mild ↑ HR/CO
 > 	- Also produces coronary vasodilation → ↑ coronary blood flow
 > - Can be run peripherally short-term (forearm or antecubital) at low doses while CVC inserted
+> - Available in 
 > 
 > 
 > ![[noradrenaline.svg]]
