@@ -1,5 +1,5 @@
 ---
-date: 2026-12-13
+date: 2026-12-28
 Rotations:
   - "[[Intensive Care Unit]]"
   - "[[Emergency Medicine]]"
@@ -33,6 +33,7 @@ aliases:
 > 0.01-3 mcg/kg/min IV infusion (central line preferred)
 > - First line vasopressor in distributive and most forms of shock
 > - Predominantly $\alpha_{1}$ agonist with some $\beta_{1}$ ⇒ ↑ SVR and mild ↑ HR/CO
+> 	- Also produces coronary vasodilation → ↑ coronary blood flow
 > - Can be run peripherally short-term (forearm or antecubital) at low doses while CVC inserted
 > 
 > 
