@@ -31,6 +31,7 @@ tags:
 
 > [!card]- Why doesn't CVP predict fluid responsiveness?
 > It's a pressure and not a volume. What it says about preload depends on RV compliance, and it doesn't tell you where the patient is on the Starling curve.
+> ![[cvp-fluid-responsiveness.svg|The same CVP with different RV compliance and on different Starling curves]]
 
 # Reducing Error
 - Level at the phlebostatic axis (4th intercostal space, mid-axillary line) and zero to air
@@ -56,6 +57,7 @@ tags:
 
 > [!card]- What causes the x and y descents of the CVP waveform?
 > x: the atrium relaxes and the RV base descends in systole. y: the tricuspid valve opens and the atrium empties.
+> ![[cvp-waveform.svg|The central venous pressure waveform]]
 
 ## Abnormal
 
@@ -70,11 +72,15 @@ tags:
 
 > [!card]- What do cannon a waves on a CVP trace mean?
 > The atrium is contracting against a closed tricuspid valve: complete heart block, VT with AV dissociation, or a junctional rhythm.
+> ![[cvp-cannon-a.svg|A cannon a wave against normal]]
 
 > [!card]- How does the y descent tell tamponade from constriction?
 > Tamponade: blunted or absent. Constriction: steep.
+> ![[cvp-y-descent.svg|The y descent in tamponade and constriction]]
 
 > [!cloze]
+> ![[cvp-cv-wave.svg|A central venous pressure trace]]
+>
 > Large fused cv waves with no x descent suggest ==tricuspid regurgitation==.
 
 ## High and Low

@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-28
 aliases:
   - Arterial Pressure Waveform
   - Arterial Line Waveform
@@ -26,6 +26,7 @@ tags:
 
 > [!card]- Why is the flush bag of an arterial line pressurised to 300 mmHg?
 > It has to sit above systolic pressure, so blood doesn't track back up the line and a slow continuous flush keeps the catheter patent.
+> ![[arterial-line-system.svg|The arterial line system]]
 
 ## Non-Invasive
 - [Gap: oscillometric cuff, how it finds MAP and derives systolic and diastolic, and its sources of error]
@@ -63,9 +64,11 @@ tags:
 
 > [!cloze]
 > An over-damped arterial line reads systolic falsely ==low== and diastolic falsely ==high==, and the ==MAP== stays about right.
+> %% cloze: 1 1 2 %%
 
 > [!card]- How do you do a square wave test, and what does each result mean?
 > Open and release the fast flush, then count the oscillations. 1–2 is optimal, none is over-damped, more than 2 is under-damped.
+> ![[arterial-line-damping.svg|The square wave test]]
 
 > [!card]- What makes an arterial line over-damped?
 > Air bubble, clot at the catheter tip, a kink, soft tubing, or a flat pressure bag.
@@ -97,9 +100,11 @@ tags:
 
 > [!card]- What causes the dicrotic notch in a radial arterial trace?
 > Mainly reflected waves and peripheral resistance. Aortic valve closure causes the incisura, which is only seen in the aorta.
+> ![[arterial-waveform.svg|The radial arterial pressure waveform]]
 
 > [!card]- What does a narrow pulse pressure suggest in a shocked patient?
 > A low stroke volume: tamponade, cardiogenic shock, massive PE or tension pneumothorax.
+> ![[arterial-pulse-pressure.svg|Narrow and wide pulse pressure, with normal dashed]]
 
 ## Moving Away from the Heart
 - The systolic peak gets taller and narrower, the diastolic falls slightly, and the notch gets later and softer, because of reflected waves
@@ -119,11 +124,15 @@ tags:
 
 > [!card]- What does the arterial waveform look like in aortic stenosis?
 > Slurred upstroke, low and late peak, narrow pulse pressure, notch often lost.
+> ![[arterial-aortic-stenosis.svg|Aortic stenosis, with normal dashed]]
 
 > [!card]- What are the two causes of a bisferiens arterial waveform?
 > HOCM (LVOT obstruction in mid-systole) and aortic regurgitation.
+> ![[arterial-bisferiens.svg|Bisferiens waveforms]]
 
 > [!cloze]
+> ![[arterial-pulsus-alternans.svg|A radial arterial trace]]
+>
 > Alternating large and small arterial beats with a regular rhythm is ==pulsus alternans==, and suggests severe ==LV dysfunction==.
 
 # Sources

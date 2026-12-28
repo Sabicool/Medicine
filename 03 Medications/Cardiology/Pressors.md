@@ -47,7 +47,6 @@ aliases:
 > It blocks PDE3, which breaks down cAMP, so it doesn't need the receptor.
 
 ## Direct and Indirect Sympathomimetics
-- Indirect-acting drugs can cause a potentially fatal hypertensive crisis in patients taking MAO inhibitors, see [[Enzymes]]
 
 ![[sympathomimetic-mechanisms.svg|Direct and indirect sympathomimetics: phenylephrine acts on α1 alone, metaraminol and ephedrine also release stored noradrenaline]] ^fig-sympathomimetic-mechanisms
 
@@ -56,6 +55,18 @@ aliases:
 > - Metaraminol: direct α1 plus noradrenaline release
 > - Ephedrine: direct α and β plus noradrenaline release
 > ![[sympathomimetic-mechanisms.svg|Direct and indirect sympathomimetics]]
+
+### With MAO Inhibitors
+- MAO breaks down noradrenaline in the nerve terminal (see [[Enzymes]]), so blocking it lets noradrenaline build up ([[#^fig-maoi-sympathomimetics|Figure]])
+- **Indirect-acting (metaraminol, ephedrine):** displace the built-up noradrenaline, so can cause a potentially fatal hypertensive crisis. Contraindicated during treatment and for 2 weeks after an irreversible MAO inhibitor, since new enzyme takes 2–3 weeks to form
+- **Direct-acting (noradrenaline, adrenaline, phenylephrine):** can be used, but the response can be exaggerated from receptor hypersensitivity, so start low and titrate
+- Linezolid also inhibits MAO
+
+![[maoi-sympathomimetics.svg|Indirect sympathomimetics with and without an MAO inhibitor]] ^fig-maoi-sympathomimetics
+
+> [!card]- Why can metaraminol cause a hypertensive crisis in a patient on an MAO inhibitor, and what do you use instead?
+> Noradrenaline builds up in the nerve terminal when MAO is blocked, and metaraminol displaces it. Use a direct-acting drug such as noradrenaline, starting low and titrating.
+> ![[maoi-sympathomimetics.svg|Indirect sympathomimetics with and without an MAO inhibitor]]
 
 # Noradrenaline
 
@@ -202,6 +213,7 @@ aliases:
 
 > [!cloze]
 > Adrenaline is ==β==-predominant at low doses and ==α==-predominant at high doses.
+> %% cloze: 1 1 %%
 
 ## Doses
 | Context | Dose | Notes |
@@ -448,3 +460,6 @@ aliases:
 - [Vasopressin - Deranged Physiology](https://derangedphysiology.com/main/cicm-primary-exam/cardiovascular-system/Chapter-978/vasopressin)
 - [Vasopressin (argipressin) - Safer Care Victoria](https://www.safercare.vic.gov.au/clinical-guidance/critical-care/vasopressin-argipressin)
 - [Surviving Sepsis Campaign adult guidelines 2026](https://survivingsepsis.org/guidelines/adult-patients)
+- [Anaesthesia and Psychiatric Drugs Part 1: Antidepressants - Anaesthesia Tutorial of the Week 164](https://resources.wfsahq.org/wp-content/uploads/164_english-1.pdf)
+- [Tranylcypromine - UKCPA Handbook of Perioperative Medicines](https://periop-handbook.ukclinicalpharmacy.org/drug/tranylcypromine/)
+- [Metaraminol • LITFL](https://litfl.com/metaraminol/)

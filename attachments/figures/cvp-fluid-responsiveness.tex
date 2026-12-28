@@ -1,0 +1,29 @@
+% Why a CVP doesn't predict fluid responsiveness: compliance and the Starling curve
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[cicm, name=l, width=76mm, height=66mm, xmin=0, xmax=10.8, ymin=0, ymax=11, xtick=\empty, ytick={5}, yticklabels={}, clip=false,
+  xlabel={RV end-diastolic volume}, ylabel={CVP}, title={\small\textbf{Same CVP, different preload}}]
+  \addplot[cicmblue, line width=1.2pt, dashed, domain=0:4.7] {0.5*(exp(0.62*x)-1)};
+  \addplot[cicmaccent, line width=1.2pt, domain=0:10.2] {0.5*(exp(0.3*x)-1)};
+  \draw[thin, cicmgrey] (axis cs:0,5) -- (axis cs:7.993,5) -- (axis cs:7.993,0);
+  \draw[thin, cicmgrey] (axis cs:3.868,5) -- (axis cs:3.868,0);
+  \fill[cicmblue] (axis cs:3.868,5) circle (0.9mm); \fill[cicmaccent] (axis cs:7.993,5) circle (0.9mm);
+  \node[label, text=cicmblue, anchor=south] at (axis cs:4.0,8.9) {stiff RV};
+  \node[label, text=cicmaccent, anchor=south] at (axis cs:9.4,10.2) {compliant RV};
+\end{axis}
+\begin{axis}[cicm, at={(l.south east)}, xshift=13mm, anchor=south west, width=76mm, height=66mm, xmin=0, xmax=10.8, ymin=0, ymax=11, xtick={4}, xticklabels={}, ytick=\empty, clip=false,
+  xlabel={CVP}, ylabel={Stroke volume}, title={\small\textbf{Same CVP, different response}}]
+  \addplot[cicmaccent, line width=1.2pt, domain=0:10.2] {10.5*(1-exp(-x/4.5))};
+  \addplot[cicmblue, line width=1.2pt, dashed, domain=0:10.2] {4*(1-exp(-x/1.5))};
+  \draw[thin, cicmgrey] (axis cs:4,0) -- (axis cs:4,6.183);
+  \draw[thin, cicmgrey] (axis cs:6.2,0) -- (axis cs:6.2,7.853);
+  \draw[->, thick] (axis cs:4,0.6) -- node[above, font=\footnotesize]{bolus} (axis cs:6.2,0.6);
+  \fill[cicmaccent] (axis cs:4,6.183) circle (0.9mm); \fill[cicmblue] (axis cs:4,3.722) circle (0.9mm);
+  \fill[cicmaccent] (axis cs:6.2,7.853) circle (0.9mm); \fill[cicmblue] (axis cs:6.2,3.936) circle (0.9mm);
+  \node[label, text=cicmaccent, anchor=south east] at (axis cs:5.0,7.6) {SV rises};
+  \node[label, text=cicmblue, anchor=south west] at (axis cs:6.6,4.1) {SV barely changes};
+\end{axis}
+\end{tikzpicture}
+\end{document}

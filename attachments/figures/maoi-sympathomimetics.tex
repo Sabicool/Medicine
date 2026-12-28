@@ -1,0 +1,44 @@
+% Why indirect sympathomimetics cause a hypertensive crisis with MAO inhibitors, and what happens to direct ones
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\tikzset{
+  na/.style = {circle, fill=cicmaccent, inner sep=0pt, minimum size=1.5mm},
+  t/.style = {font=\footnotesize, align=center},
+  rel/.style = {->, thick, cicmaccent}, ind/.style = {->, thick, cicmblue},
+}
+% \terminal{x}{title}
+\newcommand\terminal[2]{%
+  \node[label] at (#1,5.05) {\textbf{#2}};
+  \draw[fill=cicmbluetint, rounded corners=5mm] (#1-3.1,0.9) rectangle (#1+3.1,4.6);
+  \node[font=\footnotesize\itshape, anchor=north east] at (#1+3.0,4.5) {nerve terminal};
+  \draw[fill=white] (#1-1.5,2.75) circle (0.85);
+  \node[t] at (#1-1.5,3.85) {NA store};
+  \draw[fill=cicmpaper, rounded corners=1mm] (#1-3.1,-1.75) rectangle (#1+3.1,-1.05);
+  \node[rounded corners=1mm, fill=cicmaccent, text=white, font=\small, minimum width=10mm, minimum height=6mm] (r) at (#1-1.5,-1.05) {$\alpha_1$};}
+\begin{document}
+\begin{tikzpicture}
+  % normal
+  \terminal{0}{No MAO inhibitor}
+  \foreach \p in {(-1.75,2.95),(-1.3,2.9),(-1.6,2.45),(-1.2,2.5)} \node[na] at \p {};
+  \node[box, minimum width=11mm, minimum height=6mm, fill=white] (mao) at (1.5,2.9) {MAO};
+  \draw[->] (-0.6,2.9) -- (mao.west); \node[t] at (1.55,2.3) {leaked NA broken down};
+  \draw[rel] (-1.5,1.85) -- (-1.5,-0.7);
+  \foreach \p in {(-1.8,0.35),(-1.2,0.1)} \node[na] at \p {};
+  \node[t, anchor=north] at (0,-1.95) {\textbf{Indirect drug:} modest NA release};
+  % MAOI
+  \terminal{7.4}{On an MAO inhibitor}
+  \foreach \p in {(5.4,3.1),(5.75,3.25),(6.1,3.2),(6.4,3.0),(5.3,2.75),(5.65,2.85),(6.0,2.85),(6.35,2.65),(5.4,2.4),(5.75,2.5),(6.1,2.45),(5.8,2.13),(6.2,2.15)} \node[na] at \p {};
+  \node[box, minimum width=11mm, minimum height=6mm, fill=white, draw=cicmgrey, text=cicmgrey] (mao2) at (8.9,2.9) {MAO};
+  \draw[cicmaccent, thick] (mao2.south west) -- (mao2.north east);
+  \draw[->, cicmgrey, dashed] (6.8,2.9) -- (mao2.west); \node[t] at (8.9,2.25) {NA builds up};
+  \draw[rel, line width=2.6pt] (5.9,1.85) -- (5.9,-0.7);
+  \foreach \p in {(5.45,0.5),(5.5,0.05),(5.3,-0.3),(6.35,0.5),(6.3,0.05),(6.55,-0.3),(5.1,0.25),(6.75,0.25)} \node[na] at \p {};
+  \node[t, anchor=north] at (7.4,-1.95) {\textbf{Indirect drug:} massive NA release,\\hypertensive crisis};
+  % drug entry
+  \foreach \x in {0,7.4} {
+    \node[t, text=cicmblue] (d) at (\x+1.75,0.05) {metaraminol\\ephedrine};
+    \draw[ind] (d.north) to[out=100, in=-40] (\x-0.85,2.12);}
+  \draw[thin, cicmgrey] (-3.1,-3.1) -- (10.5,-3.1);
+  \node[t, anchor=north] at (3.7,-3.2) {\textbf{Direct drugs} (noradrenaline, adrenaline, phenylephrine) don't need the store, and COMT still clears\\noradrenaline and adrenaline. The response can still be exaggerated, so start low and titrate};
+\end{tikzpicture}
+\end{document}

@@ -313,18 +313,23 @@ $$
 ## Haemorrhagic Shock
 - Assessing severity
 	- Hypotension is a late sign, particularly in young patients who compensate with tachycardia and vasoconstriction
-	- Shock index (HR/SBP) and pulse pressure can be used to assess the degree of hypovolaemic shock[^4]
+	- Shock index (HR/SBP) and pulse pressure can be used to assess the degree of hypovolaemic shock
+		- Normal shock index is 0.5–0.7
+		- **≥ 0.9** is the most commonly suggested cut-off for critical bleeding, although a 2023 meta-analysis found about 0.8 was best for predicting massive transfusion
+		- **> 1** is more specific and easy to spot, since it's just a HR higher than the SBP
+		- A normal value doesn't exclude major bleeding, especially with beta-blockers, calcium channel blockers, chronic hypertension or older age, as the HR and BP response is altered
+	- A narrow pulse pressure suggests a low stroke volume
 - Stop the bleeding
-	- Identifying the cause of bleeding and controlling it as soon as possible is essential[^5]; fluids and blood products only buy time until this happens
+	- Identifying the cause of bleeding and controlling it as soon as possible is essential; fluids and blood products only buy time until this happens
 - Permissive hypotension
-	- Restricted volume replacement with a target SBP of 80–90 mmHg until major bleeding has stopped, in patients without clinical evidence of brain injury[^4]
-	- Severe TBI (GCS ≤ 8): maintain MAP ≥ 80 mmHg[^4]
-	- If restricted volume replacement doesn't achieve the target, add noradrenaline to fluids[^4]
+	- Restricted volume replacement with a target SBP of 80–90 mmHg until major bleeding has stopped, in patients without clinical evidence of brain injury
+	- Severe TBI (GCS ≤ 8): maintain MAP ≥ 80 mmHg
+	- If restricted volume replacement doesn't achieve the target, add noradrenaline to fluids
 - Fluids
-	- 0.9% saline or balanced crystalloid can be started[^4]
-	- Avoid hypotonic solutions such as Ringer's lactate (i.e. Hartmann's) in severe head trauma[^4]
-	- Restrict colloids due to their adverse effects on haemostasis[^4]
-- Major haemorrhage protocol (MHP)[^5]
+	- 0.9% saline or balanced crystalloid can be started
+	- Avoid hypotonic solutions such as Ringer's lactate (i.e. Hartmann's) in severe head trauma
+	- Restrict colloids due to their adverse effects on haemostasis
+- Major haemorrhage protocol (MHP)
 	- Institutions should use an MHP that covers haemorrhage control, correction of coagulopathy and normalisation of physiological derangement
 	- A high ratio of RBC:FFP:PLT may be beneficial, but there is insufficient evidence for 1:1:1 over 2:1:1
 		- Ratio should be no lower than 2:1:1, achieved as soon as possible and maintained until bleeding is controlled
@@ -339,24 +344,31 @@ $$
 		- INR > 1.5, PT or APTT > 1.5 × ULN
 		- Fibrinogen < 2.0 g/L
 	- Give RBC through a blood warmer and keep core temperature ≥ 35 °C
-	- Correct hypocalcaemia with calcium chloride[^4]
+	- Correct hypocalcaemia with calcium chloride
 	- Switch to group-specific blood components as soon as possible, and cease the MHP once critical bleeding is controlled
 - Tranexamic acid
-	- 1 g IV over 10 minutes, then 1 g over 8 hours[^4]
-	- Give as soon as possible and within 3 hours of injury[^4][^5]; don't wait for viscoelastic testing[^4]
-	- CRASH-2 showed a reduction in all-cause mortality (14.5% vs 16.0%)[^6]; the benefit appears confined to patients treated within 3 hours of injury, with possible harm after this[^7]
-	- Insufficient evidence to recommend it in critical GI bleeding[^5]
+	- 1 g IV over 10 minutes, then 1 g over 8 hours
+	- Give as soon as possible and within 3 hours of injury; don't wait for viscoelastic testing
+	- CRASH-2 showed a reduction in all-cause mortality (14.5% vs 16.0%); the benefit appears confined to patients treated within 3 hours of injury, with possible harm after this
+	- Insufficient evidence to recommend it in critical GI bleeding
 
 ^haemorrhage
 
 ## Neurogenic Shock
-- Loss of sympathetic tone, typically after spinal cord injury at or above T6[^8]
+- Loss of sympathetic tone, typically after spinal cord injury at or above T6
 	- Hypotension (SBP < 90 mmHg) from loss of vascular tone and pooling of blood in the limbs
-	- Bradycardia and reduced contractility from unopposed vagal activity
-- In multitrauma, consider other causes of shock (particularly haemorrhage) before attributing hypotension to the spinal injury[^8]
-- Management[^8]
-	- Fluid resuscitation, balanced against the risk of fluid overload
-	- Vasopressors/inotropes second line, targeting MAP 85–90 mmHg in the acute phase
+	- Bradycardia and reduced contractility from unopposed vagal activity, as the sympathetic supply to the heart (T1–T4) is interrupted
+- Usually warm and bradycardic, whereas haemorrhage is usually cold and tachycardic
+- In multitrauma, consider other causes of shock (particularly haemorrhage) before attributing hypotension to the spinal injury
+- Management
+	- Fluid resuscitation first, balanced against the risk of fluid overload
+	- Noradrenaline is the usual vasopressor, since its $\beta_1$ effect also supports the heart
+		- Consider adrenaline if bradycardia is prominent
+		- Phenylephrine and metaraminol can worsen the bradycardia (reflex)
+	- Atropine for bradycardia from unopposed vagal activity
+	- MAP target
+		- Queensland Spinal Cord Injuries Service: 85–90 mmHg in the acute phase
+		- AO Spine/Praxis guideline: at least 75–80 mmHg, without augmenting beyond 90–95 mmHg, for 3–7 days (weak recommendation, very low quality evidence)
 
 ^neurogenic
 
@@ -392,20 +404,20 @@ $$
 
 | Type                                  | Fix first                                                      | First agent, then add                                                            | Why                                                                                                                   | Avoid                                            |
 | ------------------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ |
-| **Undifferentiated**                  | Exclude tension pneumothorax, tamponade, bleeding, anaphylaxis | Noradrenaline; then by type once known                                           | Restores MAP with some $\beta_1$ support while you find the cause                                                     | Repeated boluses without reassessing             |
-| **Septic**                            | Antibiotics, source control, fluid                             | Noradrenaline; then vasopressin, then adrenaline. Hydrocortisone                 | The problem is low SVR. Vasopressin uses a different receptor, and adrenaline adds inotropy if the heart is depressed | Dopamine, excess fluid                           |
-| **Anaphylaxis**                       | Remove the trigger                                             | Adrenaline 0.5 mg IM; then adrenaline infusion, fluid, glucagon if on β-blockers | $\alpha_1$ constricts, $\beta_2$ bronchodilates and settles mast cells                                                |                                                  |
-| **Neurogenic**                        | Exclude bleeding                                               | Noradrenaline; then atropine if bradycardic                                      | Replaces lost sympathetic tone to vessels and heart                                                                   | Phenylephrine, metaraminol (reflex bradycardia)  |
-| **Hypovolaemic / haemorrhagic**       | Stop the bleeding, give blood or fluid                         | None: volume is the treatment; noradrenaline only as a bridge                    | The tank is empty, so constricting it raises MAP but not flow                                                         | A vasopressor in place of volume                 |
-| **Cardiogenic (LV)**                  | Revascularise, fix the rhythm or valve                         | Noradrenaline; then dobutamine or milrinone, then mechanical support             | Protects coronary perfusion pressure first, then adds inotropy                                                        | Fluid boluses, dopamine, vasopressin alone       |
-| **RV failure**                        | Oxygen, CO₂, acidosis, PEEP                                    | Noradrenaline; then vasopressin, milrinone or dobutamine, inhaled NO or iloprost | Keeps the RV perfused, and vasopressin barely raises PVR                                                              | Large fluid boluses, high PEEP                   |
+| **Undifferentiated** | Exclude tension pneumothorax, tamponade, bleeding, anaphylaxis | Noradrenaline; then by type once known | ↑ SVR with some $\beta_1$, so suits most types until the cause is found | Repeated fluid boluses without reassessing |
+| **Septic** | Antibiotics, source control, fluid | Noradrenaline; then vasopressin, then adrenaline. Hydrocortisone | Low SVR. Vasopressin acts on $V_1$, so spares noradrenaline. Adrenaline adds inotropy | Dopamine, excess fluid |
+| **Anaphylaxis** | Remove the trigger | Adrenaline 0.5 mg IM; then adrenaline infusion, fluid, glucagon if on β-blockers | $\alpha_1$ vasoconstriction, $\beta_2$ bronchodilation and ↓ mast cell degranulation |  |
+| **Neurogenic** | Exclude bleeding | Noradrenaline; then atropine if bradycardic | Loss of sympathetic tone ⇒ ↓ SVR and ↓ HR | Phenylephrine, metaraminol (reflex bradycardia) |
+| **Hypovolaemic / haemorrhagic** | Stop the bleeding, give blood or fluid | None: volume is the treatment; noradrenaline only as a bridge | Low preload, so a vasopressor raises MAP without fixing CO |  |
+| **Cardiogenic (LV)** | Revascularise, fix the rhythm or valve | Noradrenaline; then dobutamine or milrinone, then mechanical support | Maintain coronary perfusion pressure, then ↑ contractility | Fluid boluses, dopamine, vasopressin alone |
+| **RV failure** | Oxygen, CO₂, acidosis, PEEP | Noradrenaline; then vasopressin, milrinone or dobutamine, inhaled NO or iloprost | Maintain RV coronary perfusion. Vasopressin has little effect on PVR | Large fluid boluses, high PEEP |
 | **Obstructive: massive PE**           | Thrombolysis or clot retrieval                                 | Noradrenaline; then vasopressin, dobutamine                                      | As for RV failure                                                                                                     | Large fluid boluses, intubation if avoidable     |
-| **Obstructive: tamponade**            | Drain it                                                       | Fluid, then noradrenaline as a bridge                                            | Preload and heart rate are what's keeping them going                                                                  | Positive pressure ventilation, slowing the heart |
-| **Obstructive: tension pneumothorax** | Decompress it                                                  | None                                                                             | Nothing else works until it's decompressed                                                                            | Waiting for a CXR                                |
-| **Bradycardic**                       | Reversible causes (drugs, K⁺, ischaemia)                       | Atropine; then isoprenaline or adrenaline, pacing                                | CO is rate-limited                                                                                                    | Phenylephrine, metaraminol                       |
-| **LVOTO / HOCM**                      | Stop inotropes, give fluid                                     | Phenylephrine; then esmolol                                                      | A bigger, slower ventricle obstructs less                                                                             | Inotropes, vasodilators, tachycardia             |
-| **Adrenal crisis**                    | Hydrocortisone 100 mg IV and saline                            | Noradrenaline if MAP not restored                                                | Cortisol is needed for the response to catecholamines                                                                 | Delaying hydrocortisone for tests                |
-| **Peri-operative / spinal**           | Reduce the anaesthetic                                         | Metaraminol 0.5–2 mg IV; then a noradrenaline infusion                           | Replaces lost vascular tone                                                                                           | Metaraminol if bradycardic: use ephedrine        |
+| **Obstructive: tamponade** | Drain it | Fluid, then noradrenaline as a bridge | Prioritise preload and heart rate | Positive pressure ventilation, slowing the heart |
+| **Obstructive: tension pneumothorax** | Decompress it | None | Obstructed venous return |  |
+| **Bradycardic** | Reversible causes (drugs, K⁺, ischaemia) | Atropine; then isoprenaline or adrenaline, pacing | CO is limited by HR | Phenylephrine, metaraminol |
+| **LVOTO / HOCM** | Stop inotropes, give fluid | Metaraminol or phenylephrine; then esmolol | ↑ afterload and ↓ HR ⇒ less obstruction | Inotropes, vasodilators, tachycardia |
+| **Adrenal crisis** | Hydrocortisone 100 mg IV and saline | Noradrenaline if MAP not restored | Cortisol deficiency ⇒ ↓ response to catecholamines |  |
+| **Peri-operative / spinal** | Reduce the anaesthetic | Metaraminol 0.5–2 mg IV; then a noradrenaline infusion | Vasodilation from the anaesthetic | Metaraminol if bradycardic: use ephedrine |
 
 ^agents-table
 
@@ -485,11 +497,17 @@ $$
 - [Vasopressors — ICU One Pager](https://onepagericu.com/vasopressors)
 - [Fluid Responsiveness - could this hemodynamically unstable patient respond to IV fluids? — ICU One Pager](https://onepagericu.com/fluid-responsiveness)
 - Thiele H, Hassager C. Cardiogenic Shock. _New England Journal of Medicine_. 2025;394(1):62-77. doi:[10.1056/NEJMra2312086](https://doi.org/10.1056/NEJMra2312086)
+- Haemorrhagic shock
+	- [The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition (2023)](https://doi.org/10.1186/s13054-023-04327-7)
+	- [Patient blood management guideline for adults with critical bleeding - National Blood Authority (v2.0, September 2025)](https://www.blood.gov.au/patient-blood-management-guideline-adults-critical-bleeding)
+	- [Shock index as predictor of massive transfusion and mortality in patients with trauma: a systematic review and meta-analysis (2023)](https://doi.org/10.1186/s13054-023-04386-w)
+	- [Shock index for prediction of critical bleeding post-trauma: a systematic review (2014, abstract)](https://doi.org/10.1111/1742-6723.12232)
+	- [CRASH-2 trial (2010)](https://doi.org/10.1016/S0140-6736(10)60835-5)
+	- [Mechanism of action of tranexamic acid in bleeding trauma patients: an exploratory analysis of data from the CRASH-2 trial (2014)](https://doi.org/10.1186/s13054-014-0685-8)
+- Neurogenic shock
+	- [Neurogenic and spinal shock - Queensland Spinal Cord Injuries Service](https://qscis.health.qld.gov.au/resources/cardiovascular/spinal-and-neurogenic-shock/)
+	- [The 2023 AO Spine-Praxis Guidelines in Acute Spinal Cord Injury: What Have We Learned?](https://doi.org/10.1177/21925682231196825)
+	- [Traumatic Spinal Cord Injury - Internet Book of Critical Care](https://emcrit.org/ibcc/sci/)
 
 [^2]: CVP is a poor predictor of fluid responsiveness
 [^3]: Dexamethasone does not interfere with the cortisol level allowing one to perform an ACTH stimulation test later if indicated
-[^4]: Rossaint R, Afshari A, Bouillon B, et al. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition. _Critical Care_. 2023;27:80. doi:[10.1186/s13054-023-04327-7](https://doi.org/10.1186/s13054-023-04327-7)
-[^5]: National Blood Authority. [Patient blood management guideline for adults with critical bleeding](https://www.blood.gov.au/patient-blood-management-guideline-adults-critical-bleeding) (v2.0, September 2025)
-[^6]: CRASH-2 trial collaborators. Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage (CRASH-2). _Lancet_. 2010;376(9734):23-32. doi:[10.1016/S0140-6736(10)60835-5](https://doi.org/10.1016/S0140-6736(10)60835-5)
-[^7]: Roberts I, Prieto-Merino D, Manno D. Mechanism of action of tranexamic acid in bleeding trauma patients: an exploratory analysis of data from the CRASH-2 trial. _Critical Care_. 2014;18:685. doi:[10.1186/s13054-014-0685-8](https://doi.org/10.1186/s13054-014-0685-8)
-[^8]: Queensland Spinal Cord Injuries Service. [Spinal and neurogenic shock](https://qscis.health.qld.gov.au/resources/cardiovascular/spinal-and-neurogenic-shock/)

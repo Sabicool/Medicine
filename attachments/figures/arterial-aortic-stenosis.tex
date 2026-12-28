@@ -1,0 +1,21 @@
+% Aortic stenosis arterial waveform against normal
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\begin{scope}[xshift=0cm]
+\fill[cicmpaper,rounded corners=1mm] (-0.1,-0.1) rectangle (6.6,4.7);
+\draw[xscale=1.4,yscale=1.4,thick,cicmaccent] plot[smooth,tension=0.5] coordinates {(0.050,0.725) (0.160,0.675) (0.314,1.650) (0.468,2.475) (0.578,2.600) (0.732,2.350) (0.952,1.700) (1.040,1.525) (1.128,1.600) (1.260,1.575) (1.590,1.225) (1.986,0.875) (2.250,0.725) (2.360,0.675) (2.514,1.650) (2.668,2.475) (2.778,2.600) (2.932,2.350) (3.152,1.700) (3.240,1.525) (3.328,1.600) (3.460,1.575) (3.790,1.225) (4.186,0.875) (4.450,0.725)};
+\node[label,anchor=north] at (3.3,-0.2) {\textbf{Normal}};
+\end{scope}
+\begin{scope}[xshift=7.2cm]
+\fill[cicmpaper,rounded corners=1mm] (-0.1,-0.1) rectangle (6.6,4.7);
+\draw[xscale=1.4,yscale=1.4,cicmgrey,dashed] plot[smooth,tension=0.5] coordinates {(0.050,0.725) (0.160,0.675) (0.314,1.650) (0.468,2.475) (0.578,2.600) (0.732,2.350) (0.952,1.700) (1.040,1.525) (1.128,1.600) (1.260,1.575) (1.590,1.225) (1.986,0.875) (2.250,0.725) (2.360,0.675) (2.514,1.650) (2.668,2.475) (2.778,2.600) (2.932,2.350) (3.152,1.700) (3.240,1.525) (3.328,1.600) (3.460,1.575) (3.790,1.225) (4.186,0.875) (4.450,0.725)};
+\draw[xscale=1.4,yscale=1.4,thick,cicmaccent] plot[smooth,tension=0.5] coordinates {(0.050,0.850) (0.182,0.850) (0.380,1.150) (0.666,1.650) (0.886,1.900) (1.062,1.800) (1.326,1.475) (1.766,1.050) (2.250,0.850) (2.382,0.850) (2.580,1.150) (2.866,1.650) (3.086,1.900) (3.262,1.800) (3.526,1.475) (3.966,1.050) (4.450,0.850)};
+\draw[->,thin] (1.33,4.13) -- (1.20,2.77); \node[font=\footnotesize,align=center,anchor=south] at (1.33,4.13) {low, late peak};
+\draw[->,thin] (2.73,2.80) -- (1.99,2.00); \node[font=\footnotesize,align=center,anchor=south] at (2.73,2.80) {notch lost};
+\draw[->,thin] (3.67,0.49) -- (3.67,1.57); \node[font=\footnotesize,align=center,anchor=north] at (3.67,0.49) {slurred upstroke};
+\node[label,anchor=north] at (3.3,-0.2) {\textbf{Aortic stenosis}};
+\end{scope}
+\end{tikzpicture}
+\end{document}

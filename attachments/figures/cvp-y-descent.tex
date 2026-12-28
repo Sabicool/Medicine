@@ -1,0 +1,19 @@
+% The y descent in tamponade and constriction
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\begin{scope}[xshift=0cm]
+\fill[cicmpaper,rounded corners=1mm] (-0.1,-0.1) rectangle (6.6,4.7);
+\draw[xscale=1.4,yscale=1.4,thick,cicmaccent] plot[smooth,tension=0.5] coordinates {(0.050,1.936) (0.270,1.982) (0.424,2.580) (0.556,2.166) (0.644,2.120) (0.721,2.304) (0.820,1.775) (0.974,1.016) (1.150,1.545) (1.370,2.304) (1.546,2.189) (1.766,2.074) (2.030,1.959) (2.250,1.936) (2.470,1.982) (2.624,2.580) (2.756,2.166) (2.844,2.120) (2.921,2.304) (3.020,1.775) (3.174,1.016) (3.350,1.545) (3.570,2.304) (3.746,2.189) (3.966,2.074) (4.230,1.959) (4.450,1.936)};
+\draw[->,thin] (2.65,1.1) -- (2.5,2.75); \node[font=\footnotesize,align=center,anchor=north] at (2.65,1.1) {y descent blunted};
+\node[label,anchor=north] at (3.3,-0.2) {\textbf{Tamponade}};
+\end{scope}
+\begin{scope}[xshift=7.2cm]
+\fill[cicmpaper,rounded corners=1mm] (-0.1,-0.1) rectangle (6.6,4.7);
+\draw[xscale=1.4,yscale=1.4,thick,cicmaccent] plot[smooth,tension=0.5] coordinates {(0.050,1.890) (0.270,1.982) (0.424,2.626) (0.556,2.120) (0.644,2.074) (0.721,2.235) (0.820,1.614) (0.952,0.625) (1.128,1.660) (1.348,2.580) (1.458,2.005) (1.568,0.395) (1.722,1.614) (1.942,1.890) (2.250,1.890) (2.470,1.982) (2.624,2.626) (2.756,2.120) (2.844,2.074) (2.921,2.235) (3.020,1.614) (3.152,0.625) (3.328,1.660) (3.548,2.580) (3.658,2.005) (3.768,0.395) (3.922,1.614) (4.142,1.890) (4.450,1.890)};
+\draw[->,thin] (2.75,3.9) -- (2.13,2.2); \node[font=\footnotesize,align=center,anchor=south] at (2.75,3.9) {steep y descent};
+\node[label,anchor=north] at (3.3,-0.2) {\textbf{Constriction}};
+\end{scope}
+\end{tikzpicture}
+\end{document}
