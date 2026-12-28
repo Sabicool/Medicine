@@ -102,7 +102,7 @@ aliases:
 
 ## Kinetics
 - **A:** Noradrenaline undergoes significant first-pass metabolism and is inactive when administered orally
-- **D:** $V_D$ is 0.09–0.4 l/kg
+- **D:** $V_D$ is 0.09–0.4 L/kg
 - **M:** monoamine oxidase, see [[Enzymes]]; [gap: site, COMT, metabolites]
 - **E:** [gap]
 
