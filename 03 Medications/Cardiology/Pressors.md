@@ -70,10 +70,8 @@ aliases:
 ^noradrenaline
 
 ## Doses
-- **Weight basis:** [gap]
-- **Adjust in:** [gap]
-- **Monitor:** [gap]
-
+- Generally start at 8-12 mcg/min and titrate to MAP in steps of 2-4 mcg/min with a usual range of 1-20 mcg/min
+- Adjust in patients who are on MAOi or TCAs as severe hypertensive episodes can be precipitated
 ## Mechanism
 - Catecholamine with no substituent on the amine, so it favours $\alpha$ receptors, see [[Catecholamine Structure]]
 - $\alpha_1$ ($G_q$): vasoconstriction
@@ -93,6 +91,7 @@ aliases:
 
 - "Single strength" differs between hospitals, e.g. 4 mg in 50 mL is 80 mcg/mL, so check the mg and mL on the label and prescribe in mcg/min with the concentration stated
 - When changing strength the rate has to change too, and the tubing still holds the old concentration, so use a freshly primed line and follow the unit's changeover procedure
+- Incompatible with barbiturates and sodium bicarbonate
 
 > [!card]- Why is noradrenaline made up as 6 mg in 100 mL?
 > It gives 60 mcg/mL, so 1 mL/h = 1 mcg/min.
@@ -104,13 +103,14 @@ aliases:
 - **A:** Noradrenaline undergoes significant first-pass metabolism and is inactive when administered orally
 - **D:** $V_D$ is 0.09–0.4 L/kg
 - **M:** monoamine oxidase, see [[Enzymes]]; [gap: site, COMT, metabolites]
-- **E:** [gap]
+- **E:** 5% of an administered dose is excreted unchanged; clearance is 27.9-100 mL/min/kg and $t_{\frac{1}{2}}$ is 0.57-2.4 minutes
 
 ## Effects
-- **CNS:** catechol hydroxyl groups keep it out of the CNS
+- **CNS:** catechol hydroxyl groups keep it out of the CNS; ↓ cerebral blood flow and oxygen consumption
 - **CVS:** ↑ SVR, ↑ venous tone and MSFP, mild ↑ HR and CO, ↑ coronary blood flow
-- **Resp:** [gap]
-- **Other:** [gap]
+- **Resp:** Slight ↑ minute volume and bronchodilation
+- **Other:** ↓ hepatic, splanchnic and renal blood flow but GFR is well maintained
+	- Increases contractility of pregnant uterus which may lead to fetal bradycardia and asphyxia
 
 ## Adverse
 - [gap]
