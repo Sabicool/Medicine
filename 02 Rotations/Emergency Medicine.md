@@ -73,7 +73,7 @@ Notes for the emergency department — the undifferentiated patient, time-critic
     - [[Flexiscope-Assisted Rapid Sequence Intubation]]
     - [[General Anaesthesia]]
     - [[Intubation]]
-    - [[Laryngeal Mask Airway Insertion]]
+    - [[01 Disciplines/Clinical/Procedures/Laryngeal Mask Airway Insertion.md|Laryngeal Mask Airway Insertion]]
     - [[Lumbar Puncture]]
     - [[Lung POCUS]]
     - [[Pre-Intubation Checklist]]
@@ -108,9 +108,12 @@ Notes for the emergency department — the undifferentiated patient, time-critic
 <!-- SerializedQuery: list from "03 Medications" where  contains(Rotations, "[" + this.file.name + "](" + replace(this.file.folder + "/" + this.file.name + "." + this.file.ext, " ", "%20")   + ")") OR contains(Rotations, this.file.link) or contains(file.path,this.file.name) sort file.name asc -->
 - [[Analgesics]]
 - [[Anti-Emetics]]
+- [[Benzodiazepines]]
 - [[Drugs in Cardiac Arrest]]
 - [[Induction Agents]]
+- [[Opioids]]
 - [[Pressors]]
+
 <!-- SerializedQuery END -->
 # Useful Resources
 - Notes on training: [Emergency Medicine Training](00%20Reference/Training/Emergency%20Medicine%20Training.md)

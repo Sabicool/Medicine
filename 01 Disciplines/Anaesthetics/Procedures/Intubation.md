@@ -3,7 +3,7 @@ Rotations:
   - "[[Intensive Care Unit]]"
   - "[[Anaesthetics]]"
   - "[[Emergency Medicine]]"
-date: 2026-12-12
+date: 2026-12-29
 ---
 - Also see [[Airway Assessment]]
 # Indications
@@ -132,6 +132,8 @@ $$
 # Confirmation
 - The end of the endotracheal tube should lie in the mid-trachea, 3-7 cm above the carina
 - Proper placement cannot be confirmed solely on the basis of a physical examination or by a finding of fogging of the tube
+- The following techniques are used:
+	- Quantitative capnography 
 # Securing
 - Securing ETT for [[Neuroprotection]]
 	- Secure the ET tube using cloth ties positioned superiorly above the ears and around the occiput

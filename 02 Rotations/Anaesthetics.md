@@ -12,6 +12,7 @@ Notes for the anaesthetics rotation, with an emphasis on airway management, indu
     - [[Aortic Stenosis]]
 
 - Investigations: 
+    - [[Arterial Pressure Monitoring]]
     - [[Blood Gas Interpretation]]
     - [[Bronchoscopy]]
 
@@ -22,7 +23,8 @@ Notes for the anaesthetics rotation, with an emphasis on airway management, indu
     - [[Flexiscope-Assisted Rapid Sequence Intubation]]
     - [[General Anaesthesia]]
     - [[Intubation]]
-    - [[Laryngeal Mask Airway Insertion]]
+    - [[01 Disciplines/Anaesthetics/Procedures/Laryngeal Mask Airway Insertion.md|Laryngeal Mask Airway Insertion]]
+    - [[01 Disciplines/Clinical/Procedures/Laryngeal Mask Airway Insertion.md|Laryngeal Mask Airway Insertion]]
     - [[Post-Intubation Checklist]]
     - [[Pre-Intubation]]
     - [[Pre-Intubation Checklist]]
@@ -53,9 +55,11 @@ Notes for the anaesthetics rotation, with an emphasis on airway management, indu
 <!-- SerializedQuery: list from "03 Medications" where  contains(Rotations, "[" + this.file.name + "](" + replace(this.file.folder + "/" + this.file.name + "." + this.file.ext, " ", "%20")   + ")") OR contains(Rotations, this.file.link) or contains(file.path,this.file.name) sort file.name asc -->
  - [[Acetylcholinesterase Inhibitor]]
  - [[Anticholinergics]]
+ - [[Benzodiazepines]]
  - [[Induction Agents]]
  - [[Local Anaesthetics]]
  - [[Neuromuscular Blocking Drugs]]
+ - [[Opioids]]
  
 
 <!-- SerializedQuery END -->
