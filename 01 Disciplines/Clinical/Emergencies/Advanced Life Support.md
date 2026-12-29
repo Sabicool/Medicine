@@ -7,7 +7,7 @@ Rotations:
 aliases:
   - ALS
   - Cardiac Arrest
-date: 2026-11-10
+date: 2026-12-29
 Down:
   - "[[Drugs in Cardiac Arrest]]"
   - "[[Acute Airway Failure]]"
@@ -171,7 +171,7 @@ tags:
 		- Confirm a clear airway by listening over the chest during inflation and observing bilateral chest movement
 		- With an LMA: attempt continuous uninterrupted compressions initally but abandon if persistent leaks and hypoventilation occur
 	- i-gel airway
-		- Size 4 will function well in most adults although small females may require a size 3 and a tall men a size 4
+		- Size 4 suits most adults (50–90 kg); small adults (30–60 kg) may need a size 3 and large adults (90 kg and over) a size 5
 		- Lubricate the back, sides and front of the i-gel cuff with a thin layer of lubricant
 		- Grasp the lubricated i-gel firmly along the integrated bite block and position the device so that the i-gel cuff outlet is facing towards the chin of the patient
 		- Ensure the patient is in the sniffing position (head extended and neck flexed) and gently press the chin down before inserting the i-gel

@@ -1,5 +1,5 @@
 ---
-date: 2026-08-19
+date: 2026-12-29
 slides: true
 Rotations:
   - "[[02 Rotations/Emergency Medicine|Emergency Medicine]]"
@@ -198,7 +198,7 @@ $$
 
 | Patient | $V_{\text{T}}$ |
 | --- | --- |
-| Healthy lungs (e.g. neurological catastrophe, drug overdose) | 10 mL/kg IBW |
+| Healthy lungs (e.g. neurological catastrophe, drug overdose) | 4–8 mL/kg IBW |
 | COPD | 8 mL/kg IBW |
 | ARDS | 6 mL/kg IBW |
 
@@ -289,7 +289,7 @@ $$
 | --- | --- |
 | **Mode** | Intrinsic hyperventilation → SIMV; No intrinsic hyperventilation → AC or SIMV |
 | **FiO₂** | Start at 100%; Taper as able to 35–60% to keep $P_\text{a}\ce{O2}$ >60–80 mmHg |
-| **Tidal Volume ($V_{\text{T}}$)** | ~10 cc/kg normal; ~8 cc/kg COPD; ~6 cc/kg ARDS _(Use IBW)_; Lower $V_{\text{T}}$ if $P_{\text{plateau}}$ > 30 cm $\ce{H2O}$ |
+| **Tidal Volume ($V_{\text{T}}$)** | 4–8 cc/kg normal; ~8 cc/kg COPD; ~6 cc/kg ARDS _(Use IBW)_; Lower $V_{\text{T}}$ if $P_{\text{plateau}}$ > 30 cm $\ce{H2O}$ |
 | **Rate** | 10–20 breaths/min to achieve MV of 7–10 L/min; adjust based on pH |
 | **PEEP** | Start at 5 cm $\ce{H2O}$; Titrate up if $P_\text{a}\ce{O2}$ <60 on >60% FiO₂; May start with no PEEP in pure hypoventilation |
 | **Pressure Support** _(n/a for AC)_ | 5–20 cm $\ce{H2O}$; Optimal $\text{PS} \approx P_{\text{plateau}} - \text{PEEP}$; _(Minimum 5 cm $\ce{H2O}$ PS always to overcome ETT resistance)_ |
@@ -311,3 +311,5 @@ $$
 # Adjusting
 - Check an arterial blood gas 15-20 minutes after making adjustments 
 - Lung protection is more important than pH normalisation (pH of 7.15 or more is acceptable) [@owensVentilatorBook2021]
+# Sources
+- [Kilickaya O, Gajic O. Initial ventilator settings for critically ill patients. Crit Care 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3672640/) Accessed 29/12/2026
