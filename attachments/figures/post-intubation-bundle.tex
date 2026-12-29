@@ -1,0 +1,32 @@
+% Post-intubation bundle in seven steps, with haemodynamics running alongside.
+% Drawn from scratch; no third-party art.
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}[
+    card/.style  = {rounded corners=1.5mm, text width=3.9cm, align=center, inner sep=1.6mm,
+                    minimum height=2.15cm, font=\footnotesize,
+                    execute at begin node={\hyphenpenalty=10000\relax}},
+    badge/.style = {circle, inner sep=0pt, minimum size=6mm, font=\footnotesize\bfseries, text=white},
+    bar/.style   = {rounded corners=1.5mm, fill=cicmaccenttint, text width=13.2cm, align=center,
+                    inner sep=2mm, font=\footnotesize},
+  ]
+  \foreach \i/\x/\y/\col/\tint/\head/\body in {
+      1/0/0/cicmblue/cicmbluetint/Waveform ETCO$_2$/{at least 7 breaths\\ no trace, wrong place},
+      2/4.6/0/cicmblue/cicmbluetint/Secure and record depth/{cm at the teeth\\ cuff pressure},
+      3/9.2/0/cicmochre/cicmpaper/Analgesia then sedation/{before the induction\\ agent wears off},
+      4/0/-3/cicmochre/cicmpaper/Orogastric tube/{if staying intubated\\ confirm on X-ray},
+      5/4.6/-3/cicmblue/cicmbluetint/Chest X-ray/{tip about 5 cm\\ above the carina},
+      6/9.2/-3/cicmsage/cicmpaper/Ventilator settings/{FiO$_2$ 100\%, PEEP 5\\ then a blood gas}}{
+    \node[card, fill=\tint] (c\i) at (\x,\y) {\textbf{\small \head}\\[0.8mm] \body};
+    \node[badge, fill=\col] at (c\i.north west) {\i};
+  }
+  \draw[->, cicmgrey] (c1) -- (c2);
+  \draw[->, cicmgrey] (c2) -- (c3);
+  \draw[->, cicmgrey, rounded corners=1.5mm] (c3.south) -- ++(0,-0.42) -| (c4.north);
+  \draw[->, cicmgrey] (c4) -- (c5);
+  \draw[->, cicmgrey] (c5) -- (c6);
+  \node[bar] (bp) at (4.6,-5.25) {\textbf{\small Plan for hypotension}, from induction onwards: vasopressor ready, low PEEP, gentle bagging};
+  \node[badge, fill=cicmaccent] at (bp.north west) {7};
+\end{tikzpicture}
+\end{document}

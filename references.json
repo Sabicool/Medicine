@@ -49,6 +49,96 @@
   "type": "book"
  },
  {
+  "id": "chrimesPreventingUnrecognisedOesophageal2022",
+  "author": [
+   {
+    "family": "Chrimes",
+    "given": "N."
+   },
+   {
+    "family": "Higgs",
+    "given": "A."
+   },
+   {
+    "family": "Hagberg",
+    "given": "C. A."
+   },
+   {
+    "family": "Baker",
+    "given": "P. A."
+   },
+   {
+    "family": "Cooper",
+    "given": "R. M."
+   },
+   {
+    "family": "Greif",
+    "given": "R."
+   },
+   {
+    "family": "Kovacs",
+    "given": "G."
+   },
+   {
+    "family": "Law",
+    "given": "J. A."
+   },
+   {
+    "family": "Marshall",
+    "given": "S. D."
+   },
+   {
+    "family": "Myatra",
+    "given": "S. N."
+   },
+   {
+    "family": "O'Sullivan",
+    "given": "E. P."
+   },
+   {
+    "family": "Rosenblatt",
+    "given": "W. H."
+   },
+   {
+    "family": "Ross",
+    "given": "C. H."
+   },
+   {
+    "family": "Sakles",
+    "given": "J. C."
+   },
+   {
+    "family": "Sorbello",
+    "given": "M."
+   },
+   {
+    "family": "Cook",
+    "given": "T. M."
+   }
+  ],
+  "citation-key": "chrimesPreventingUnrecognisedOesophageal2022",
+  "container-title": "Anaesthesia",
+  "DOI": "10.1111/anae.15817",
+  "ISSN": "0003-2409, 1365-2044",
+  "issue": "12",
+  "issued": {
+   "date-parts": [
+    [
+     "2022",
+     8,
+     17
+    ]
+   ]
+  },
+  "language": "en",
+  "page": "1395–1415",
+  "PMCID": "PMC9804892",
+  "title": "Preventing unrecognised oesophageal intubation: a consensus guideline from the Project for Universal Management of Airways and international airway societies",
+  "type": "article-journal",
+  "URL": "https://doi.org/10.1111/anae.15817",
+  "volume": "77"
+ },
+ {
   "id": "hiltonAvoidingCommonProblems2008",
   "accessed": {
    "date-parts": [
@@ -93,6 +183,80 @@
   "type": "article-journal",
   "URL": "https://onlinelibrary.wiley.com/doi/abs/10.5694/j.1326-5377.2008.tb02147.x",
   "volume": "189"
+ },
+ {
+  "id": "kilickayaInitialVentilatorSettings2013",
+  "author": [
+   {
+    "family": "Kilickaya",
+    "given": "Oguz"
+   },
+   {
+    "family": "Gajic",
+    "given": "Ognjen"
+   }
+  ],
+  "citation-key": "kilickayaInitialVentilatorSettings2013",
+  "container-title": "Critical Care",
+  "container-title-short": "Crit. Care",
+  "DOI": "10.1186/cc12516",
+  "ISSN": "1364-8535",
+  "issue": "2",
+  "issued": {
+   "date-parts": [
+    [
+     "2013",
+     3,
+     12
+    ]
+   ]
+  },
+  "language": "en",
+  "page": "123",
+  "PMCID": "PMC3672640",
+  "title": "Initial ventilator settings for critically ill patients",
+  "type": "article-journal",
+  "URL": "https://doi.org/10.1186/cc12516",
+  "volume": "17"
+ },
+ {
+  "id": "kumarMeasuringEndotrachealTube2020",
+  "author": [
+   {
+    "family": "Kumar",
+    "given": "Chandra M."
+   },
+   {
+    "family": "Seet",
+    "given": "Edwin"
+   },
+   {
+    "family": "Van Zundert",
+    "given": "Tom C. R. V."
+   }
+  ],
+  "citation-key": "kumarMeasuringEndotrachealTube2020",
+  "container-title": "Journal of Clinical Monitoring and Computing",
+  "container-title-short": "J. Clin. Monit. Comput.",
+  "DOI": "10.1007/s10877-020-00501-2",
+  "ISSN": "1387-1307, 1573-2614",
+  "issue": "1",
+  "issued": {
+   "date-parts": [
+    [
+     "2020",
+     3,
+     20
+    ]
+   ]
+  },
+  "language": "en",
+  "page": "3–10",
+  "PMCID": "PMC7223496",
+  "title": "Measuring endotracheal tube intracuff pressure: no room for complacency",
+  "type": "article-journal",
+  "URL": "https://doi.org/10.1007/s10877-020-00501-2",
+  "volume": "35"
  },
  {
   "id": "montoFutureSARSCoV2Vaccination2021",

@@ -1,0 +1,23 @@
+% i-gel adult sizes against patient weight (Intersurgical weight guidance).
+% Drawn from scratch; no third-party art.
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}[x=0.115cm, y=1cm,
+    band/.style = {rounded corners=1mm},
+    lab/.style  = {font=\footnotesize, text=white},
+  ]
+  % overlap
+  \fill[cicmaccenttint] (50,-0.55) rectangle (60,3.0);
+  \node[font=\footnotesize, text=cicmaccent] at (55,3.25) {50--60 kg: 3 or 4};
+  \fill[cicmochre, band] (30,1.95) rectangle (60,2.65);
+  \node[lab] at (45,2.3) {\textbf{Size 3} \ 30--60 kg};
+  \fill[cicmsage, band]  (50,0.95) rectangle (90,1.65);
+  \node[lab] at (70,1.3) {\textbf{Size 4} \ 50--90 kg};
+  \fill[cicmblue, band]  (90,-0.05) rectangle (125,0.65);
+  \node[lab] at (107.5,0.3) {\textbf{Size 5} \ 90 kg and over};
+  \draw[->] (25,-0.55) -- (130,-0.55);
+  \foreach \w in {30,50,60,90} \draw (\w,-0.55) -- ++(0,-0.12) node[below, font=\footnotesize] {\w};
+  \node[font=\footnotesize, below] at (118,-0.67) {weight (kg)};
+\end{tikzpicture}
+\end{document}
