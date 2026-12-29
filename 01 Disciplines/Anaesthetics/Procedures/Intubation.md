@@ -133,7 +133,11 @@ $$
 - The end of the endotracheal tube should lie in the mid-trachea, 3-7 cm above the carina
 - Proper placement cannot be confirmed solely on the basis of a physical examination or by a finding of fogging of the tube
 - The following techniques are used:
-	- Quantitative capnography 
+	- Quantitative capnography is considered gold standard but note that it doesn’t guarantee placement within the trachea:
+		- ETT positioned in the right main bronchus or in the hypopharynx (i.e. above the trachea) can produce a normal waveform
+	- Repeat laryngoscopy with a hyper-angulated videolaryngoscope
+	- Bilateral normal breath sounds
+	- Rising oxygen saturation
 # Securing
 - Securing ETT for [[Neuroprotection]]
 	- Secure the ET tube using cloth ties positioned superiorly above the ears and around the occiput
