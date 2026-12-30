@@ -69,7 +69,6 @@ anki-deck: ICU Clinical
 	- **GO** (three failed): extend the neck and start, while someone keeps trying to oxygenate from above
 - Go to READY early if single attempts at two different lifelines fail in a row
 - Can start at SET if the airway is predicted to be very difficult (double set-up)
-- A high SpO₂ doesn't delay GO, and a low SpO₂ doesn't trigger it before best efforts at all three
 
 > [!card]- What triggers front of neck access in a failed airway?
 > Failed best efforts at all three lifelines (facemask, SGA, ETT) without confirmed oxygen delivery, whatever the SpO₂; declare "CICO" aloud
