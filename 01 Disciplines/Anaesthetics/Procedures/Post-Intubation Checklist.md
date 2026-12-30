@@ -3,7 +3,7 @@ Rotations:
   - "[[Intensive Care Unit]]"
   - "[[Anaesthetics]]"
   - "[[Emergency Medicine]]"
-date: 2026-12-29
+date: 2026-12-30
 ---
 - Detail and reasoning: [[Post-Intubation Care]]
 # Straight Away
@@ -11,8 +11,8 @@ date: 2026-12-29
 - [ ] Tube secured, depth at the teeth recorded
 - [ ] Cuff pressure 20–30 cmH₂O
 - [ ] Ventilator: FiO₂ 100%, PEEP 5, tidal volume 4–8 mL/kg PBW, plateau < 30
-- [ ] Analgesia and sedation running
-- [ ] BP: vasopressor ready, low PEEP, gentle bagging
+- [ ] Analgesia and sedation
+- [ ] Monitor haemodynamics
 # Next
 - [ ] Orogastric tube
 - [ ] X-ray: ETT tip about 5 cm above the carina, orogastric tube position
@@ -21,9 +21,8 @@ date: 2026-12-29
 - [ ] Humidification and in-line suction
 - [ ] Bronchodilators if needed
 # Before Leaving the Bedside
-- [ ] BVM at the bedside, ± PEEP valve
 - [ ] Plan for ventilator alarms
 - [ ] Stress ulcer and DVT prophylaxis considered
-- [ ] Mouth care
+- [ ] Mouth and eye care care
 # Sources
 - [LITFL: Post-intubation care](https://litfl.com/ccc/post-intubation-care/) Accessed 29/12/2026

@@ -1,5 +1,5 @@
 ---
-date: 2026-11-11
+date: 2026-12-30
 Rotations:
   - "[[02 Rotations/Anaesthetics|Anaesthetics]]"
   - "[[02 Rotations/Intensive Care Unit|Intensive Care Unit]]"
