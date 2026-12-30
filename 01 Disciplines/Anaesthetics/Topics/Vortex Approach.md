@@ -3,7 +3,7 @@ Rotations:
   - "[[Intensive Care Unit]]"
   - "[[Anaesthetics]]"
   - "[[Emergency Medicine]]"
-date: 2026-12-29
+date: 2026-12-30
 anki-deck: ICU Clinical
 ---
 # Overview
@@ -63,6 +63,13 @@ anki-deck: ICU Clinical
 - Three lifelines failed: declare "CICO" aloud and start front of neck access
 	- Trigger is the failed best efforts, not a number on the oximeter
 	- PG61: upgrade concern at any point if SpO₂ falls below 90%
+- Priming Status (previously CICO Status) goes up with each failed best effort:
+	- **READY** (one failed): call for help, allocate someone to front of neck access, confirm the kit is at the bedside but leave it unopened
+	- **SET** (two failed): assemble the equipment, then palpate and mark the landmarks
+	- **GO** (three failed): extend the neck and start, while someone keeps trying to oxygenate from above
+- Go to READY early if single attempts at two different lifelines fail in a row
+- Can start at SET if the airway is predicted to be very difficult (double set-up)
+- A high SpO₂ doesn't delay GO, and a low SpO₂ doesn't trigger it before best efforts at all three
 
 > [!card]- What triggers front of neck access in a failed airway?
 > Failed best efforts at all three lifelines (facemask, SGA, ETT) without confirmed oxygen delivery, whatever the SpO₂; declare "CICO" aloud
@@ -73,6 +80,7 @@ anki-deck: ICU Clinical
 > %% anki: 1798543373031 %%
 
 # Front of Neck Access
+- The Vortex now calls this "Neck Rescue"
 - Scalpel–finger–bougie–6.0 ETT through the cricothyroid membrane, identified with the non-dominant hand
 - Needle cricothyroidotomy in children under 8
 
@@ -107,6 +115,8 @@ anki-deck: ICU Clinical
 # Sources
 - [The Vortex Approach](https://www.vortexapproach.org/) Accessed 05/12/2026
 - [The Vortex Approach: Lifelines](https://www.vortexapproach.org/lifelines) Accessed 29/12/2026
+- [The Vortex Approach: Priming Status](https://www.vortexapproach.org/cicostatus) Accessed 30/12/2026
+- [The Vortex Approach: Neck Rescue](https://www.vortexapproach.org/neckrescue) Accessed 30/12/2026
 - [ANZCA PG61(A) Guideline for the management of evolving airway obstruction: transition to the Can't Intubate Can't Oxygenate airway emergency 2017](https://www.anzca.edu.au/getContentAsset/52988fd7-b32d-4757-94c5-fa3e3dc373f6/80feb437-d24d-46b8-a858-4a2a28b9b970/PG61(A)-CICO-2017.pdf) Accessed 05/12/2026 Found via Heidi Evidence
 - [ACI ECI Airway Checklist](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/621661/ACI-ECI-Airway-checklist.pdf) Accessed 05/12/2026
 - [Weingart S. The EMCrit Failed Airway Algorithm (ResusX 2019)](https://www.youtube.com/watch?v=LjU3zxg2rn0) Accessed 05/12/2026
