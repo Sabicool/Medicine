@@ -3,7 +3,7 @@ Rotations:
   - "[[Intensive Care Unit]]"
   - "[[Anaesthetics]]"
   - "[[Emergency Medicine]]"
-date: 2026-12-29
+date: 2026-12-30
 anki-deck: ICU Clinical
 ---
 - Bedside version: [[Post-Intubation Checklist]]
@@ -35,7 +35,7 @@ anki-deck: ICU Clinical
 	- If removal is dangerous, repeat laryngoscopy straight away, by video where possible, plus a second valid technique (bronchoscopy, ultrasound or oesophageal detector device)
 	- Clinical examination doesn't exclude oesophageal intubation
 	- Cardiac arrest doesn't explain a flat trace if compressions are good
-- A right main bronchus tube still gives a normal waveform, so a good trace doesn't confirm depth
+	- A right main bronchus tube still gives a normal waveform
 
 > [!cloze]
 > Sustained exhaled CO₂ means a consistent or increasing trace over at least ==7== breaths, peaking more than ==7.5 mmHg== above baseline
@@ -66,7 +66,6 @@ anki-deck: ICU Clinical
 # Analgesia and Sedation
 - Rocuronium outlasts the induction agent, so start promptly: see [[Rapid Sequence Intubation#^fig-rsi-drug-timing|Figure]]
 - PRN opioid (e.g. fentanyl) with a propofol infusion
-- *Infusion doses, and the choice in shock: to fill in from ICU6*
 
 # Orogastric Tube and Imaging
 - Orogastric tube if staying intubated, with position confirmed on abdominal X-ray
@@ -79,15 +78,13 @@ anki-deck: ICU Clinical
 # Initial Ventilator Settings
 - FiO₂ 100%, then reduce to a saturation of about 92–96%
 - PEEP 5 cmH₂O if worried about haemodynamics, then up after 5–10 min if tolerated
-- Tidal volume 4–8 mL/kg predicted body weight, plateau < 30 cmH₂O [@kilickayaInitialVentilatorSettings2013]
+- Tidal volume 4–8 mL/kg predicted body weight, plateau < 30 cm H₂O [@kilickayaInitialVentilatorSettings2013]
 - Adjust minute ventilation to ETCO₂, then check a blood gas
 - Continues in [[Ventilator Settings]]
 
 # Hypotension
-- Noradrenaline running or in the room before induction
+- Hypotension plan should have been prepared for prior to intubation; consider if fluids or vasopressors are required
 - Low PEEP at first and gentle bagging, since high intrathoracic pressure drops the BP
-- Fluid only if truly hypovolaemic
-- *Causes to run through when the BP drops after intubation: to fill in*
 
 > [!card]- How is hypotension around intubation planned for?
 > Noradrenaline running or in the room, PEEP 5 at first, gentle bagging, and fluid only if truly hypovolaemic
