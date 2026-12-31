@@ -71,7 +71,9 @@ $$
 $$
 \ce{CO2 + H2O <=>[CA] H2CO3 <=> H+ + HCO3-}
 $$
-![[Pasted image 20260223211504.png]]
+
+![[rbc-co2-transport.svg|CO₂ carriage by the red cell. Bicarbonate leaves in exchange for chloride, and H⁺ is buffered by deoxyhaemoglobin]] ^fig-rbc-co2-transport
+
 ## Haldane Effect
 - Describes the observation that deoxyhaemoglobin is more effective net carrier of $\ce{CO2}$ than oxyhaemoglobin
 - This is because of two reasons:

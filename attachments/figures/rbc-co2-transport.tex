@@ -1,19 +1,35 @@
-% Carbon dioxide carriage by the red cell, with the chloride shift
+% Carbon dioxide carriage by the red cell, with the chloride shift. Biconcave cell drawn cut in half
 \documentclass[11pt, border=2mm]{standalone}
 \usepackage{cicm-figure}
+\definecolor{rbcdark}{HTML}{8E1B26}
+\definecolor{rbcmid}{HTML}{C23A3F}
+\definecolor{rbclight}{HTML}{E27D78}
+\definecolor{rbccut}{HTML}{F8E1DE}
 \begin{document}
 \begin{tikzpicture}
-\draw[fill=cicmaccenttint,draw=cicmaccent,line width=1.2pt] (5.6,0) ellipse (5.2 and 2.75);
-\node[label] at (5.6,2.3) {\textbf{Red cell}}; \node[label] at (-0.9,2.6) {\textbf{Plasma}};
-\node[label] (o) at (-1.1,0) {$\mathrm{CO_2}$}; \node[label] (c) at (1.85,0) {$\mathrm{CO_2}+\mathrm{H_2O}$}; \node[label] (h) at (5.15,0) {$\mathrm{H_2CO_3}$}; \node[label] (b) at (7.95,0) {$\mathrm{HCO_3^-}+\mathrm{H^+}$};
-\draw[->] (o) -- (c.west); \draw[<->] (c) -- node[font=\footnotesize,above,align=center] {carbonic\\anhydrase} (h); \draw[<->] (h) -- (b);
-\node[box,fill=white,draw=cicmblue,minimum height=8mm] (d) at (8.0,1.5) {deoxyHb\,$\mathrm{H^+}$}; \draw[->,cicmblue] ([xshift=6.5mm]b.north) -- ([xshift=6.5mm]b.north|-d.south);
-\node[font=\footnotesize,cicmblue,anchor=east,align=right] at (6.75,1.35) {$\mathrm{H^+}$ buffered\\on histidine};
-\node[box,fill=white,draw=cicmblue,minimum height=8mm] (m) at (3.6,-1.6) {carbaminohaemoglobin}; \draw[->,cicmblue] ([xshift=-4mm]c.south) |- (m.west);
-\begin{scope}[shift={(9.65,-1.72)}]
-\draw[fill=cicmochre!35,draw=cicmochre,rounded corners=0.8mm,rotate=-32] (-0.3,-0.75) rectangle (0.3,0.75);
+% cut face: thick rims, thin centre
+\def\topedge{(-5.5,0) .. controls (-5.5,1.5) and (-4.6,2.15) .. (-3.5,2.15) .. controls (-2.2,2.15) and (-1.5,1.05) .. (0,1.05) .. controls (1.5,1.05) and (2.2,2.15) .. (3.5,2.15) .. controls (4.6,2.15) and (5.5,1.5) .. (5.5,0)}
+\def\botedge{.. controls (5.5,-1.5) and (4.6,-2.15) .. (3.5,-2.15) .. controls (2.2,-2.15) and (1.5,-1.05) .. (0,-1.05) .. controls (-1.5,-1.05) and (-2.2,-2.15) .. (-3.5,-2.15) .. controls (-4.6,-2.15) and (-5.5,-1.5) .. (-5.5,0)}
+% upper surface of the half behind the cut
+\def\back{(-5.5,0) .. controls (-5.6,2.6) and (-3.0,3.95) .. (0,3.95) .. controls (3.0,3.95) and (5.6,2.6) .. (5.5,0)}
+\begin{scope}
+  \clip \back -- cycle;
+  \shade[top color=rbclight,bottom color=rbcmid] (-5.7,-0.1) rectangle (5.7,4);
+  \foreach \i in {0,...,22} \fill[rbcdark,opacity=0.055] (0,1.75) ellipse [x radius={3.5-0.12*\i}, y radius={1.35-0.045*\i}];
+  \foreach \i in {0,...,12} \fill[white,opacity=0.035] (-2.6,3.0) ellipse [x radius={1.5-0.1*\i}, y radius={0.42-0.028*\i},rotate=14];
 \end{scope}
-\draw[->,thick] (7.4,-0.3) .. controls (7.6,-1.4) .. (9.4,-1.45) -- (11.1,-1.45) node[label,anchor=west] {$\mathrm{HCO_3^-}$ to plasma};
-\draw[->,thick,cicmsage] (11.1,-2.05) node[label,anchor=west] {$\mathrm{Cl^-}$ in {\footnotesize (chloride shift)}} -- (9.4,-2.05) -- (8.3,-1.85);
+\draw[rbcdark,line width=0.9pt] \back;
+\fill[rbccut] \topedge \botedge -- cycle;
+\draw[rbcdark,line width=1.6pt] \topedge \botedge -- cycle;
+% chemistry
+\node[label] at (-6.6,2.2) {\textbf{Plasma}};
+\node[label] (o) at (-6.75,0) {$\mathrm{CO_2}$}; \node[label] (c) at (-3.7,0) {$\mathrm{CO_2}+\mathrm{H_2O}$}; \node[label] (h) at (0,0) {$\mathrm{H_2CO_3}$}; \node[label] (b) at (3.35,0) {$\mathrm{HCO_3^-}+\mathrm{H^+}$};
+\draw[->] (o) -- (c.west); \draw[<->] (c) -- node[font=\footnotesize,above,align=center] {carbonic\\[-1pt]anhydrase} (h); \draw[<->] (h) -- (b);
+\node[box,fill=white,draw=cicmblue,minimum height=6.5mm,minimum width=0] (d) at (3.65,1.33) {deoxyHb\,$\mathrm{H^+}$}; \draw[->,cicmblue] (3.95,0.28) -- (3.95,0.28|-d.south);
+\node[box,fill=white,draw=cicmblue,minimum height=6.5mm,minimum width=0] (m) at (-3.45,-1.4) {carbamino-Hb}; \draw[->,cicmblue] (-4.35,-0.25) -- (-4.35,-0.25|-m.north);
+\draw[fill=cicmochre!45,draw=cicmochre,rounded corners=0.8mm,rotate around={-38:(4.86,-1.42)}] (4.58,-2.05) rectangle (5.14,-0.8);
+\draw[->,thick] (2.8,-0.28) .. controls (2.9,-1.0) and (3.4,-1.2) .. (4.3,-1.2) -- (5.95,-1.2) node[label,anchor=west] {$\mathrm{HCO_3^-}$};
+\draw[<-,thick,cicmsage] (3.5,-1.68) -- (5.95,-1.68) node[label,anchor=west] {$\mathrm{Cl^-}$};
+\node[label,anchor=north east,align=right] at (7.1,-2.05) {\footnotesize chloride shift};
 \end{tikzpicture}
 \end{document}
