@@ -4,11 +4,14 @@ tags:
   - notes
 ---
 # Myocyte
-![[Pasted image 20251023210216.png]]
+
+![[cardiac-ap-ventricular.svg|Ventricular myocyte action potential, with the main current behind each phase]] ^fig-cardiac-ap-ventricular
+
 - QT interval is time period between phase 0 and end of phase 3
-![[Pasted image 20260311200043.png|697]]
 
 # Pacemaker Cells
-![[Pasted image 20260311200154.png]]
+
+![[cardiac-ap-pacemaker.svg|Pacemaker cell action potential, with the main current behind each phase. There is no phase 1 or 2]] ^fig-cardiac-ap-pacemaker
+
 # Sources
 [The Cardiac Action Potential - YouTube](https://www.youtube.com/watch?v=H3dDDvEWbGg&list=PLYojB5NEEakWY3ZS0acDMw4nbEZV-y7pk&index=3)

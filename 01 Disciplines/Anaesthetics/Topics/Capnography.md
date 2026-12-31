@@ -9,7 +9,9 @@ date: 2026-06-19
 - Sampling of the exhaled gas can be doneby mainstram (in-line) detectors or side-stream detectors
 	- Side stream detectors may take a few seconds to change
 # Normal Capnometry Waveform
-![[anatomy of the normal end tidal CO2 graph.jpg]]
+
+![[capnography-normal.svg|Normal capnogram. The alpha angle is the transition from airway gas to alveolar gas, and end-tidal CO₂ is the last point before inspiration]] ^fig-capnography-normal
+
 - Transitional part represents the rush of dead space gas from the airways where gas from the upper airways slowly gives way to mixed gas from the lower airways; its gradient is dependent on resistance to airflow in the airflows
 - Alpha angle is the transitional point between airway gas and alveolar gas
 - Alveolar part of the curve represents the gradual diffusion of $\ce{CO2}$ out of the alveoli into the capnograph
@@ -18,8 +20,10 @@ date: 2026-06-19
 - Inspiratory curve
 	- In conditions of mechanical obstruction, for example if some sort of horrible tumour or goitre is causing airway obstruction, this obstacle is fixed, and the ventilator is powerless to overcome it. In this scenario, the inspiratory phase will be a gentle slope, as the ventilator fights to blow air into the patient
 # Abnormal Waveforms
+
+![[capnography-patterns.svg|Abnormal capnograms against a normal trace (dashed). Shapes are schematic]] ^fig-capnography-patterns
+
 ## Oesophageal Intubation
-![[oesophageal intubation.jpg]]
 - Oesophageal intubation
 - Ventilator disconnection
 - Airway obstruction (e.g. patient suddenly biting down on tube)
@@ -29,33 +33,24 @@ date: 2026-06-19
 - Apnoea test in a brain dead patient
 - Cardiac/respiratory arrest (without CPR)
 ## Endobronchial Intubation
-![[endobronchial intubation.jpg]]
 - ETT tip is in the right main bronchus but cuff is not occluding the left lung
 ## Bronchospasm
-![[capnometry waveform in bronchospasm.jpg]]
 - No distinct alpha angle indicating that the dead space has not finished emptying by the time the next inspiration comes along
 ## Mechanical Airway Obstruction
-![[capnometry waveform in mechanical airway obstruction.jpg]]
 - Inspiratory and expiratory flow are both affected
 ## Emphysema
-![[reversal of alveolar capnometry slope in emphysema.jpg]]
 - Gas exchange surface is poor and compliance of the lung is increased so the alveolar gas exchanges rapidly
 	- Gas in the ventilator tubing diffuses backwards into the patient
 ## Cardiac Oscillations
-![[cardiac oscillations of the capnometer curve.jpg]]
 - May be a feature of cardiomegaly
 ## Curare cleft
-![[The Curare Cleft.jpg]]
 - Patient making an inspiratory attempt
 ## Saturated $\ce{CO2}$ Absorber
-![[rebreathing of CO2.jpg]]
 - The $\ce{CO2}$ absorber is saturated (seen only in anaesthesia machines)
 ## Hypothermia
-![[low etco2 in hypothermia.jpg]]
 - Seen in hypothermic states due to decreased metabolic rate
 - Can also occur in low-cardiac-output states and deep anaesthesia
 ## Poor Lung Compliance
-![[high peak of alveolar plateau in poorly compliant lungs.jpg]]
 - Also called pigtail capnogram
 - Seen in poor lung compliance where there is a sudden peak of pre-inspiratory expired $\ce{CO2}$ due to sudden airway closure
 # Sources

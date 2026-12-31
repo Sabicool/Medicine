@@ -21,7 +21,9 @@ $$
 - Do not contain a nucleus or mitochondria ⇒ entirely dependent on glucose and the glycolytic pathway for energy
 ## Haemoglobin
 - HbA has two $\alpha$-chains and two $\beta$-chains each of which have an iron-containing porphyring ring with iron in the ferrous state ($\ce{Fe^2+}$)
-![[Pasted image 20260125210015.png]]
+
+![[haemoglobin-tense-relaxed.svg|Tense and relaxed haemoglobin. 2,3-DPG binds between the β chains and holds the tense form]] ^fig-haemoglobin-tense-relaxed
+
 - Haemoglobin has a preference to be either fully saturated or desaturated due to cooperativity
 	- Cooperative binding is the increase in $\ce{O2}$ affinity of Hb with each successive $\ce{O2}$ binding
 - Rightward shift (↑ offloading) of the oxyhaemoglobin dissociation curve is caused by (mnemonic: CADETS):
@@ -31,7 +33,9 @@ $$
 	- Exercise
 	- Increased temperature
 	- The presence of sickle haemoglobin (HbS) in sickle cell disease
-![[Pasted image 20260125210839.png]]
+
+![[oxyhaemoglobin-dissociation.svg|Oxyhaemoglobin dissociation curve, with the causes of a left and right shift]] ^fig-oxyhaemoglobin-dissociation
+
 ### Types of Hb
 - Physiological
 	- $\ce{HbA}$: normal most common form ($\ce{\alpha 2\beta 2}$)
@@ -82,8 +86,8 @@ $$
 - Typical $P_\text{v}\ce{CO2}$ is 6.1 kPa (~45.8 mmHg) and results in a $\ce{CO2}$ content of about 52 mL/100 mL
 - At physiological $P\ce{CO2}$, the $\ce{CO2}$ dissociation curve is essentially linear
 - Often drawn as two curves representing arterial and venous blood
-![[Pasted image 20260223212947.png]]
 
+![[co2-dissociation-haldane.svg|CO₂ dissociation curves. Deoxygenated blood carries more CO₂ at the same PCO₂ (the Haldane effect), so blood moves from one curve to the other between arterial and venous points]] ^fig-co2-dissociation-haldane
 
 > [!NOTE] Importance of Pre-Oxygenation During Intubation
 >  In total, the circulation and lungs contain approximately 2.5 L of immediately available $\ce{CO2}$ and 1550 mL of $\ce{O2}$. If a healthy patient stops breathing (e.g. on induction of general anaesthesia), basal processes will continue: 250 mL/min of $\ce{O2}$ will be consumed and 200 mL/min of $\ce{CO2}$ will be produced. Therefore:  $P\ce{CO2}$ will increase by 0.4–0.8 kPa/min. $P\ce{O2}$ will fall. The rate of fall is complicated, involving factors such as Hb concentration and total blood volume. Typically, $S_\text{a}\ce{O2}$ falls to 70% ($P\ce{O2}$ 5.0 kPa) after 2 min.  However, if the patient breathes $\ce{O2}$ for sufficient time to completely de-nitrogenate their functional residual capacity prior to the period of apnoea, the quantity of stored $\ce{O2}$ increases to over 3 L – even after 5 min of apnoea, $S_\text{a}\ce{O2}$ will remain at 100%. Basal metabolic processes will continue and after 5 min the $P_\text{a}\ce{CO2}$ will approach 10 kPa.
