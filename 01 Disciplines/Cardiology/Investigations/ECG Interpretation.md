@@ -193,6 +193,11 @@ https://www.youtube.com/watch?v=H6yTQm2h8dc
 | 2nd, type 2 | Some are blocked | Constant P-P interval; the pause is a multiple of it, typically two |
 | 3rd | None reach the atria | Indistinguishable from sinus arrest |
 
+- Type 1 is different to Mobitz I (Wenckebach) AV block, where the PR interval progressively lengthens before a dropped QRS
+	- In SA exit block it's the conduction time from the SA node to the atria that lengthens, which can't be seen on the ECG
+	- The PR interval stays constant and the whole P-QRS-T is dropped
+	- The P-P interval shortens because the delay increases by a smaller amount with each beat
+
 ![[ecg-sa-exit-block-types.svg|Second degree SA exit block, types 1 and 2]] ^fig-sa-exit-block
 
  - Difficult to diagnose SA nodal exit block on ECG, generally some kind of EP study is needed
