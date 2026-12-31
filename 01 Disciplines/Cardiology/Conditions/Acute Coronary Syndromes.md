@@ -14,7 +14,14 @@ tags:
 - Pain or tightness in chest, jaw, neck, left arm, right arm or epigastrium associated with symptoms of dyspnoea, diaphoresis or fatigue
 - Atypical symptoms of myocardial ischaemia occur in women, people with diabetes and the elderly
 # Classification
-![[Pasted image 20241225161943.png]]
+
+| | Stable angina | Unstable angina (NSTEACS) | NSTEMI (NSTEACS) | STEMI |
+|---|---|---|---|---|
+| **Occlusion** | 70% | 90% | >90% | ~100% |
+| **Duration** | <10 minutes | >10-20 minutes | >10-20 minutes | >10-20 minutes |
+| **ECG** | No changes | ± ST depression and T wave inversion | ± ST depression and T wave inversion | ST elevation meeting STEMI criteria |
+| **Troponin** | Negative | Negative | Positive | Positive |
+
 - Other classification
 	- Type 1 spontaneous myocardial infarction = atherothrombotic coronary occlusion compromises myocardial blood flow (i.e. heart attack due to coronary plaque rupture)
 	- Type 2 myocardial infarction = secondary to ischaemic imbalance between myocardial oxygen suply and/or demand. Can happen due to coronary artery spasm, tachyarrhythmias, bradyarrhythmias, anaemia etc
@@ -23,7 +30,9 @@ tags:
 	    - Increase of ≥20% if first Tn elevated, or
 	    - Increase of ≥50% in patients with small initial Tn elevations
 	- Can consider a third troponin
-	- ![[Pasted image 20250813173556.png|600]]
+
+![[troponin-elevation-pathway.svg|Working out the cause of a raised troponin, after ALiEM]] ^fig-troponin-elevation-pathway
+
 # Clinical Features
 - Some groups of people (females, diabetics, CKD and the elderly) are more likely to present with atypical or less-specific symptoms such as breathlessness and the pain is absent
 # Unstable Angina
@@ -47,13 +56,14 @@ tags:
 	- Left bundle branch block and haemodynamically stable with positive modified Sgarbossa criteria
 	- Posterior infarct (ST depression V1-V3); needs a posterior ECG to confirm
 	- de Winter T waves V2-V5
-	![[Pasted image 20241225153618.png]]
+	![[stemi-equivalents.svg|ECG patterns treated as STEMI, after the NSW PACSA STEMI flowchart and the 2025 Australian ACS guideline]]
 
 ^stemi-criteria
 
 As from: [PASCA ACS Flowchart](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0003/824142/Pathway-for-Acute-Coronary-Syndrome-Assessment-PACSA-flow-chart-SAMPLE.pdf) and [PASCA STEMI Flowchart](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0019/824140/PACSA-STEMI-Reperfusion-flow-chart-SAMPLE.pdf)
 
-- ![[Pasted image 20250419231258.jpg]]
+![[st-shape-pericarditis-mi.svg|Shape of the ST elevation in pericarditis and myocardial infarction]] ^fig-st-shape-pericarditis-mi
+
 ### Other STEMI
 - In patients with inferior STEMI, RV infarction is suggested by:
 	- ST elevation in V1
@@ -97,12 +107,10 @@ As from: [PASCA ACS Flowchart](https://aci.health.nsw.gov.au/__data/assets/pdf_f
 		- Bleeding disorder
 	- Antiplatelet before thrombolysis
 		- Aspirin 300mg if not already given as part of [[Chest Pain#Assessment#Initial Assessment (if not done on the phone)|chest pain initial assessment & management]]
-		- Clopidogrel 300mg if <74 years or 75mg if ≥75 years
+		- Clopidogrel 300mg if <75 years or 75mg if ≥75 years
 			- Clopidogrel is preferred for thrombolysis
-	- Thrombolysis with tenecteplase, dosage based on weight
-			![[Pasted image 20241225154736.png]]
-	- Anticoagulation after thrombolysis
-			![[Pasted image 20241225154825.png]]
+	- Thrombolysis with tenecteplase, dosage based on weight (see [[Acute Coronary Syndromes#Thrombolysis Dosing|dosing tables]])
+	- Anticoagulation after thrombolysis with enoxaparin or heparin (see [[Acute Coronary Syndromes#Thrombolysis Dosing|dosing tables]])
 	- Thrombolysis successful if all:
 			- ECG >50% reduction in ST elevation
 			- Symptoms largely resolved
@@ -123,15 +131,45 @@ Basic level (MONASH)
 - Antiplatelets
 - Save tissue
 - Heparin
+## Thrombolysis Dosing
+Tenecteplase 5 mg/mL, given as an IV bolus over 10 seconds:
+
+| Weight | 18-69 years | ≥70 years (half dose) |
+|---|---|---|
+| <60 kg | 30 mg (6 mL) | 15 mg (3 mL) |
+| 60-69 kg | 35 mg (7 mL) | 17.5 mg (3.5 mL) |
+| 70-79 kg | 40 mg (8 mL) | 20 mg (4 mL) |
+| 80-89 kg | 45 mg (9 mL) | 22.5 mg (4.5 mL) |
+| ≥90 kg | 50 mg (10 mL) | 25 mg (5 mL) |
+
+Anticoagulation after thrombolysis, using either enoxaparin (IV then SC) or heparin:
+
+| Drug | Time after thrombolysis | 18-74 years | ≥75 years |
+|---|---|---|---|
+| Enoxaparin IV | 15 minutes | 30 mg bolus | No IV dose |
+| Enoxaparin SC | 30 minutes | 1 mg/kg (max 100 mg) | 0.75 mg/kg (max 75 mg) |
+| **OR** heparin IV | 15 minutes | 60 units/kg bolus (max 4000 units), then 12 units/kg/hour (max 1000 units/hour), or as per local protocol | Same as 18-74 years |
+
+As from: [PACSA STEMI Flowchart](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0019/824140/PACSA-STEMI-Reperfusion-flow-chart-SAMPLE.pdf), updated September 2025. Only the tenecteplase cut-off changed to 70 years, so clopidogrel and enoxaparin still change at 75 years
 # NSTEACS
 ## Assessment
-![[Pasted image 20241225131156.png]]
-![[Pasted image 20241225131213.png]]
+The Emergency Department Assessment of Chest Pain Score (EDACS) is used to identify low risk patients. It shouldn't be used if there are any features highly suggestive of cardiac ischaemia, since these patients are treated as high risk. The score is added up from the column for the patient's age, and a total of <16 is low risk:
+
+| | 18-50 years | ≥51 years |
+|---|---|---|
+| **Male** | +6 | +6 |
+| **Diaphoresis** | +3 | +3 |
+| **Pain radiates to arm, shoulder, neck or jaw** | +5 | +5 |
+| **Pain reproduced by palpation** | -6 | -6 |
+| **Pain occurs or worsens with inspiration** | -4 | -4 |
+| **Age** | 18-45: +2<br>46-50: +4 | 51-55: +6<br>56-60: +8<br>61-65: +10<br>66-70: +12<br>71-75: +14<br>76-80: +16<br>81-85: +18<br>≥86: +20 |
+| **History** | +4 (once only) if either:<br>Previous AMI, CABG or PCI<br>≥3 of current smoker, diabetes, hyperlipidaemia, hypertension or family history of early IHD | Not scored, since age outweighs the other risk factors |
+
 As from [PASCA ACS Checklist](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0020/824141/Pathway-for-Acute-Coronary-syndrome-Assessment-PACSA-Checklist-SAMPLE.pdf)
 ## Acute Management
 - Perform serial ECGs immediately and after 6-8 hours or every 15 minutes if the pain is continuing. Also perform ECG each time a troponin is taken
-- Perform high sensitivity troponin at 0 and 2 hours
-- Perform standard sensitivity troponin at 6 and 8 hours
+- Perform high sensitivity troponin (more commonly used) at 0 hours and repeat at 1-3 hours; PACSA uses 0 and 2 hours
+- Perform standard sensitivity troponin at 0 and 6 hours
 - Aspirin 300 mg orally chewed or dissolved before swallowing if not given already
 	- 100-150 mg orally daily aspirin
 - High clinical risk:
@@ -152,7 +190,8 @@ As from [PASCA ACS Checklist](https://aci.health.nsw.gov.au/__data/assets/pdf_fi
 			- Give prasugrel 60mg PO (then 10mg OD), ticagrelor 180mg PO (then 90mg BD) or clopidogrel 300mg PO (then 75mg OD) as indicated by senior/reg
 			- Cardiology team will advise heparin anticoagulation; suitable options include
 				- LMWH if renal function allows
-					![[Pasted image 20241225170355.png]]
+					- Enoxaparin 1 mg/kg SC BD if CrCl ≥30 mL/min, or once daily if CrCl <30 mL/min
+					- **or** dalteparin 120 units/kg SC BD (up to 10 000 units) if CrCl ≥30 mL/min
 				- UFH; ask senior for advice
 			- Cardiology will advise of use of glycoprotein IIb/IIIa inhibitors (e.g. eptifibatide or tirofiban) if immediate access to cath lab is not available
 		- Admit with cardiac monitoring (preferably to CCU) for consideration of angiography within next 48 hours[^2]
@@ -186,7 +225,28 @@ As from [PASCA ACS Checklist](https://aci.health.nsw.gov.au/__data/assets/pdf_fi
 			- If episode was prolonged or worse with no easily fixable precipitant repeat troponin and ECG at 6-8 hours
 		- Follow up with GP or cardiology outpatient
 		- Exercise stress testing, echo, cardiac perfusion and CTA **NOT** usually indicated[^3]
-![[Pasted image 20241225150149.png]]
+
+![[acs-risk-pathway.svg|Risk stratification of possible ACS without STEMI, after the NSW PACSA flowchart]] ^fig-acs-risk-pathway
+
+What counts as a positive high sensitivity troponin depends on the assay, and the changes below are for repeats at 2 hours:
+
+| High sensitivity assay | Positive at any time | Positive change (up or down) at 2 hours |
+|---|---|---|
+| Troponin I, Siemens Vista/EXL and Atellica | >50 ng/L | >15 ng/L |
+| Troponin I, Beckman-Coulter Access | >10 ng/L (female)<br>>20 ng/L (male) | >6 ng/L |
+| Troponin I, Abbott Architect | >16 ng/L (female)<br>>26 ng/L (male) | >8 ng/L |
+| Troponin T, Roche Cobas | >14 ng/L | >5 ng/L |
+
+Standard sensitivity (point of care) troponin is done at 0 and 6 hours:
+
+| Standard sensitivity assay | Positive at 0 or 6 hours |
+|---|---|
+| Troponin I, Abbott i-STAT | >0.04 microgram/L |
+| Troponin I, Radiometer AQT | >0.23 microgram/L |
+| Troponin T, Radiometer AQT | >0.17 microgram/L |
+
+- Non-ischaemic causes of a raised troponin include sepsis, [[Pulmonary Embolism|PE]], renal failure, heart failure, arrhythmia, cardiomyopathy, myocarditis, cocaine and cardiotoxic drugs
+
 As from: [PASCA ACS Flowchart](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0003/824142/Pathway-for-Acute-Coronary-Syndrome-Assessment-PACSA-flow-chart-SAMPLE.pdf)
 # Other Management
 ## Recurrent Pain

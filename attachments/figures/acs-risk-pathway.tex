@@ -1,0 +1,21 @@
+% Risk stratification in possible NSTEACS, after the NSW PACSA pathway
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\tikzset{b/.style={box,inner sep=5pt,minimum width=44mm},l/.style={label,fill=white,inner sep=2pt},st/.style={font=\footnotesize\bfseries,align=right,anchor=east,text=cicmblue},w/.style={box,inner sep=5pt,minimum width=126mm,fill=cicmpaper}}
+\node[b] (h) at (2.2,0) {\textbf{Any high risk criterion?}}; \node[b] (q) at (10.4,0) {\textbf{All low risk criteria?}};
+\node[accent box,inner sep=5pt,minimum width=38mm] (H) at (2.2,-1.8) {\textbf{High risk}};
+\node[b,minimum width=38mm,fill=cicmochre!20,draw=cicmochre] (I) at (6.4,-1.8) {\textbf{Intermediate risk}};
+\node[b,minimum width=38mm,fill=cicmsage!25,draw=cicmsage] (L) at (10.6,-1.8) {\textbf{Low risk}};
+\node[w] (t1) at (6.4,-3.4) {\textbf{First troponin positive:} at least intermediate risk\\{\footnotesize ask for a senior review if a non-ischaemic cause is possible}};
+\node[w] (t2) at (6.4,-5.1) {\textbf{Repeat troponin positive, or dynamic ECG changes:} high risk\\{\footnotesize the category is only changed after a senior review}};
+\node[accent box,inner sep=5pt,minimum width=38mm,minimum height=20mm] (H2) at (2.2,-7.4) {\textbf{Admit}\\{\footnotesize with cardiac monitoring}};
+\node[b,minimum width=38mm,minimum height=20mm,fill=cicmochre!20,draw=cicmochre] (I2) at (6.4,-7.4) {\textbf{Admit or discharge}\\{\footnotesize no cardiac monitoring, or}\\{\footnotesize home after senior review with}\\{\footnotesize follow up within one week}};
+\node[b,minimum width=38mm,minimum height=20mm,fill=cicmsage!25,draw=cicmsage] (L2) at (10.6,-7.4) {\textbf{Reassess}\\{\footnotesize treat other diagnoses,}\\{\footnotesize discharge with GP follow up}};
+\tikzset{every path/.style={shorten >=1.5pt}}
+\draw[->](h)--node[l]{no}(q); \draw[->](h)--node[l,right]{yes}(H); \draw[->](q.south-|L)--node[l,right]{yes}(L);
+\draw[->](q.south-|{(8.9,0)})--(8.9,-.85)-|node[l,pos=.25]{no}(I.north);
+\foreach \a in {H,I,L}{\draw[->](\a)--(\a|-t1.north);\draw[->](\a|-t1.south)--(\a|-t2.north);\draw[->](\a|-t2.south)--(\a|-H2.north);}
+\end{tikzpicture}
+\end{document}

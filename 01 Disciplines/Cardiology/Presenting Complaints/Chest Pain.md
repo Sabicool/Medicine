@@ -32,8 +32,8 @@ tags:
 	- Give oxygen if hypoxic or shocked maintaining a saturation of >94% after attaching monitoring (pulse oximetry and cardiac monitoring)
 	- Urgent 12-lead ECG
 	- ==Aspirin 150-300 mg PO== unless contraindicated by hypersensitivity
-	- Administer ==GTN SL (0.6 mg tablets or 0.4mg spray)== and repeat every 5-10 minutes if pain persists and SBP remains >90mmHg
-		![[Pasted image 20241225125737.png]]
+	- Administer ==GTN SL (0.6 mg tablets or 0.4mg spray)== and repeat every 5-10 minutes if pain persists and SBP remains >100mmHg
+		- Maximum total dose is 1800 micrograms for tablets or 1200 micrograms (3 sprays) for spray
 	- Request and IV trolley for the patient's bedside with a range of cannulae ready for insertion
 - Attend any patient with chest pain immediately
 # Common Causes *(Corridor Thoughts)*
@@ -112,15 +112,16 @@ Prioritise assessing C in stable patients; see immediate management below
 	- For possible STEMI or high risk ACS with haemodynamic compromise move patient to the resuscitation area and/or attach patient to a defibrillator
 	- Commence or continue initial therapy for acute chest pain of possible cardiac origin:
 		- ==Aspirin 300 mg orally, chewed or dissolved before swallowing==
-			![[Pasted image 20241225120929.png]]
 		- GTN Spray (400-800 micrograms) or tablet (300-600 micrograms SL) x1
-			![[Pasted image 20241225125737.png]]
-		- If SBP >90mmHg (and ongoing chest pain)
+			- Start with one 300 microgram tablet or 1 spray (400 micrograms) if the patient has never had nitrates, has an SBP of 100-120 mmHg or is ≥65 years
+			- Otherwise titrate to BP and pain with a 300-600 microgram tablet or 1-2 sprays (400-800 micrograms)
+			- Wait 5 minutes, then recheck BP and pain, and repeat if SBP >100 mmHg and the pain persists
+			- Maximum total dose is 1800 micrograms for tablets or 1200 micrograms for spray
+		- If SBP >100mmHg (and ongoing chest pain)
 			- Second dose of ==GTN 300-600 microgram SL== and a third after 5 more minutes if pain still present; caution in right-sided and inferior infarcts → try look at ECG first (II, III, avF)
 			- Give ==morphine 2.5-5mg IV== with ==metoclopramide 10-20mg IV== for nausea, if pain persists despite two to three doses of GTN
 				- Can also use fentanyl ==25-50 microgram IV== as an initial dose repeated every 5 to 10 minutes if required
 				- Older patients start at lower end of dose range
-			![[Pasted image 20241223210632.png]]
 		- If SBP <90mmHg
 			- Check that the lung bases are clear to auscultation and give a bolus of 125-250mL IV normal saline
 			- If bases has signs of pulmonary oedema with an S3 gallop tachypnoea and basal crackles, treat as cardiogenic [[shock]]
@@ -264,4 +265,17 @@ As from: https://aci.health.nsw.gov.au/ecat/adult/chest-pain and [eTG: Acute Che
 	- Alternatively, ask the patient to re-breathe into a paper bag or mask to control the ventilatory loss of $\ce{CO2}$
 	- Give ==diazepam 2-5mg PO== or ==lorazepam 1-2mg SL== acutely if there is no response to the initial treatment or the attack recurs
 # Other Resources
-![[Pasted image 20260107213739.png]]
+Comparison of the causes of chest pain:
+
+| Condition | Quality | Duration | Location | Radiation | Onset | Other symptoms | Relieved by |
+|---|---|---|---|---|---|---|---|
+| **MI** | Heavy, crushing, intense pressure or like indigestion | ≥20-30 minutes | Retrosternal | Neck, jaw, back, left shoulder and arm | Gradual to sudden | Nausea, vomiting, SOB, diaphoresis, syncope | Rest, GTN, morphine |
+| **Angina** | Tight, burning, pressure | 1-15 minutes | Retrosternal or left chest | Left arm | Gradual to sudden | Weakness, nausea, diaphoresis | Rest, change in position, GTN |
+| **Pneumonia** | Dull to sharp | Constant until treated | Retrosternal | None | Gradual to sudden | Cough, coloured sputum | Sitting upright, oxygen |
+| **PE** | Sharp, stabbing | Minutes to hours | Over the affected lung | Seldom | Sudden | SOB, cyanosis | Sitting upright, oxygen |
+| **Pneumothorax** | Sharp, tearing | Minutes to hours | Affected side | None | Sudden | SOB, tracheal deviation | Chest drain |
+| **Oesophageal spasm** | Squeezing, burning, dull ache | Seconds to minutes | Retrosternal | Left arm, neck and jaw | Sudden | Vomiting, SOB | GTN |
+| **Acute pancreatitis** | Excruciating, knife-like | Constant until treated | LUQ | Back, shoulders, arm | Sudden | Hypotension, shock | Sitting upright, analgesia |
+| **Acute cholecystitis** | Sharp, stabbing | Constant until treated | RUQ | Right infrascapular | Gradual to sudden | Nausea, vomiting | Analgesia |
+| **Rib fracture** | Excruciating, sharp | Days | Over the fractured rib | None | Sudden | Localised tenderness | Analgesia, immobilisation |
+| **Costochondritis** | Sharp, piercing | Hours to days | Costochondral junctions | None | Sudden | Tenderness | Analgesia, NSAIDs, steroids |

@@ -1,0 +1,51 @@
+% ECG patterns treated as STEMI, drawn schematically
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}[tr/.style={cicmaccent,line width=1.1pt,line join=round},bl/.style={cicmgrey,thin,dashed},ar/.style={thin,->,shorten >=3pt},s/.style={font=\footnotesize,align=center}]
+\newcommand{\PW}{(0,0)--(.3,0)..controls(.4,0)and(.42,.16)..(.52,.16)..controls(.62,.16)and(.64,0)..(.74,0)--(.95,0)}
+\newcommand{\hd}[3]{\node[align=center,anchor=south] at (1.55,#1) {\textbf{#2}\strut\\{\footnotesize\strut #3}};}
+\node[anchor=west,font=\bfseries] at (-.2,3.45) {Left bundle branch block or paced rhythm: any one of the modified Sgarbossa criteria};
+\begin{scope}[shift={(.4,0)}]
+\hd{2.0}{Concordant ST elevation}{any lead}
+\draw[bl](0,0)--(3.2,0);
+\draw[tr]\PW--(1.2,1.75)--(1.42,.72)--(1.78,.7)..controls(1.95,.7)and(2.0,1.05)..(2.2,1.05)..controls(2.45,1.05)and(2.45,0)..(2.75,0)--(3.2,0);
+\draw[thin,<->,shorten <=.8pt,shorten >=1.5pt,>={Stealth[length=3.5pt,width=3pt]}](1.6,0)--(1.6,.7); \node[s,anchor=north] at (1.6,-.12) {$>1$ mm};
+\end{scope}
+\begin{scope}[shift={(5.1,0)}]
+\hd{2.0}{Concordant ST depression}{V1 to V3}
+\draw[bl](0,0)--(3.2,0);
+\draw[tr]\PW--(1.02,.25)--(1.24,-1.6)--(1.46,-.72)--(1.8,-.7)..controls(2.0,-.45)and(2.02,.45)..(2.25,.45)..controls(2.45,.45)and(2.5,0)..(2.75,0)--(3.2,0);
+\draw[thin,<->,shorten <=.8pt,shorten >=1.5pt,>={Stealth[length=3.5pt,width=3pt]}](1.63,0)--(1.63,-.71); \node[s,anchor=south] at (1.6,.55) {$\geq1$ mm};
+\end{scope}
+\begin{scope}[shift={(10.35,0)}]
+\hd{2.0}{Disproportionate ST elevation}{any lead, ST $\geq1$ mm and $>25\%$ of the S wave}
+\draw[bl](0,0)--(3.2,0);
+\draw[tr]\PW--(1.02,.25)--(1.24,-1.5)--(1.48,.6)--(1.8,.64)..controls(1.98,.68)and(2.0,.95)..(2.2,.95)..controls(2.45,.95)and(2.45,0)..(2.75,0)--(3.2,0);
+\draw[thin,<->,cicmblue](.8,0)--(.8,-1.5); \draw[cicmblue,thin](.7,-1.5)--(1.15,-1.5); \node[s,cicmblue,anchor=east] at (.72,-.8) {S wave};
+\draw[thin,<->,shorten <=.8pt,shorten >=1.5pt,>={Stealth[length=3.5pt,width=3pt]}](1.65,0)--(1.65,.62); \node[s,anchor=north] at (1.75,-.12) {ST};
+\end{scope}
+\draw[cicmgrey,thin](-.2,-2.1)--(14.4,-2.1);
+\node[anchor=west,font=\bfseries] at (-.2,-2.6) {Posterior infarct}; \node[anchor=west,font=\bfseries] at (7.4,-2.6) {de Winter T waves};
+\begin{scope}[shift={(.1,-5.2)}]
+\node[s] at (1.5,1.9) {V1 to V3}; \draw[bl](0,0)--(3,0);
+\draw[tr]\PW--(1.15,1.45)--(1.32,-.5)--(1.75,-.48)..controls(1.95,-.45)and(1.95,.4)..(2.15,.4)..controls(2.4,.4)and(2.4,0)..(2.6,0)--(3,0);
+\node[s] at (1.5,-1.15) {R taller than S,\\ST depression};
+\end{scope}
+\begin{scope}[shift={(3.6,-5.2)}]
+\node[s] at (1.5,1.9) {V7 to V9}; \draw[bl](0,0)--(3,0);
+\draw[tr]\PW--(1.1,-.6)--(1.28,.55)--(1.75,.55)..controls(2.0,.55)and(2.05,0)..(2.35,0)--(3,0);
+\node[s] at (1.5,-1.15) {ST elevation on the\\posterior ECG};
+\end{scope}
+\begin{scope}[shift={(7.7,-5.2)}]
+\node[s] at (1.5,1.9) {V2 to V5}; \draw[bl](0,0)--(3,0);
+\draw[tr]\PW--(1.12,1.15)--(1.28,-.42)--(1.5,-.3)..controls(1.75,-.1)and(1.75,1.35)..(1.98,1.35)..controls(2.25,1.35)and(2.25,0)..(2.55,0)--(3,0);
+\node[s] at (1.5,-1.15) {upsloping ST depression,\\tall T wave};
+\end{scope}
+\begin{scope}[shift={(11.3,-5.2)}]
+\node[s] at (1.5,1.9) {aVR}; \draw[bl](0,0)--(3,0);
+\draw[tr]\PW--(1.15,-.62)--(1.32,.26)--(1.7,.26)..controls(1.9,.26)and(1.95,-.28)..(2.15,-.28)..controls(2.35,-.28)and(2.4,0)..(2.6,0)--(3,0);
+\node[s] at (1.5,-1.15) {slight ST elevation,\\$>0.5$ mm};
+\end{scope}
+\end{tikzpicture}
+\end{document}

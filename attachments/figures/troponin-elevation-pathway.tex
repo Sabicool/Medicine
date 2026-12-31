@@ -1,0 +1,21 @@
+% Working out why a troponin is raised
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\tikzset{b/.style={box,inner sep=5pt,minimum width=34mm},l/.style={label,fill=white,inner sep=2pt}}
+\node[b,minimum width=60mm] (t) at (7.2,0) {\textbf{Troponin above the 99th percentile}\\{\footnotesize myocardial injury}};
+\node[b,minimum width=50mm] (a) at (4.8,-2.2) {\textbf{Rises or falls} on serial tests\\{\footnotesize acute injury}};
+\node[b] (c) at (12.9,-2.2) {\textbf{Stays level}\\{\footnotesize chronic injury}};
+\node[b,minimum width=50mm] (i) at (4.8,-4.4) {\textbf{Is it ischaemic?}\\{\footnotesize history, ECG and imaging}};
+\node[accent box,inner sep=5pt,minimum width=34mm,anchor=north] (p1) at (1.6,-6.2) {\textbf{Type 1 MI}\\{\footnotesize plaque rupture}\\[3pt]{\footnotesize treat as an acute MI}};
+\node[accent box,inner sep=5pt,minimum width=34mm,anchor=north] (p2) at (5.35,-6.2) {\textbf{Type 2 MI}\\{\footnotesize anaemia, tachyarrhythmia,}\\{\footnotesize severe hypertension}\\[3pt]{\footnotesize correct the precipitant,}\\{\footnotesize consider aspirin and}\\{\footnotesize a beta blocker}};
+\node[b,anchor=north] (n) at (9.15,-6.2) {\textbf{Non-ischaemic injury}\\{\footnotesize PE, acute heart failure}\\[3pt]{\footnotesize treat the cause, raised}\\{\footnotesize troponin still means a}\\{\footnotesize worse prognosis}};
+\node[b,anchor=north] (s) at (12.9,-6.2) {\textbf{Chronic cause}\\{\footnotesize structural heart disease,}\\{\footnotesize chronic kidney disease}\\[3pt]{\footnotesize consider an echo}};
+\tikzset{every path/.style={shorten >=1.5pt}}
+\draw[->](t.south)--++(0,-.45)-|(a.north); \draw[->](t.south)--++(0,-.45)-|(c.north); \draw[->](a)--(i); \draw[->](c)--(s);
+\coordinate (y) at (3.5,-5.55);
+\draw[->](i.south-|y)--(y)-|(p1.north); \draw[->](y)-|(p2.north); \node[l,anchor=east] at (3.35,-5.3) {yes};
+\draw[->](i.east)-|node[l,pos=.3]{no}(n.north);
+\end{tikzpicture}
+\end{document}
