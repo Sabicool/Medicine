@@ -3,7 +3,7 @@ Rotations:
   - "[[Intensive Care Unit]]"
   - "[[Anaesthetics]]"
   - "[[Emergency Medicine]]"
-date: 2026-12-30
+date: 2026-12-31
 anki-deck: ICU Clinical
 ---
 # Overview
@@ -80,13 +80,20 @@ anki-deck: ICU Clinical
 
 # Front of Neck Access
 - The Vortex now calls this "Neck Rescue"
-- Scalpel–finger–bougie–6.0 ETT through the cricothyroid membrane, identified with the non-dominant hand
+- Scalpel–finger–bougie–tube through the cricothyroid membrane [as taught at the Alfred, Melbourne]:
+	1. Extend the neck, hold the larynx with the non-dominant hand and find the membrane with that index finger
+	2. Vertical midline skin incision, longer if unsure: 8 cm starting 3 cm above the suprasternal notch reliably includes the membrane in adults
+	3. Feel again inside the incision, since bleeding hides the view, then cut horizontally through the membrane
+	4. Scalpel out, index finger into the airway
+	5. Bougie along the finger pad into the trachea, which lowers the risk of a false passage
+	6. 6.0 ETT over the bougie until the cuff is just inside, inflate, bougie out, confirm with ETCO₂
 - Needle cricothyroidotomy in children under 8
 
-![[front-of-neck-access.svg|Scalpel–finger–bougie front of neck access through the cricothyroid membrane. Larynx adapted from Servier Medical Art, CC BY 4.0]] ^fig-front-of-neck-access
+![[fona-steps.svg|Scalpel–finger–bougie front of neck access in six steps, not to scale. Larynx adapted from Servier Medical Art, CC BY 4.0]] ^fig-fona-steps
 
 > [!card]- What are the steps of scalpel front of neck access?
-> Identify the cricothyroid membrane with the non-dominant hand → scalpel through it → finger → bougie → 6.0 ETT over the bougie
+> Extend the neck and find the cricothyroid membrane with the non-dominant hand → vertical skin incision → feel again, horizontal cut through the membrane → finger → bougie → 6.0 ETT over the bougie, confirm with ETCO₂
+> ![[fona-steps.svg|Scalpel–finger–bougie front of neck access]]
 > %% anki: 1798543373131 %%
 
 # Plans A–D
@@ -116,6 +123,7 @@ anki-deck: ICU Clinical
 - [The Vortex Approach: Lifelines](https://www.vortexapproach.org/lifelines) Accessed 29/12/2026
 - [The Vortex Approach: Priming Status](https://www.vortexapproach.org/cicostatus) Accessed 30/12/2026
 - [The Vortex Approach: Neck Rescue](https://www.vortexapproach.org/neckrescue) Accessed 30/12/2026
+- [Groombridge C et al. Emergency surgical airway experience from an Australian major trauma centre emergency department. Scand J Trauma Resusc Emerg Med 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12160439/) Accessed 31/12/2026
 - [ANZCA PG61(A) Guideline for the management of evolving airway obstruction: transition to the Can't Intubate Can't Oxygenate airway emergency 2017](https://www.anzca.edu.au/getContentAsset/52988fd7-b32d-4757-94c5-fa3e3dc373f6/80feb437-d24d-46b8-a858-4a2a28b9b970/PG61(A)-CICO-2017.pdf) Accessed 05/12/2026 Found via Heidi Evidence
 - [ACI ECI Airway Checklist](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/621661/ACI-ECI-Airway-checklist.pdf) Accessed 05/12/2026
 - [Weingart S. The EMCrit Failed Airway Algorithm (ResusX 2019)](https://www.youtube.com/watch?v=LjU3zxg2rn0) Accessed 05/12/2026

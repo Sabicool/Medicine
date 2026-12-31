@@ -1,0 +1,122 @@
+% Scalpel-finger-bougie front of neck access in six pictures: front view for finding
+% the membrane and the two cuts, side view for finger, bougie and tube.
+% Sequence after Groombridge et al. 2025 (Box 1), CC BY 4.0; drawn from scratch.
+% Art: anterior larynx, Servier Medical Art (smart.servier.com) ENT kit, slide 10,
+% "Group 3", CC BY 4.0 (art/servier-larynx-anterior.pdf)
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\definecolor{skin}{HTML}{F3D9C6}
+\definecolor{skinline}{HTML}{B98566}
+\begin{document}
+\begin{tikzpicture}[
+    badge/.style = {circle, inner sep=0pt, minimum size=5.6mm, font=\footnotesize\bfseries, text=white},
+    capt/.style  = {font=\footnotesize, anchor=north, text width=4.5cm, align=center, inner sep=0pt,
+                    execute at begin node={\hyphenpenalty=10000\relax}},
+    lab/.style   = {font=\scriptsize, inner sep=1pt, align=left, text=cicmink},
+    lead/.style  = {thin, cicmgrey},
+    cut/.style   = {cicmaccent, line width=2pt, line cap=round},
+    cart/.style  = {fill=cicmbluetint, draw=cicmblue, thin},
+  ]
+  % frame, number and caption: x, y, number, colour, heading, detail
+  \newcommand\panel[6]{%
+    \draw[cicmgrey!50, thin, rounded corners=1.5mm] (#1-2.3,#2-2.1) rectangle (#1+2.3,#2+2.1);
+    \node[badge, fill=#4] at (#1-1.95,#2+1.75) {#3};
+    \node[capt] at (#1,#2-2.25) {\textbf{#5}\\#6};}
+  \newcommand\larynx{\node[inner sep=0pt] at (0,0.35) {\includegraphics[height=5.2cm]{servier-larynx-anterior.pdf}};}
+  % finger pointing right, tip at the origin
+  \newcommand\finger{%
+    \filldraw[fill=skin, draw=skinline, thin] (-3,0.21) -- (-0.21,0.21) arc (90:-90:0.21) -- (-3,-0.21);}
+  % scalpel, blade tip at the origin, handle along +x
+  \newcommand\scalpel{%
+    \filldraw[fill=white, draw=cicmink, thin] (0,0) .. controls (0.12,-0.16) and (0.35,-0.17) .. (0.62,-0.13) -- (0.62,0.05) -- cycle;
+    \filldraw[fill=cicmgrey!45, draw=cicmink, thin, rounded corners=0.4mm] (0.6,-0.14) rectangle (1.9,0.07);}
+  % side view: head up, front of the neck to the left, cut already open
+  \newcommand\sideview{%
+    \fill[skin!55] (-1.25,2.1) -- (-0.62,2.1) -- (-0.62,0.95) -- (-1.25,1.05) -- cycle;
+    \fill[skin!55] (-1.25,-2.1) -- (-0.62,-2.1) -- (-0.62,-1.05) -- (-1.25,-1.15) -- cycle;
+    \draw[skinline, thick] (-1.25,2.1) -- (-1.25,1.05) (-1.25,-1.15) -- (-1.25,-2.1);
+    \fill[cicmaccenttint] (-0.42,2.1) rectangle (0.6,-2.1);
+    \fill[white] (-0.34,2.1) rectangle (0.5,-2.1);
+    \filldraw[cart, rounded corners=0.8mm] (-0.62,2.0) rectangle (-0.38,0.45);
+    \filldraw[cart, rounded corners=0.8mm] (-0.62,-0.32) rectangle (-0.38,-0.66);
+    \filldraw[cart, rounded corners=1mm] (0.52,0.38) rectangle (0.78,-0.66);
+    \foreach \r in {-0.95,-1.35,-1.75} {\filldraw[cart, rounded corners=0.6mm] (-0.6,\r+0.12) rectangle (-0.4,\r-0.12);}}
+
+  % ---------- 1 find ----------
+  \panel{0}{0}{1}{cicmblue}{Extend, hold, find}{index finger on the membrane}
+  \begin{scope}
+    \clip[rounded corners=1.5mm] (-2.3,-2.1) rectangle (2.3,2.1);
+    \begin{scope}[shift={(-0.25,0)}]
+      \larynx
+      \draw[->, cicmblue, thick] (-1.75,0.75) -- (-1.15,0.75);
+      \draw[->, cicmblue, thick] (1.75,0.75) -- (1.15,0.75);
+      \draw[lead] (0.8,0.2) -- (1.3,0.2) node[lab, anchor=west] {Thyroid\\cartilage};
+      \draw[lead] (0.5,-0.72) -- (1.3,-0.72) node[lab, anchor=west] {Cricoid};
+      \begin{scope}[shift={(0.12,-0.27)}, rotate=18] \finger \end{scope}
+    \end{scope}
+  \end{scope}
+
+  % ---------- 2 skin ----------
+  \panel{4.95}{0}{2}{cicmaccent}{Scalpel: skin}{vertical, midline, 8 cm if unsure}
+  \begin{scope}[shift={(4.95,0)}]
+    \clip[rounded corners=1.5mm] (-2.3,-2.1) rectangle (2.3,2.1);
+    \larynx
+    \fill[skin, opacity=0.72] (-1.75,-2.1) rectangle (1.75,2.1);
+    \draw[skinline, thin] (-1.75,-2.1) -- (-1.75,2.1) (1.75,-2.1) -- (1.75,2.1);
+    \draw[cut] (0,1.35) -- (0,-1.6);
+    \begin{scope}[shift={(0,-1.6)}, rotate=40] \scalpel \end{scope}
+  \end{scope}
+
+  % ---------- 3 membrane ----------
+  \panel{9.9}{0}{3}{cicmaccent}{Feel again, then membrane}{horizontal, side to side}
+  \begin{scope}[shift={(9.9,0)}]
+    \clip[rounded corners=1.5mm] (-2.3,-2.1) rectangle (2.3,2.1);
+    \larynx
+    \fill[skin, opacity=0.86, even odd rule] (-1.75,-2.1) rectangle (1.75,2.1)
+      (0,1.35) .. controls (1.05,0.5) and (1.05,-0.8) .. (0,-1.6) .. controls (-1.05,-0.8) and (-1.05,0.5) .. (0,1.35);
+    \draw[cicmaccent, thin] (0,1.35) .. controls (1.05,0.5) and (1.05,-0.8) .. (0,-1.6) .. controls (-1.05,-0.8) and (-1.05,0.5) .. (0,1.35);
+    \draw[skinline, thin] (-1.75,-2.1) -- (-1.75,2.1) (1.75,-2.1) -- (1.75,2.1);
+    \draw[cut] (-0.36,-0.27) -- (0.36,-0.27);
+    \begin{scope}[shift={(0.36,-0.27)}, rotate=20] \scalpel \end{scope}
+  \end{scope}
+
+  % ---------- 4 finger ----------
+  \panel{0}{-5.6}{4}{cicmaccent}{Finger}{scalpel out, fingertip in the airway}
+  \begin{scope}[shift={(0,-5.6)}]
+    \clip[rounded corners=1.5mm] (-2.3,-2.1) rectangle (2.3,2.1);
+    \sideview
+    \begin{scope}[shift={(0.1,0.12)}] \finger \end{scope}
+    \draw[lead] (-0.5,1.15) -- (1.25,1.15) node[lab, anchor=west] {Thyroid\\cartilage};
+    \draw[lead] (0.65,-0.3) -- (1.25,-0.3) node[lab, anchor=west] {Cricoid};
+    \draw[lead] (-1.25,-1.65) -- (-1.45,-1.65) node[lab, anchor=east] {Skin};
+    \draw[lead] (0.1,-1.5) -- (1.25,-1.5) node[lab, anchor=west] {Trachea};
+  \end{scope}
+
+  % ---------- 5 bougie ----------
+  \panel{4.95}{-5.6}{5}{cicmaccent}{Bougie}{along the finger, into the trachea}
+  \begin{scope}[shift={(4.95,-5.6)}]
+    \clip[rounded corners=1.5mm] (-2.3,-2.1) rectangle (2.3,2.1);
+    \sideview
+    \begin{scope}[shift={(0.02,0.2)}] \finger \end{scope}
+    \draw[cicmblue, line width=2.4pt, line cap=round] (-2.4,-0.14) -- (-0.5,-0.14) .. controls (-0.05,-0.14) and (0.08,-0.4) .. (0.08,-0.9) -- (0.08,-1.65);
+    \draw[->, cicmblue, thick] (0.32,-1.0) -- (0.32,-1.7);
+  \end{scope}
+
+  % ---------- 6 tube ----------
+  \panel{9.9}{-5.6}{6}{cicmink}{6.0 ETT over the bougie}{cuff just inside, then ETCO$_2$}
+  \begin{scope}[shift={(9.9,-5.6)}]
+    \clip[rounded corners=1.5mm] (-2.3,-2.1) rectangle (2.3,2.1);
+    \sideview
+    \filldraw[fill=cicmochre!35, draw=cicmochre, thin] (0.08,-1.0) ellipse (0.41 and 0.3);
+    \draw[cicmink, line width=9pt] (-2.4,0.07) -- (-0.55,0.07) .. controls (-0.05,0.07) and (0.08,-0.2) .. (0.08,-0.7) -- (0.08,-1.5);
+    \draw[white, line width=7.6pt] (-2.4,0.07) -- (-0.55,0.07) .. controls (-0.05,0.07) and (0.08,-0.2) .. (0.08,-0.7) -- (0.08,-1.53);
+    \draw[cicmblue, line width=2.4pt, line cap=round] (-2.4,0.07) -- (-0.55,0.07) .. controls (-0.05,0.07) and (0.08,-0.2) .. (0.08,-0.7) -- (0.08,-1.85);
+    \draw[lead] (0.4,-1.0) -- (1.25,-1.0) node[lab, anchor=west] {Cuff};
+  \end{scope}
+
+  % ---------- which view ----------
+  \foreach \x in {0,4.95,9.9} {
+    \node[lab, anchor=north east, text=cicmgrey] at (\x+2.22,2.04) {front};
+    \node[lab, anchor=north east, text=cicmgrey] at (\x+2.22,-3.56) {side};}
+\end{tikzpicture}
+\end{document}
