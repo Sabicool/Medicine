@@ -274,17 +274,11 @@ Well circumscribed, generally round density smaller than 3 cm in diameter.
 		- Elevation of the ipsilateral hemidiaphragm
 		- Mediastinal shift towards the side of collapse
 		- Juxtaphrenic peak sign (particularly with upper lobe collapse)
+	- RUL atelectasis: superior displacement of right hilum and horizontal fissure
+	- RML atelectasis: usually has minimal impact on surrounding structures and may only be noticeable on PA/AP film by its reduction of overall right lung volume. Much easier to identify on a lateral film
 
 ![[Pasted image 20260322110038.png|Radiographic signs of lobar collapse. ICU One Pager by Nick Mark (onepagericu.com), CC BY-SA 3.0]]
 
-<figure style="text-align: center;">
-  <img src="Pasted image 20260321142224.png" width="75%">
-  <figcaption><b>Figure 30.</b> RUL atelactasis. Note superior displacement of right hilum and horizontal fissure.</figcaption>
-</figure>
-<figure style="text-align: center;">
-  <img src="Pasted image 20260321142412.png" width="75%">
-  <figcaption><b>Figure 31.</b> RML atelactsis. Usually has minimal impact on surrounding structures and may only be noticeable on PA/AP film by its reduction of overall right lung volume. Much easier to identify on a lateral film</figcaption>
-</figure>
 <figure style="text-align: center;">
   <img src="cxr-rll-atelectasis.jpg" width="50%">
   <figcaption><b>Figure 32.</b> RLL atelectasis. Forms a wedge shaped opacity behind the right atrium. Hellerhoff, CC BY-SA 3.0</figcaption>
