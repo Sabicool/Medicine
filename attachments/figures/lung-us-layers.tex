@@ -1,0 +1,48 @@
+% What the beam meets in lung ultrasound, schematic
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\definecolor{skin}{HTML}{F1D9C2}\definecolor{soft}{HTML}{F6E7B8}\definecolor{musc}{HTML}{D98C86}\definecolor{lung}{HTML}{F3DFE3}
+\begin{tikzpicture}[s/.style={font=\footnotesize},ld/.style={thin,cicmgrey},ln/.style={line cap=round}]
+\newcommand{\wall}[1]{%
+\begin{scope}\clip (0,0) rectangle (3.9,-5.2);
+\fill[lung](0,-1.35) rectangle (3.9,-5.2);
+\fill[skin](0,0) rectangle (3.9,-.15);\fill[soft](0,-.15) rectangle (3.9,-.5);\fill[musc](0,-.5) rectangle (3.9,-1.3);
+\foreach \x in {.55,3.35}{\fill[cicmink,opacity=.28](\x-.42,-.9)--(\x+.42,-.9)--(\x+.5,-5.2)--(\x-.5,-5.2)--cycle;\draw[fill=cicmpaper,line width=.7pt](\x,-.9)ellipse[x radius=.45,y radius=.27];}
+#1
+\draw[line width=2pt,cicmink](0,-1.35)--(3.9,-1.35);
+\end{scope}
+\draw[line width=.6pt](0,0) rectangle (3.9,-5.2);
+\draw[fill=cicmbluetint,line width=.7pt](.95,.12)..controls(1.4,-.02)and(2.5,-.02)..(2.95,.12)--(2.85,.62)..controls(2.6,.8)and(2.45,.82)..(2.4,1.1)--(1.5,1.1)..controls(1.45,.82)and(1.3,.8)..(1.05,.62)--cycle;}
+\begin{scope}[shift={(0,0)}]
+\wall{\foreach \y in {-2.7,-4.05}\draw[cicmblue,line width=1.6pt,ln](1.15,\y)--(2.75,\y);}
+\draw[<->,thin,cicmaccent,shorten <=1pt,shorten >=1.5pt](1.95,0)--(1.95,-1.35);\draw[<->,thin,cicmaccent,shorten <=1.5pt,shorten >=1.5pt](1.95,-1.35)--(1.95,-2.7);\draw[<->,thin,cicmaccent,shorten <=1.5pt,shorten >=1.5pt](1.95,-2.7)--(1.95,-4.05);
+\foreach \y in {-.95,-2.05,-3.4}\node[s,cicmaccent,anchor=west,inner sep=2pt] at (2.0,\y) {$d$};
+\node[s,cicmblue] at (1.95,-4.4) {A lines};
+\node[font=\bfseries] at (1.95,1.5) {\strut Aerated lung};
+\foreach \y/\yy/\t in {.55/.55/transducer,-.02/-.07/skin,-.42/-.33/soft tissue,-.8/-.62/muscle,-1.18/-.95/rib,-1.6/-1.35/pleura,-2.6/-2.6/rib shadow}{\node[s,anchor=east] at (-.55,\y){\t};}
+\draw[ld](-.5,.55)--(1.02,.55)(-.5,-.02)--(.02,-.07)(-.5,-.42)--(.02,-.33)(-.5,-.8)--(.03,-.66)(-.5,-1.18)--(.12,-.95)(-.5,-1.6)--(.02,-1.36)(-.5,-2.6)--(.3,-2.6);
+\end{scope}
+\begin{scope}[shift={(4.3,0)}]
+\wall{\foreach \x/\a in {1.35/-.12,1.95/0,2.55/.12}{\fill[cicmblue,opacity=.45](\x-.06,-1.35)--(\x+.06,-1.35)--(\x+\a+.2,-5.2)--(\x+\a-.2,-5.2)--cycle;\draw[cicmaccent,line width=1.3pt,ln](\x,-1.4)--(\x+.05,-1.75)(\x+.05,-1.75)--(\x-.14,-1.95)(\x+.05,-1.75)--(\x+.22,-1.93);}}
+\node[font=\bfseries] at (1.95,1.5) {\strut Interstitial oedema};
+\node[s,cicmblue,fill=lung,inner sep=1.5pt] at (1.95,-4.4) {B lines};
+\draw[thin,cicmaccent,shorten >=2pt](2.95,-2.3)--(2.74,-1.95);\node[s,cicmaccent,align=center,fill=lung,inner sep=1.5pt] at (1.95,-2.62) {thickened interlobular septa};
+\end{scope}
+\begin{scope}[shift={(8.6,0)}]
+\wall{\fill[cicmblue,opacity=.45](1.75,-2.2)--(2.15,-2.2)--(2.35,-5.2)--(1.55,-5.2)--cycle;\draw[fill=cicmaccent!55,line width=.6pt](1.2,-1.35)--(1.28,-1.7)--(1.42,-1.75)--(1.5,-2.05)--(1.7,-2.05)--(1.82,-2.3)--(2.0,-2.18)--(2.2,-2.27)--(2.3,-2.0)--(2.5,-1.95)--(2.55,-1.7)--(2.7,-1.35)--cycle;}
+\node[font=\bfseries] at (1.95,1.5) {\strut Subpleural consolidation};
+\node[s,cicmaccent,anchor=north,align=center,fill=lung,inner sep=1.5pt] at (1.95,-2.75) {irregular deep border};
+\node[s,cicmblue,align=center,fill=lung,inner sep=1.5pt] at (1.95,-4.4) {artefact starts below\\the pleural line};
+\end{scope}
+\begin{scope}[shift={(0,-8.9)}]
+\fill[black](0,0) rectangle (3.9,3.45);\node[inner sep=0] at (1.95,1.725) {\includegraphics[width=3.9cm,height=3.45cm,keepaspectratio]{lus-normal.png}};
+\node[font=\footnotesize,text=white,inner sep=1.5pt,fill=black,fill opacity=.65,text opacity=1](p) at (.62,3.1){pleura};\draw[white,thin,->,shorten >=1pt](p.south)--(1.05,2.9);\node[font=\footnotesize,text=white,inner sep=1.5pt,fill=black,fill opacity=.65,text opacity=1](q) at (.5,1.75){A line};\draw[white,thin,->,shorten >=1pt](q.north east)--(1.35,2.14);\end{scope}
+\begin{scope}[shift={(4.3,-8.9)}]
+\fill[black](0,0) rectangle (3.9,3.45);\node[inner sep=0] at (1.95,1.725) {\includegraphics[width=3.9cm,height=3.45cm,keepaspectratio]{lus-blines.png}};
+\node[font=\footnotesize,text=white,inner sep=1.5pt,fill=black,fill opacity=.65,text opacity=1](p) at (.6,2.75){pleura};\draw[white,thin,->,shorten >=1pt](p.east)--(1.55,2.4);\node[font=\footnotesize,text=white,inner sep=1.5pt,fill=black,fill opacity=.65,text opacity=1](q) at (.55,1.15){B line};\draw[white,thin,->,shorten >=1pt](q.east)--(1.28,1.35);\end{scope}
+\begin{scope}[shift={(8.6,-8.9)}]
+\fill[black](0,0) rectangle (3.9,3.45);\node[inner sep=0] at (1.95,1.725) {\includegraphics[width=3.9cm,height=3.45cm,keepaspectratio]{lus-subpleural.png}};
+\node[font=\footnotesize,text=white,inner sep=1.5pt,fill=black,fill opacity=.65,text opacity=1](p) at (3.2,2.75){pleura};\draw[white,thin,->,shorten >=1pt](p.west)--(2.2,2.2);\node[font=\footnotesize,text=white,inner sep=1.5pt,fill=black,fill opacity=.65,text opacity=1](q) at (1.0,.75){irregular border};\draw[white,thin,->,shorten >=1pt](q.north)--(1.42,1.62);\end{scope}
+\end{tikzpicture}
+\end{document}

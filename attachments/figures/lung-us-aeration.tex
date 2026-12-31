@@ -1,0 +1,13 @@
+% Loss of lung aeration on ultrasound
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\fill[black](0.0,0) rectangle (3.6,3.4);\begin{scope}\clip(0.0,0) rectangle (3.6,3.4);\node[inner sep=0] at (1.8,1.7){\includegraphics[height=3.4cm]{lus-normal.png}};\end{scope}\node[font=\footnotesize,anchor=south] at (1.8,3.45){\strut\textbf{A}\enspace Normal lung};
+\fill[black](3.8,0) rectangle (7.4,3.4);\begin{scope}\clip(3.8,0) rectangle (7.4,3.4);\node[inner sep=0] at (5.6,1.7){\includegraphics[width=3.6cm]{lus-blines.png}};\end{scope}\node[font=\footnotesize,anchor=south] at (5.6,3.45){\strut\textbf{B}\enspace B lines};
+\fill[black](7.6,0) rectangle (11.2,3.4);\begin{scope}\clip(7.6,0) rectangle (11.2,3.4);\node[inner sep=0] at (9.4,1.7){\includegraphics[width=3.6cm]{lus-subpleural.png}};\end{scope}\node[font=\footnotesize,anchor=south] at (9.4,3.45){\strut\textbf{C}\enspace Consolidation};
+\fill[black](11.399999999999999,0) rectangle (14.999999999999998,3.4);\begin{scope}\clip(11.399999999999999,0) rectangle (14.999999999999998,3.4);\node[inner sep=0] at (13.2,1.7){\includegraphics[width=3.6cm]{lus-effusion.png}};\end{scope}\node[font=\footnotesize,anchor=south] at (13.2,3.45){\strut\textbf{D}\enspace Pleural effusion};
+\draw[fill=cicmbluetint,line width=.6pt](0,-.25)--(0,-1.05)--(15,-1.05)--cycle;
+\node[font=\footnotesize] at (4.2,-.8){aeration};\node[font=\footnotesize,anchor=north west,inner xsep=0] at (0,-1.1){100\%};\node[font=\footnotesize,anchor=north east,inner xsep=0] at (15,-1.1){0\%};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,21 @@
+% Lung ultrasound approach to breathlessness
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}[q/.style={box,minimum width=0,minimum height=7.5mm,inner xsep=3mm},e/.style={font=\footnotesize,inner sep=1.5pt,fill=white},r/.style={font=\footnotesize,align=center,anchor=north,text=cicmink},a/.style={->,shorten >=1pt}]
+\node[q] (s) at (7.2,0) {\strut Pleural sliding?};
+\node[q] (b) at (3.6,-1.7) {\strut A lines or B lines?};
+\node[q] (l) at (11.6,-1.7) {\strut Lung point?};
+\draw[a] (s.west)-|(b.north) node[e,pos=.25]{yes}; \draw[a] (s.east)-|(l.north) node[e,pos=.25]{no};
+\node[q] (d) at (5.3,-3.85) {\strut Distribution?};
+\draw[a] (b.south)--++(0,-.35)-|(1.1,-5.75) node[e,pos=.6]{A lines};
+\draw[a] (b.south)--++(0,-.35)-|(d.north) node[e,pos=.68]{B lines};
+\draw[a] (d.south)--++(0,-.25)-|(4.0,-5.75) node[e,pos=.68]{localised}; \draw[a] (d.south)--++(0,-.25)-|(6.9,-5.75) node[e,pos=.68]{diffuse, bilateral};
+\draw[a] (l.south)--++(0,-.35)-|(10.1,-5.75) node[e,pos=.62]{yes}; \draw[a] (l.south)--++(0,-.35)-|(13.1,-5.75) node[e,pos=.62]{no};
+\node[r] at (1.1,-5.8) {Normal lung\\Asthma\\COPD};
+\node[r] at (4.0,-5.8) {Pneumonia\\Atelectasis\\Pulmonary contusion\\Pulmonary infarction\\Malignancy};
+\node[r] at (6.9,-5.8) {Pulmonary oedema\\Interstitial pneumonitis\\Pulmonary fibrosis};
+\node[r,text=cicmaccent] at (10.1,-5.8) {\textbf{Pneumothorax}};
+\node[r] at (13.1,-5.8) {Pneumothorax\\Atelectasis\\Bullous disease\\Mainstem intubation\\No ventilation};
+\end{tikzpicture}
+\end{document}

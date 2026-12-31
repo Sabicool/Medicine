@@ -1,0 +1,24 @@
+% How A lines form, lined up with a normal lung scan
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}[s/.style={font=\footnotesize},bm/.style={cicmaccent,line width=.9pt,->,shorten >=1.5pt,shorten <=1.5pt}]
+\fill[cicmbluetint](0,-1.5) rectangle (6.1,-6.45);
+\draw[fill=cicmpaper,line width=.7pt](0,0) rectangle (6.1,.42);\node[s] at (3.05,.21){transducer};
+\draw[line width=2pt,cicmink](0,-1.5)--(6.1,-1.5);
+\node[s,anchor=east] at (-.1,-1.5){pleura};\node[s,anchor=east,align=right] at (-.1,-.75){chest\\wall};\node[s,anchor=east,align=right] at (-.1,-4){aerated\\lung};
+\draw[bm](.6,0)--(.8,-1.5);\draw[bm](.8,-1.5)--(1.0,0);
+\foreach \k in {0,1}{\draw[bm](2.0+.4*\k,0)--(2.2+.4*\k,-1.5);\draw[bm](2.2+.4*\k,-1.5)--(2.4+.4*\k,0);}
+\foreach \k in {0,1,2}{\draw[bm](4.0+.4*\k,0)--(4.2+.4*\k,-1.5);\draw[bm](4.2+.4*\k,-1.5)--(4.4+.4*\k,0);}
+\node[s,anchor=south] at (.8,.5){1 trip};\node[s,anchor=south] at (2.4,.5){2 trips};\node[s,anchor=south] at (4.6,.5){3 round trips};
+\draw[dashed,cicmgrey,->,shorten >=2pt](2.4,-1.6)--(2.4,-3);\draw[dashed,cicmgrey,->,shorten >=2pt](4.6,-1.6)--(4.6,-4.5);
+\draw[cicmblue,line width=1.6pt](1.6,-3)--(3.2,-3);\draw[cicmblue,line width=1.6pt](3.8,-4.5)--(5.4,-4.5);
+\node[s,cicmblue,anchor=north] at (2.4,-3.08){shown at $2d$};\node[s,cicmblue,anchor=north] at (4.6,-4.58){shown at $3d$};
+\draw[dashed,thin,cicmblue](3.3,-3)--(6.7,-3)(5.5,-4.5)--(6.7,-4.5);\draw[dashed,thin,cicmink](6.2,-1.5)--(6.7,-1.5);
+\node[inner sep=0,anchor=north west] at (6.8,-.415){\includegraphics[height=6.76cm]{lus-normal.png}};
+\draw[<->,thin,cicmaccent,shorten <=2pt,shorten >=2pt](5.8,0)--(5.8,-1.5);\node[s,cicmaccent,anchor=east] at (5.8,-.75){$d$};
+\node[font=\bfseries] at (9.53,.21){Normal lung};
+\foreach \y/\t in {-1.5/pleural line,-2.95/A line,-4.48/A line,-6.05/A line}{\draw[thin,cicmgrey](12.33,\y)--(12.62,\y);\node[s,anchor=west] at (12.62,\y){\t};}
+\foreach \a/\b in {-1.5/-2.95,-2.95/-4.48,-4.48/-6.05}{\draw[<->,thin,cicmaccent,shorten <=2pt,shorten >=2pt](12.5,\a)--(12.5,\b);\node[s,cicmaccent,anchor=west] at (12.55,{(\a+\b)/2}){$d$};}
+\end{tikzpicture}
+\end{document}
