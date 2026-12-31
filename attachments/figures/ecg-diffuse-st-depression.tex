@@ -1,0 +1,13 @@
+% Diffuse ST depression with ST elevation in aVR. ECG: LITFL, CC BY-NC-SA 4.0
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{graphicx}
+\begin{document}
+\begin{tikzpicture}[x=.0125cm,y=-.0125cm]
+\node[inner sep=0,anchor=north west] at (0,0) {\includegraphics[width=15cm]{litfl-ecg-lmca.jpg}};
+\foreach \x/\y in {38/97,92/97,37/253,90/250,912/96,966/96,912/247,966/247,912/397,966/397} \draw[cicmaccent,line width=1pt,->,shorten >=3pt] (\x,\y+42)--(\x,\y);
+\foreach \x/\y in {362/78,416/79} \draw[cicmblue,line width=1pt,->,shorten >=3pt] (\x,\y-42)--(\x,\y);
+\draw[cicmaccent,line width=1pt,->] (150,625)--(150,590); \node[anchor=west,font=\small,cicmaccent] at (160,608) {ST depression (I, II, V4 to V6)};
+\draw[cicmblue,line width=1pt,->] (680,590)--(680,625); \node[anchor=west,font=\small,cicmblue] at (690,608) {ST elevation (aVR)};
+\end{tikzpicture}
+\end{document}

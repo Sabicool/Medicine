@@ -1,0 +1,11 @@
+% Orthodromic AVRT, retrograde P waves marked in V1. ECG: LITFL, CC BY-NC-SA 4.0
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{graphicx}
+\begin{document}
+\begin{tikzpicture}[x=.0125cm,y=-.0125cm]
+\node[inner sep=0,anchor=north west] at (0,0) {\includegraphics[width=15cm]{litfl-ecg-avrt.jpg}};
+\node[font=\small,cicmaccent,anchor=south] (t) at (643,-55) {Regular notching of the T wave is the retrograde P wave};
+\foreach \x in {613,643,672} \draw[cicmaccent,line width=.9pt,->,shorten >=3pt] (\x,-52)--(\x,64);
+\end{tikzpicture}
+\end{document}

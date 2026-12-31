@@ -1,0 +1,52 @@
+% Lobar pneumonia: PA and lateral location of each lobe, with the border lost
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\newcommand{\Rlung}{(-.3,2.62)..controls(-.45,2.98)and(-.85,2.95)..(-1.05,2.45)..controls(-1.28,1.9)and(-1.38,1.0)..(-1.4,.12)..controls(-1.25,.5)and(-.85,.72)..(-.42,.5)..controls(-.56,.85)and(-.52,1.2)..(-.34,1.45)..controls(-.36,1.8)and(-.34,2.2)..(-.3,2.62)--cycle}
+\newcommand{\Llung}{(.3,2.62)..controls(.45,2.98)and(.85,2.95)..(1.05,2.45)..controls(1.28,1.9)and(1.38,1.0)..(1.4,.05)..controls(1.3,.35)and(1.15,.45)..(.95,.45)..controls(.98,.8)and(.62,1.3)..(.38,1.62)..controls(.36,1.7)and(.34,1.75)..(.34,1.8)..controls(.5,1.85)and(.5,2.2)..(.32,2.22)--cycle}
+\newcommand{\Med}{(-.3,2.62)..controls(-.34,2.2)and(-.36,1.8)..(-.34,1.45)..controls(-.52,1.2)and(-.56,.85)..(-.42,.5)..controls(-.1,.38)and(.5,.36)..(.95,.45)..controls(.98,.8)and(.62,1.3)..(.38,1.62)..controls(.36,1.7)and(.34,1.75)..(.34,1.8)..controls(.5,1.85)and(.5,2.2)..(.32,2.22)--(.3,2.62)--cycle}
+\newcommand{\Lat}{(.05,2.85)..controls(-.35,2.85)and(-.7,2.2)..(-.86,1.75)..controls(-.98,1.4)and(-1.02,.9)..(-.98,.55)..controls(-.6,.95)and(.1,.95)..(.5,.55)..controls(.75,.3)and(.9,.1)..(1.0,-.05)..controls(1.15,.8)and(1.1,1.7)..(.72,2.4)..controls(.55,2.7)and(.3,2.85)..(.05,2.85)--cycle}
+
+\begin{tikzpicture}[ol/.style={line width=.7pt,cicmink},fi/.style={thin,dashed,cicmblue},co/.style={cicmblue,opacity=.45},cl/.style={cicmblue,opacity=.22},lost/.style={cicmaccent,line width=2pt,line cap=round},s/.style={font=\footnotesize,align=center}]
+\newcommand{\PA}{\fill[cicmpaper]\Med; \draw[thin,cicmgrey]\Med; \draw[ol]\Rlung; \draw[ol]\Llung;}
+\newcommand{\LA}{\draw[cicmgrey,thin,fill=cicmpaper] (-.45,1.05) ellipse [x radius=.42,y radius=.36,rotate=-35]; \draw[ol]\Lat;}
+\newcommand{\hf}{(-.92,1.55)--(.05,1.5)} \newcommand{\of}{(.74,2.36)--(.05,1.5)--(-.62,.8)}
+% RUL
+\begin{scope}[shift={(0,0)}]\node[font=\bfseries,anchor=base] at (1.6,3.2) {Right upper};
+\PA \begin{scope}\clip\Rlung;\fill[co](-2,1.5) rectangle (0,3.2);\end{scope}\draw[fi](-1.33,1.5)--(-.36,1.5);\draw[lost](-.31,2.45)..controls(-.345,2.1)and(-.355,1.8)..(-.345,1.55);
+\begin{scope}[shift={(3.2,0)}]\LA \begin{scope}\clip\Lat;\fill[co](-2,1.6)--(.05,1.5)--(1.1,2.81)--(1.1,3.2)--(-2,3.2)--cycle;\end{scope}\draw[fi]\hf;\draw[fi]\of;\end{scope}
+\node[s,cicmaccent,anchor=north] at (1.6,-.12) {lost: ascending aorta};\end{scope}
+% RML
+\begin{scope}[shift={(0,-4.75)}]\node[font=\bfseries,anchor=base] at (1.6,3.2) {Right middle};
+\PA \begin{scope}\clip\Rlung;\fill[co](-1.36,1.5)--(-.3,1.5)--(-.3,.5)--(-.5,.52)--(-1.36,1.12)--cycle;\end{scope}\draw[fi](-1.33,1.5)--(-.36,1.5);\draw[lost](-.36,1.42)..controls(-.52,1.2)and(-.56,.85)..(-.43,.54);
+\begin{scope}[shift={(3.2,0)}]\LA \begin{scope}\clip\Lat;\fill[co](-2,1.6)--(.05,1.5)--(-1.2,.12)--(-2,.12)--cycle;\end{scope}\draw[fi]\hf;\draw[fi]\of;\end{scope}
+\node[s,cicmaccent,anchor=north] at (1.6,-.12) {lost: right heart border};\end{scope}
+% RLL
+\begin{scope}[shift={(0,-9.5)}]\node[font=\bfseries,anchor=base] at (1.6,3.2) {Right lower};
+\PA \begin{scope}\clip\Rlung;\fill[co](-2,0) rectangle (0,1.15);\fill[cl](-2,1.15)--(-2,2.05)..controls(-1,2.2)..(-.35,2.0)--(-.2,1.15)--cycle;\end{scope}\draw[lost](-1.38,.18)..controls(-1.25,.5)and(-.85,.72)..(-.45,.52);
+\begin{scope}[shift={(3.2,0)}]\LA \begin{scope}\clip\Lat;\fill[co](1.1,2.81)--(.05,1.5)--(-1.2,.12)--(-1.2,-.3)--(2,-.3)--(2,2.81)--cycle;\end{scope}\draw[fi]\hf;\draw[fi]\of;\draw[lost](-.35,.84)..controls(0,.86)and(.28,.77)..(.5,.55)..controls(.75,.3)and(.88,.12)..(.96,0);\end{scope}
+\node[s,cicmaccent,anchor=north] at (1.6,-.12) {lost: right hemidiaphragm};\end{scope}
+% LUL
+\begin{scope}[shift={(7.6,0)}]\node[font=\bfseries,anchor=base] at (1.6,3.2) {Left upper};
+\PA \begin{scope}\clip\Llung;\fill[co](0,1.5) rectangle (2,3.2);\end{scope}\draw[lost](.34,1.82)..controls(.5,1.87)and(.5,2.18)..(.33,2.21);
+\begin{scope}[shift={(3.2,0)}]\LA \begin{scope}\clip\Lat;\fill[co](-2,1.6)--(.05,1.5)--(1.1,2.81)--(1.1,3.2)--(-2,3.2)--cycle;\end{scope}\draw[fi]\of;\end{scope}
+\node[s,cicmaccent,anchor=north] at (1.6,-.12) {lost: aortic knob};\end{scope}
+% LIN
+\begin{scope}[shift={(7.6,-4.75)}]\node[font=\bfseries,anchor=base] at (1.6,3.2) {Lingula};
+\PA \begin{scope}\clip\Llung;\fill[co](0,1.5)--(1.33,1.5)--(1.36,1.12)--(1.0,.5)--(.8,.3)--(0,.3)--cycle;\end{scope}\draw[lost](.4,1.6)..controls(.62,1.3)and(.96,.8)..(.95,.52);
+\begin{scope}[shift={(3.2,0)}]\LA \begin{scope}\clip\Lat;\fill[co](-2,1.6)--(.05,1.5)--(-1.2,.12)--(-2,.12)--cycle;\end{scope}\draw[fi]\of;\end{scope}
+\node[s,cicmaccent,anchor=north] at (1.6,-.12) {lost: left heart border};\end{scope}
+% LLL
+\begin{scope}[shift={(7.6,-9.5)}]\node[font=\bfseries,anchor=base] at (1.6,3.2) {Left lower};
+\PA \begin{scope}\clip(0,0) rectangle (2,3);\fill[co](.17,.4)--(.95,.45)..controls(1.15,.45)and(1.3,.35)..(1.4,.05)--(1.37,1.15)--(.17,1.15)--cycle;\end{scope}\begin{scope}\clip\Llung;\fill[cl](2,1.15)--(2,2.05)..controls(1,2.2)..(.35,2.0)--(.35,1.15)--cycle;\end{scope}\draw[lost](1.38,.12)..controls(1.3,.35)and(1.15,.45)..(.95,.45)..controls(.7,.4)and(.5,.38)..(.3,.39);\draw[lost](.2,1.75)--(.2,.5);
+\begin{scope}[shift={(3.2,0)}]\LA \begin{scope}\clip\Lat;\fill[co](1.1,2.81)--(.05,1.5)--(-1.2,.12)--(-1.2,-.3)--(2,-.3)--(2,2.81)--cycle;\end{scope}\draw[fi]\of;\draw[lost](-.35,.84)..controls(0,.86)and(.28,.77)..(.5,.55)..controls(.75,.3)and(.88,.12)..(.96,0);\end{scope}
+\node[s,cicmaccent,anchor=north] at (1.6,-.12) {lost: left hemidiaphragm and descending aorta};\end{scope}
+\foreach \x in {0,7.6}{\node[font=\small\bfseries,cicmgrey,anchor=base] at (\x,3.75) {PA};\node[font=\small\bfseries,cicmgrey,anchor=base] at (\x+3.2,3.75) {Lateral};}
+\node[font=\scriptsize,cicmgrey] at (-1.25,2.75) {R};\node[font=\scriptsize,cicmgrey] at (1.25,2.75) {L};
+\node[font=\scriptsize,cicmgrey] at (1.98,2.3) {front};\node[font=\scriptsize,cicmgrey] at (4.42,2.3) {back};
+\begin{scope}[shift={(.6,-10.75)}]\fill[co](0,0) rectangle (.45,.26);\node[s,anchor=west] at (.5,.13) {\strut consolidation};
+\fill[cl](3.1,0) rectangle (3.55,.26);\node[s,anchor=west] at (3.6,.13) {\strut superior segment};
+\draw[fi](6.7,.13)--(7.3,.13);\node[s,anchor=west] at (7.35,.13) {\strut fissure};
+\draw[lost](9.1,.13)--(9.6,.13);\node[s,anchor=west] at (9.7,.13) {\strut border lost};\end{scope}
+\end{tikzpicture}
+\end{document}

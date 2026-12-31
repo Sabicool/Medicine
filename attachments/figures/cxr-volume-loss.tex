@@ -1,0 +1,16 @@
+% Left lower lobe collapse. Films: LITFL CXR case 016, CC BY-NC-SA 4.0
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{graphicx}
+\begin{document}
+\definecolor{mark}{HTML}{FF5470}
+\begin{tikzpicture}[x=.0064453cm,y=-.0064453cm,mk/.style={draw=mark,line width=1.3pt}]
+\foreach \x/\f/\t in {0/litfl-cxr-016/Collapsed,784/litfl-cxr-016/Marked,1568/litfl-cxr-016-repeat/Re-expanded}{\node[inner sep=0,anchor=north west] at (\x,0) {\includegraphics[width=4.95cm]{\f.jpg}};\node[font=\small\bfseries,anchor=south] at (\x+384,-10) {\strut\t};}
+\begin{scope}[shift={(784,0)}]
+\draw[mk] plot[smooth] coordinates {(515,369)(544,447)(570,518)(606,622)(637,706)(653,777)};
+\draw[mk,dashed] plot[smooth] coordinates {(254,557)(245,609)(245,661)(255,706)};
+\draw[mk,->] (259,635)--(339,635);
+\end{scope}
+\node[font=\footnotesize,cicmaccent,anchor=north,align=center] at (1168,960) {solid: edge of the collapsed lobe\\dashed: usual right heart border};
+\end{tikzpicture}
+\end{document}

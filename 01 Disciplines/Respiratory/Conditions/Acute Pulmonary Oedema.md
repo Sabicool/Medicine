@@ -57,7 +57,8 @@ slides: true
 	- Thickening of interlobar fissures
 	- Bat wing oedema is alveolar oedema in a non-gravity-dependent distribution; usually seen in hyper-acute heart failure (e.g. acute mitral incompetence due to papillary muscle rupture)
 
-![[Pasted image 20241219222130.png]]
+![[heart-failure-cxr-signs.svg|Chest X-ray signs of heart failure]] ^fig-heart-failure-cxr
+
 ## Point of Care Ultrasound[^1]
 ![[Pasted image 20251028203758.png|300]]![[Pasted image 20251109172142.png|300]]
 - B lines seen on lung ultrasound

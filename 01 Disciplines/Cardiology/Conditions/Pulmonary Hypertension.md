@@ -5,4 +5,6 @@ Rotations:
 date: 2025-01-25
 ---
 - Can have a tall P wave in ECG lead II due to right atrial enlargement
-	- ![[Pasted image 20250125202854.png]]
+	- ![[ecg-p-pulmonale.jpg|P pulmonale. LITFL ECG Library, CC BY-NC-SA 4.0]]
+# Sources
+- [LITFL right atrial enlargement](https://litfl.com/right-atrial-enlargement-ecg-library/)

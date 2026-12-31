@@ -1,0 +1,16 @@
+% Respiratory sinus arrhythmia. ECG: LITFL, CC BY-NC-SA 4.0
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{graphicx}
+\begin{document}
+\begin{tikzpicture}[x=.0125cm,y=-.0125cm]
+\node[inner sep=0,anchor=north west] at (0,0) {\includegraphics[width=15cm,trim=0 0 0 455,clip]{litfl-ecg-sinus-arrhythmia.jpg}};
+\foreach \a/\b/\t in {42/117/a,117/216/b,216/336/c,336/438/d,438/531/e,531/612/f,612/682/g,682/757/h,757/832/i,832/911/j,911/1029/k,1029/1139/l} \draw[thin,cicmgrey] (\a,20)--(\a,-14);
+\draw[thin,<->,cicmblue] (218,-6)--(334,-6); \draw[thin,<->,cicmblue] (913,-6)--(1027,-6);
+\draw[thin,<->,cicmaccent] (614,-6)--(680,-6);
+\node[font=\footnotesize,cicmblue,anchor=south] at (276,-12) {longer R--R}; \node[font=\footnotesize,cicmblue,anchor=south] at (970,-12) {longer R--R};
+\node[font=\footnotesize,cicmaccent,anchor=south] at (647,-12) {shorter R--R};
+\draw[cicmblue,line width=1pt,decorate,decoration={brace,mirror,amplitude=4pt}] (120,108)--(436,108); \node[font=\small,cicmblue,anchor=north] at (278,120) {rate slows: expiration};
+\draw[cicmaccent,line width=1pt,decorate,decoration={brace,mirror,amplitude=4pt}] (533,108)--(909,108); \node[font=\small,cicmaccent,anchor=north] at (721,120) {rate rises: inspiration};
+\end{tikzpicture}
+\end{document}

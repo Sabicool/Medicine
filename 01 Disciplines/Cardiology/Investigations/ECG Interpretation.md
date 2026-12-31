@@ -46,7 +46,7 @@ tags:
 		- Leads aVL and aVR switch places
 		- Lead aVF remains unchanged
 		- In comparison to dextrocardia, it has normal R-wave progression
-		![[Pasted image 20251225143355.png]]	
+		![[Pasted image 20251225143355.png|Left and right arm lead reversal. LITFL ECG Library, CC BY-NC-SA 4.0]]	
 ## P Wave
 - P wave configurations in lead II:![[Pasted image 20250125174339.png]]
 	- P mitrale => left atrial enlargement
@@ -127,7 +127,7 @@ $$
 > - ST depression maximal in leads V1-4 without progression to V5-6 is highly concerning for a posterior OMI and can be considered to be posterior MI even in the absence of ST elevation in V7-9
 > 	- This is because of poor conduction through the aerated lung
 > 
-> ![[posterior omi v1-3.png]]
+> ![[ecg-posterior-mi.jpg|Posterior MI with ST depression in V1-3. LITFL ECG Library, CC BY-NC-SA 4.0]]
 
 - Inferior MI involving the right ventricle ECG features:
 	- ST elevation in lead III > lead II
@@ -147,11 +147,11 @@ $$
 - Wellen's snydrome
 	- ECG features: deeply inverted or biphasic T waves in V2-3
 	- ![[vDqa5N5as-o3h6fD2Zzc8i9Dexbm1I2EJpp4EI8JYSx2D3IoaR9VemI0rq8bfhFKzHoMq2hUhhRpuXKlQjX0Rw3UfZPTuQZcqG95GwFVzUdBb-JURLa5a0gSVUfc5nvZ.png]]
-	- ![[ImaXkD5erz0MqNyVRqpCG8Xy558tEKB5_HIZpI93kFAL9AH5r8_viGwuxFsck0t5d50A3OE9n0nz9A2thIcD_1OokVI8YZ3rC4hajBjh9mxqyArIF818qvFHUyTJo9gJ.png]]
-	- ![[K7r2l45ttL41LEYz_nkBIKtOuyJDgId3JXPP04iYJ1v-mzhxNY6QD4598NDPTNcdbN34sgJagVvbiGhUU4hSq_V9TR-boV1JzsqnEn6i_H-7_6Nws5XMt6Ldk8omH4pu.png]]
+	- ![[ecg-wellens-inverted.jpg|Deeply inverted T waves. LITFL ECG Library, CC BY-NC-SA 4.0]]
+	- ![[ecg-wellens-biphasic.jpg|Biphasic T waves. LITFL ECG Library, CC BY-NC-SA 4.0]]
 	- Highly specific for critical stenosis of the proximal LAD and often do poorly with medical therapy
 	- However do not mix with the right ventricular strain pattern:
-		- ![[lIpKDlx_Qdvkt6zAxoI4suVeb_OuIAQ1r3y9OZbtlnCSps3pxGeXmnDJPw-MLTu_sp1dyCFtKvPPCVVMScWB-A0PlahYx4DdXaGU31bnw0ivn6AWwCiTfgQZjyjJXj-j.png]]
+		- ![[ecg-rv-strain.jpg|Right ventricular strain in massive PE. LITFL ECG Library, CC BY-NC-SA 4.0]]
 - ST and T wave changes in LBBB/paced rhythms
 	- ![[5tBriKSEHBkUMBHC14AMkqpTNzVZ_GW6wOQo6HZC6Ve07mUPwjcZGYpGV1LOpHcrFQJyAzhcpY1YLv0xk1s2kQqvpE9ONZoYhx0qG1udEfbXSUtBGYG9xxLq2Qx5ypv-.png]]
 	- ![[mWIdptGF9fX9PPoSk9TeeLEu58onxuNUoR2g-RgjNMqbFdEXnc8DMm8a-ttCsgB6slSkIZufyEqEQEFkCdwdD-00vfirSfSY5DHRUUonJ0pP6pls4hfsdS16cgmObKMB.png]]
@@ -160,7 +160,7 @@ $$
 		- Widespread ST depression in mostly leads I, II and V4-6
 		- ST elevation in aVR ≥1mm
 		- ST elevation in aVR ≥ V1
-	- ![[UQERHI4Q2hbqIaOcCNMJYYS7CHr6V8rEK2wuqhxRtZmYP9Az0xMn2XAcEkOxN4mkL-ik_3Lh6SSIa-9_7o3qBH7Tm6CBmzd0_c9oIOv_3C9HoVRSjrfscPn_AkdUBeva.png]]
+	- ![[ecg-diffuse-st-depression.svg|Widespread ST depression with ST elevation in aVR. ECG from LITFL ECG Library, CC BY-NC-SA 4.0, annotated]]
 - Other ECG patterns:
 	- ST depression in 2 or more precordial leads may indicate transmural posterior injury
 	- Hyperacute T-wave changes may be observed in the early phase of STEMI
@@ -170,8 +170,12 @@ $$
 ## Sinus Node Dysfunction
 ### Sinus Arrhythmia
 https://www.youtube.com/watch?v=H6yTQm2h8dc
-![[Pasted image 20250105125426.png]]
-![[Pasted image 20250105125554.png]]
+- The P-P interval normally varies slightly between beats; sinus arrhythmia is when the shortest and longest differ by >10%
+- Respiratory (common): the rate rises with inspiration and slows with expiration
+- Non-respiratory (uncommon): unrelated to respiration, with no discernible pattern
+
+![[ecg-sinus-arrhythmia.svg|Sinus arrhythmia, with the expected respiratory phases marked. ECG from LITFL ECG Library, CC BY-NC-SA 4.0, annotated]] ^fig-sinus-arrhythmia
+
 - Note that all the P waves as the same morphology indicating that they likely originate from the same area/place
 ### SA Nodal Exit Block
 - Depolorisation of the SA node itself does not produce any discernable ECG features
@@ -199,3 +203,6 @@ https://www.youtube.com/watch?v=H6yTQm2h8dc
 	- Chamber can generate more current and larger voltage => ECG wave increases in amplitude
 	- A larger percentage of the total electrical current can move through the expanded temperature resulting in a shift of the axis
 # Other Cardiac Conditions
+
+# Sources
+- LITFL ECG Library: [limb lead reversal](https://litfl.com/ecg-limb-lead-reversal-ecg-library/), [posterior MI](https://litfl.com/posterior-myocardial-infarction-ecg-library/), [Wellens syndrome](https://litfl.com/wellens-syndrome-ecg-library/), [right ventricular strain](https://litfl.com/right-ventricular-strain-ecg-library/), [myocardial ischaemia](https://litfl.com/myocardial-ischaemia-ecg-library/), [sinus arrhythmia](https://litfl.com/sinus-arrhythmia-ecg-library/)

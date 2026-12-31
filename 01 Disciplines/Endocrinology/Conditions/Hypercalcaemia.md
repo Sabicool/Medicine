@@ -82,7 +82,7 @@ slides: true
 - Renal: Polyuria, dehydration, stones
 - ECG Changes
 	- Shortened QT interval 
-		- ![[Pasted image 20251025171922.png]]
+		- ![[Pasted image 20251025171922.png|Short QT interval in hypercalcaemia. LITFL ECG Library, CC BY-NC-SA 4.0]]
 	- Osborne J waves
 		- ![[Pasted image 20251025140406.png]]
 # Investigations

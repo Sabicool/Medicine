@@ -3,14 +3,14 @@ Rotations:
   - "[[02 Rotations/Emergency Medicine|Emergency Medicine]]"
   - "[[02 Rotations/Intensive Care Unit|Intensive Care Unit]]"
   - "[[02 Rotations/Respiratory|Respiratory]]"
-date: 2026-05-07
+date: 2026-12-31
 tags:
   - notes
 figureCount: 49
 ---
 # Anatomy
 <figure style="text-align: center;">
-  <img src="Pasted image 20260321200724.png" width=”75%”>
+  <img src="Pasted image 20260321200724.png" width="75%">
 </figure>
 <figure style="text-align: center;">
   <img src="Pasted image 20260321200743.png" width="75%">
@@ -20,6 +20,7 @@ figureCount: 49
 </figure>
 <figure style="text-align: center;">
   <img src="Pasted image 20260321200849.png">
+  <figcaption>Normal chest X-ray anatomy (all four images). Tor Ercleve, LITFL, CC BY-NC-SA 4.0</figcaption>
 </figure>
 
 # Approach
@@ -105,8 +106,8 @@ Suggested by:
 Typically bilateral, multifocal and relatively symmetric; usually indicative of prior asbestos exposure.
 
 <figure style="text-align: center;">
-  <img src="Pasted image 20260320232004.png">
-  <figcaption><b>Figure 5.</b> Different examples of pleural plaques</figcaption>
+  <img src="cxr-pleural-plaques.svg">
+  <figcaption><b>Figure 5.</b> Calcified pleural plaques, plain and traced. Film from LITFL, CC BY-NC-SA 4.0, annotated</figcaption>
 </figure>
 
 ## Fields
@@ -121,15 +122,16 @@ Defined as <9 posterior ribs. Can be due to: poor inspiratory effort, suboptimal
 #### Hyperinflation
 Subjective impression that total lung capacity is likely increased based upon number of ribs seen, flattening of the diaphragms, and diffusely increased lucency of the lungs. Seen in COPD and [[Asthma Exacerbation|asthma only during exacerbations]].
 <figure style="text-align: center;">
-  <img src="Pasted image 20260320233112.png" width="50%">
-  <figcaption><b>Figure 7.</b> Example of hyperinflation</figcaption>
+  <img src="cxr-hyperinflation.jpg" width="50%">
+  <figcaption><b>Figure 7.</b> Hyperinflation in emphysema due to alpha-1 antitrypsin deficiency. James Heilman, CC BY-SA 3.0</figcaption>
 </figure>
 
 #### Alveolar (Airspace) Opacities
 Due to fluid accumulation within the alveoli and terminal bronchioles; fluid may be oedema, pus, or blood. Opacities are hazy with poorly defined margins but can respect lobar boundaries (unless diffuse).
 
 <figure style="text-align: center;">
-  <img src="Pasted image 20260320233748.png" width="50%">
+  <img src="cxr-alveolar-oedema.jpg" width="50%">
+  <figcaption>Acute pulmonary oedema. Frank Gaillard and Jeremy Jones, CC BY-SA 3.0</figcaption>
 </figure>
 
 Differentials are divided into cardiogenic and non-cardiogenic pulmonary oedema (see [[Acute Pulmonary Oedema]]). Non-cardiogenic pulmonary oedema defines a spectrum between acute lung injury and acute respiratory distress syndrome.
@@ -162,9 +164,21 @@ Further described based on pattern:
 <figure style="text-align: center;">
   <img src="Pasted image 20260320235450.png">
 </figure>
-<figure style="text-align: center;">
-  <img src="Pasted image 20260320235521.png">
-</figure>
+
+<div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px;">
+  <figure style="text-align: center;">
+    <img src="cxr-reticular.jpg" style="width: 100%;">
+    <figcaption>Reticular: amiodarone-induced fibrosis. James Heilman, CC BY-SA 3.0</figcaption>
+  </figure>
+  <figure style="text-align: center;">
+    <img src="cxr-nodular.jpg" style="width: 100%;">
+    <figcaption>Nodular: silicosis. Hellerhoff, CC BY-SA 3.0</figcaption>
+  </figure>
+  <figure style="text-align: center;">
+    <img src="cxr-reticulonodular.jpg" style="width: 100%;">
+    <figcaption>Reticulonodular: pulmonary fibrosis. LITFL, CC BY-NC-SA 4.0</figcaption>
+  </figure>
+</div>
 
 **Differentials**
 *Predominantly reticular:* idiopathic pulmonary fibrosis, connective tissue disorders (e.g. scleroderma, rheumatoid arthritis), atypical pneumonia, idiopathic interstitial pneumonia, asbestosis, chronic aspiration, pulmonary drug toxicity (e.g. nitrofurantoin), sarcoidosis, chronic hypersensitivity pneumonitis
@@ -195,18 +209,24 @@ Further described based on pattern:
 
 ![[Pasted image 20260321130830.png]]
 
+<figure style="text-align: center;">
+  <img src="lobar-pneumonia-locations.svg">
+  <figcaption>Location of each lobar pneumonia on PA and lateral films, with the border lost</figcaption>
+</figure>
+
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
   <figure style="text-align: center;">
-    <img src="Pasted image 20260321130958.png" style="width: 100%;">
-    <figcaption><b>Figure 21.</b> Right middle lobar pneumonia. Note silhouette sign of right heart border, horizontal and oblique fissures, presence of air bronchograms and the clear costophrenic angle.</figcaption>
+    <img src="cxr-rml-pneumonia.jpg" style="width: 100%;">
+    <figcaption><b>Figure 21.</b> Right middle lobar pneumonia. Note silhouette sign of right heart border, sharp upper margin at the horizontal fissure and the clear costophrenic angle. Hellerhoff, CC BY-SA 3.0</figcaption>
   </figure>
   <figure style="text-align: center;">
-    <img src="Pasted image 20260321132805.png" style="width: 100%;">
-    <figcaption><b>Figure 22.</b> Left lower lobar pneumonia. Note silhouette sign of the left diaphragm.</figcaption>
+    <img src="cxr-lll-pneumonia-pa.jpg" style="width: 49%;">
+    <img src="cxr-lll-pneumonia-lateral.jpg" style="width: 49%;">
+    <figcaption><b>Figure 22.</b> Left lower lobar pneumonia of the superior segment. The left heart border and diaphragm are preserved, and the lateral shows the consolidation posteriorly. LITFL, CC BY-NC-SA 4.0</figcaption>
   </figure>
   <figure style="text-align: center;">
-    <img src="Pasted image 20260321132915.png" style="width: 100%;">
-    <figcaption><b>Figure 23.</b> Bronchopneumonia. Note bilateral lower zone opacification with no sharply demarcated borders and nil air bronchograms.</figcaption>
+    <img src="cxr-patchy-pneumonia.png" style="width: 100%;">
+    <figcaption><b>Figure 23.</b> Patchy left lower zone pneumonia with no sharply demarcated borders. Hellerhoff, CC BY-SA 3.0</figcaption>
   </figure>
   <figure style="text-align: center;">
     <img src="Pasted image 20260321133230.png" style="width: 100%;">
@@ -220,8 +240,8 @@ Well circumscribed, generally round density smaller than 3 cm in diameter.
 - Most result in no apparent changes on chest X-ray
 - Rarely, large PE can result in one of several eponymous findings
 <figure style="text-align: center;">
-  <img src="Pasted image 20260321140526.png" width="50%">
-  <figcaption><b>Figure 27.</b> Hamptom's hump. May take months to resolve.</figcaption>
+  <img src="cxr-hampton-hump.jpg" width="50%">
+  <figcaption><b>Figure 27.</b> Hampton's hump (circled). May take months to resolve. Hellerhoff, CC BY-SA 3.0</figcaption>
 </figure>
 <figure style="text-align: center;">
   <img src="Chest X-ray 2026-03-21 14.06.41.excalidraw.svg" width="50%">
@@ -237,7 +257,8 @@ Well circumscribed, generally round density smaller than 3 cm in diameter.
 ![[Pasted image 20260321141842.png]]
 
 <figure style="text-align: center;">
-  <img src="Pasted image 20260321195130.png">
+  <img src="cxr-volume-loss.svg">
+  <figcaption>Volume loss from left lower lobe atelectasis, before and after re-expansion. The collapsed lobe forms a sail shape behind the heart. Films from LITFL, CC BY-NC-SA 4.0, annotated</figcaption>
 </figure>
 
 <figure style="text-align: center;">
@@ -254,7 +275,7 @@ Well circumscribed, generally round density smaller than 3 cm in diameter.
 		- Mediastinal shift towards the side of collapse
 		- Juxtaphrenic peak sign (particularly with upper lobe collapse)
 
-![[Pasted image 20260322110038.png|Chest X-ray. ICU One Pager by Nick Mark (onepagericu.com), CC BY-SA 3.0]]
+![[Pasted image 20260322110038.png|Radiographic signs of lobar collapse. ICU One Pager by Nick Mark (onepagericu.com), CC BY-SA 3.0]]
 
 <figure style="text-align: center;">
   <img src="Pasted image 20260321142224.png" width="75%">
@@ -265,16 +286,13 @@ Well circumscribed, generally round density smaller than 3 cm in diameter.
   <figcaption><b>Figure 31.</b> RML atelactsis. Usually has minimal impact on surrounding structures and may only be noticeable on PA/AP film by its reduction of overall right lung volume. Much easier to identify on a lateral film</figcaption>
 </figure>
 <figure style="text-align: center;">
-  <img src="Pasted image 20260321143002.png" width="75%">
-  <figcaption><b>Figure 32.</b> RLL atelactasis. Forms a wedge shaped opacity behind the right atrium.</figcaption>
+  <img src="cxr-rll-atelectasis.jpg" width="50%">
+  <figcaption><b>Figure 32.</b> RLL atelectasis. Forms a wedge shaped opacity behind the right atrium. Hellerhoff, CC BY-SA 3.0</figcaption>
 </figure>
 <figure style="text-align: center;">
-  <img src="Pasted image 20260321144212.png" width="75%">
-  <figcaption><b>Figure 33.</b> LUL atelactasis</figcaption>
-</figure>
-<figure style="text-align: center;">
-  <img src="Pasted image 20260321144310.png" width="75%">
-  <figcaption><b>Figure 34.</b> LLL atelactasis</figcaption>
+  <img src="cxr-lul-atelectasis-pa.jpg" width="45%">
+  <img src="cxr-lul-atelectasis-lateral.jpg" width="30%">
+  <figcaption><b>Figure 33.</b> LUL atelectasis. The arrowheads on the lateral mark the border with the aerated lower lobe. Hellerhoff, CC BY-SA 3.0</figcaption>
 </figure>
 
 ## Lines, Tubes, Devices, Surgeries
@@ -313,8 +331,8 @@ Well circumscribed, generally round density smaller than 3 cm in diameter.
   <figcaption><b>Figure 38.</b> Deep brain stimulator</figcaption>
 </figure>
 <figure style="text-align: center;">
-  <img src="Pasted image 20260321145857.png" width="50%">
-  <figcaption><b>Figure 39.</b> Bilateral breast implant</figcaption>
+  <img src="cxr-breast-implants.jpg" width="50%">
+  <figcaption><b>Figure 39.</b> Bilateral breast implants. James Heilman, CC BY-SA 3.0</figcaption>
 </figure>
 
 <figure style="text-align: center;">
@@ -332,3 +350,6 @@ Well circumscribed, generally round density smaller than 3 cm in diameter.
 # Sources
 - [Interpreting Chest X-Rays - YouTube](https://www.youtube.com/playlist?list=PLYojB5NEEakU6vTUAoUeVhgRzQgaoSnFi)
 - [Chest Xray Interpretation](https://derangedphysiology.com/main/required-reading/radiology-intensive-care/Chapter-104/chest-xray-interpretation-icu)
+- LITFL: [normal chest X-ray](https://litfl.com/normal-chest-x-ray/), CXR cases [016](https://litfl.com/cxr-case-016/), [028](https://litfl.com/cxr-case-028/), [079](https://litfl.com/cxr-case-079/) and [128](https://litfl.com/cxr-case-128/)
+- [Radiographic signs of lobar collapse — ICU One Pager](https://onepagericu.com)
+- Wikimedia Commons: [hyperinflation](https://commons.wikimedia.org/wiki/File:Anti1Tripsine.PNG), [pulmonary oedema](https://commons.wikimedia.org/wiki/File:AP_portable_CXR_of_a_patient_in_acute_pulmonary_oedema.jpg), [reticular](https://commons.wikimedia.org/wiki/File:IPF_amiodarone.JPG), [nodular](https://commons.wikimedia.org/wiki/File:Silikose_im_Roentgenbild.jpg), [RML pneumonia](https://commons.wikimedia.org/wiki/File:Mittellappenpneumonie.jpg), [patchy pneumonia](https://commons.wikimedia.org/wiki/File:03-01-Infiltrat_Ausgang.png), [Hampton's hump](https://commons.wikimedia.org/wiki/File:Hampton_hump_bei_schwerer_Lungenembolie_-_Roe_Thorax.jpg), [RLL atelectasis](https://commons.wikimedia.org/wiki/File:Unterlappenatelektase_rechts_pa.jpg), LUL atelectasis ([PA](https://commons.wikimedia.org/wiki/File:Oberlappenatelektase_links_pa.jpg), [lateral](https://commons.wikimedia.org/wiki/File:Oberlappenatelektase_links_seitlich.jpg)), [breast implants](https://commons.wikimedia.org/wiki/File:BreastImplant09.JPG)

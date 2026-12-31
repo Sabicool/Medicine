@@ -25,20 +25,22 @@ aliases:
 - Regular tachycardia ~140-280 bpm
 - Narrow QRS complexes (<120ms) unless there is a co-existing bundle branch block, accessory pathway, or rate related aberrant conduction
 - P waves if visible exhibit retrograde conduction with P-wave inversion in leads II, III, aVF; they may be buried within or visible after the QRS complex (very rarely before) causing a pseudo R' or S wave
-![[Pasted image 20250329003842.png]]
+![[ecg-avnrt-pseudo-r.png|Pseudo R' waves in V1-2. LITFL ECG Library, CC BY-NC-SA 4.0]]
 
-![[Pasted image 20250329004228.png]]
+![[Pasted image 20250329004228.png|AVNRT. LITFL ECG Library, CC BY-NC-SA 4.0]]
 - Narrow complex tachycardia at 150 bpm with no visible P waves
 - Pseudo R' waves in V1-2
 
 
 > [!NOTE] ST Depression in AVNRT
 > Widespread ST depression is a common ECG finding in AVNRT and does not necessarily indicate myocardial ischaemia, provided the changes resolve once the rhythm is sinus
-> ![[Pasted image 20250329004418.png]]
+> ![[Pasted image 20250329004418.png|AVNRT with widespread ST depression. LITFL ECG Library, CC BY-NC-SA 4.0]]
 > After resolution of the AVNRT:
-> ![[Pasted image 20250329004452.png]]
+> ![[Pasted image 20250329004452.png|Sinus rhythm after the AVNRT resolved. LITFL ECG Library, CC BY-NC-SA 4.0]]
 > - Here there is residual ST depression in inferior and lateral leads (V4-6) => patient had rate-related myocardial ischaemia
 
 ![[AV Re-entry Tachycardia#Differentiating orthodromic AVRT and AVNRT|AVRT]]
 # Management
 - See [[Supraventricular Tachycardia#Management|SVT Management]]
+# Sources
+- [LITFL SVT ECG library](https://litfl.com/supraventricular-tachycardia-svt-ecg-library/)
