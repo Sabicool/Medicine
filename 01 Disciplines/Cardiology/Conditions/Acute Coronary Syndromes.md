@@ -153,19 +153,22 @@ Anticoagulation after thrombolysis, using either enoxaparin (IV then SC) or hepa
 As from: [PACSA STEMI Flowchart](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0019/824140/PACSA-STEMI-Reperfusion-flow-chart-SAMPLE.pdf), updated September 2025. Only the tenecteplase cut-off changed to 70 years, so clopidogrel and enoxaparin still change at 75 years
 # NSTEACS
 ## Assessment
-The Emergency Department Assessment of Chest Pain Score (EDACS) is used to identify low risk patients. It shouldn't be used if there are any features highly suggestive of cardiac ischaemia, since these patients are treated as high risk. The score is added up from the column for the patient's age, and a total of <16 is low risk:
+- The Emergency Department Assessment of Chest Pain Score (EDACS) is used to identify low risk patients
+	- It shouldn't be used if there are any features highly suggestive of cardiac ischaemia, since these patients are treated as high risk
+- The score is added up from the column for the patient's age, and a total of <16 is low risk:
 
-| | 18-50 years | ≥51 years |
-|---|---|---|
-| **Male** | +6 | +6 |
-| **Diaphoresis** | +3 | +3 |
-| **Pain radiates to arm, shoulder, neck or jaw** | +5 | +5 |
-| **Pain reproduced by palpation** | -6 | -6 |
-| **Pain occurs or worsens with inspiration** | -4 | -4 |
-| **Age** | 18-45: +2<br>46-50: +4 | 51-55: +6<br>56-60: +8<br>61-65: +10<br>66-70: +12<br>71-75: +14<br>76-80: +16<br>81-85: +18<br>≥86: +20 |
-| **History** | +4 (once only) if either:<br>Previous AMI, CABG or PCI<br>≥3 of current smoker, diabetes, hyperlipidaemia, hypertension or family history of early IHD | Not scored, since age outweighs the other risk factors |
+|                                                 | 18-50 years                                                                                                                                            | ≥51 years                                                                                                |
+| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------- |
+| **Male**                                        | +6                                                                                                                                                     | +6                                                                                                       |
+| **Diaphoresis**                                 | +3                                                                                                                                                     | +3                                                                                                       |
+| **Pain radiates to arm, shoulder, neck or jaw** | +5                                                                                                                                                     | +5                                                                                                       |
+| **Pain reproduced by palpation**                | -6                                                                                                                                                     | -6                                                                                                       |
+| **Pain occurs or worsens with inspiration**     | -4                                                                                                                                                     | -4                                                                                                       |
+| **Age**                                         | 18-45: +2<br>46-50: +4                                                                                                                                 | 51-55: +6<br>56-60: +8<br>61-65: +10<br>66-70: +12<br>71-75: +14<br>76-80: +16<br>81-85: +18<br>≥86: +20 |
+| **History**                                     | +4 (once only) if either:<br>Previous AMI, CABG or PCI<br>≥3 of current smoker, diabetes, hyperlipidaemia, hypertension or family history of early IHD | Not scored, since age outweighs the other risk factors                                                   |
 
 As from [PASCA ACS Checklist](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0020/824141/Pathway-for-Acute-Coronary-syndrome-Assessment-PACSA-Checklist-SAMPLE.pdf)
+- Also see: [Emergency Department Assessment of Chest Pain Score (EDACS) Calculator - MDCalc](https://www.mdcalc.com/calc/1858/emergency-department-assessment-chest-pain-score-edacs)
 ## Acute Management
 - Perform serial ECGs immediately and after 6-8 hours or every 15 minutes if the pain is continuing. Also perform ECG each time a troponin is taken
 - Perform high sensitivity troponin (more commonly used) at 0 hours and repeat at 1-3 hours; PACSA uses 0 and 2 hours
