@@ -4,7 +4,7 @@ Rotations:
   - "[[Intensive Care Unit]]"
 date: 2026-06-19
 ---
-![[Pasted image 20260415225851.png]]
+![[Pasted image 20260415225851.png|Capnography. ICU One Pager by Nick Mark (onepagericu.com), CC BY-SA 3.0]]
 # Sampling
 - Sampling of the exhaled gas can be doneby mainstram (in-line) detectors or side-stream detectors
 	- Side stream detectors may take a few seconds to change

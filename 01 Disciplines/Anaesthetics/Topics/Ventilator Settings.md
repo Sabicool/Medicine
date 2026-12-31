@@ -45,10 +45,6 @@ $$
 		- Uncontrolled volume may result in "volutrauma" (overdistension)
 		- A high early inspiratory flow may breach the pressure limit if airway resistance is high
 
-![[Pasted image 20260419203246.png]]
-
-![[Pressure control modes of ventilation 2.jpg]]
-
 - **Volume control** gives a more stable minute ventilation, keeping $P_\text{a}\ce{CO2}$ at the desired level
 	- Advantages:
 		- Guaranteed tidal volumes produces a more stable minute volume
@@ -59,9 +55,8 @@ $$
 		- Recruitment may be poorer in lung units with poor compliance
 		- In the presence of a leak, the mean airway pressure may be unstable
 		- Insufficient flow may give rise to patient-ventilator dyssynchrony
-![[Pasted image 20260419203227.png]]
 
-![[volume controlled mode of ventilation.jpg]]
+![[vent-control-variable.svg|Volume control and pressure control in a normal lung and a poorly compliant lung]] ^fig-vent-control-variable
 
 # Targeting Scheme
 - **Set point:** the ventilator will try to achieve the parameter (control variable chosen)
@@ -93,8 +88,6 @@ $$
 	- The exact threshold value can be altered but is generally 1-2 L/min[^1]
 - Some machines indicate spontaneous respiratory effort by colouring the waveform
 
-![[pink indicator for patient-triggered breaths (SERVO-i).jpg]]
-
 - Advantages:
 	- Generally quite sensitive meaning that patient's work of breathing is not wasted on triggering the ventilator
 	- Allows the patient to have control over their minute volume
@@ -110,7 +103,7 @@ $$
 - Patient generates negative pressure
 - A typical pressure trigger threshold would be 1 cm $\ce{H2O}$
 
-![[Pressure triggering diagram.jpg]]
+![[vent-triggers.svg|Pressure and flow triggering, enlarged around the start of a breath]] ^fig-vent-triggers
 
 - Disadvantages
 	- Requires more effort to trigger the ventilator
@@ -124,7 +117,7 @@ $$
 
 - May decrease wasted effort by "predicting" the next respiratory effort but not widely available
 
-![[shape signal triggering.jpg]]
+![[vent-shape-signal.svg|Shape-signal triggering. A breath is delivered when actual flow crosses an offset copy of itself]] ^fig-vent-shape-signal
 
 ## Limit/Target Variable
 
@@ -132,8 +125,8 @@ $$
 - Common limit variables include pressure, flow and volume
 	- For example, continue holding this pressure or flow value (don't exceed it) during the rest of inspiration
 
-![[ventilator waveforms with different limit variables.jpg]]
-![[Pasted image 20260424100025.png]]
+![[vent-limit-variables.svg|Pressure, flow and volume as the limit variable. All three breaths are time cycled]] ^fig-vent-limit-variables
+
 ## Cycling Variable
 
 ### Time-Cycled
@@ -148,15 +141,15 @@ $$
 	- Unsuitable for lightly sedated and awake patients
 	- May result in patient-ventilator dyssynchrony particularly if the patient tries to exhale before the cycle time runs out
 
-![[pressure waveform change with active expiratory effort.jpg]]
+![[vent-active-expiration.svg|Pressure spike when the patient exhales before a time-cycled breath has finished]] ^fig-vent-active-expiration
 
-![[Pasted image 20260424125716.png]]
 ### Flow Cycled
 
 - The ventilator cycles into the expiratory phase once the flow has decreased to a predetermined value during inspiration
 	- Can be expressed as a fixed value in litres per minute or a percentage fraction of the peak flow rate
+	- Normally found in pressure support ventilation
 
-![[flow-cycled ventilation.jpg]]
+![[vent-cycling.svg|Time-cycled and flow-cycled breaths. With poor compliance the flow-cycled breath ends early, so the tidal volume is smaller]] ^fig-vent-cycling
 
 - In patients with **restrictive lung disease** (poor compliance), flow rate drops quickly → lower tidal volumes
 - In patients with **emphysema** (high compliance), flow rate drops slowly → higher tidal volumes
@@ -167,7 +160,6 @@ $$
 	- Tidal volumes may be poor in patients with poor lung compliance, resulting in inadequate minute volume
 	- Patient comfort depends on intelligent settings; inappropriately low or high settings could result in uncomfortably deep inspiration or "double triggering"
 
-![[Pasted image 20260424125807.png]]
 ### Pressure Cycled
 
 - Largely obsolete in the modern era
@@ -226,10 +218,7 @@ $$
 \ce{O2}\ \text{Delivery}\propto S_\text{a}\ce{O2}\times[\ce{Hb}]\times \text{Cardiac Output}
 $$
 
-<figure style="text-align: center;">
-  <img src="Pasted image 20260328170450.png" width="75%">
-  <figcaption><b>Figure 5.</b> Relationship between oxygen delivery and PEEP. There exists a sweet spot where an optimal PEEP delivers optimised oxygen delivery</figcaption>
-</figure>
+![[vent-peep-oxygen-delivery.svg|Relationship between oxygen delivery and PEEP. There exists a sweet spot where an optimal PEEP delivers optimised oxygen delivery]] ^fig-vent-peep-oxygen-delivery
 
 - In clinical practice: PEEP is set to the lowest value that allows $F_\text{i}\ce{O2}$ to be ≤ 60% with a minimum value of 5 cm of $\ce{H2O}$
 - The healthy lung should be ventilated with 5-8 cm of $\ce{H2O}$ of PEEP
@@ -248,24 +237,18 @@ $$
 ## Flow Shape/Contour
 
 - Describes the pattern of airflow during inspiration; set in volume-targeted ventilator modes
-	- Always decelerating shape in pressure-targeted modes as a consequence of lung mechanics
+	- Always decelerating shape in pressure-targeted modes as a consequence of lung mechanics (flow starts high to reach the set pressure, then falls as the lungs fill since less flow is needed to hold that pressure)
 
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
-  <figure style="text-align: center;">
-    <img src="Pasted image 20260328171020.png" style="width: 100%;">
-    <figcaption><b>Figure 6.</b> Decelerating flow contour</figcaption>
-  </figure>
-  <figure style="text-align: center;">
-    <img src="Pasted image 20260328171034.png" style="width: 100%;">
-    <figcaption><b>Figure 7.</b> Constant flow contour</figcaption>
-  </figure>
-</div>
+![[vent-flow-contours.svg|Flow contours at the same tidal volume and inspiratory time]] ^fig-vent-flow-contours
 
 | Contour | $P_{\text{peak}}$ | $P_{\text{mean}}$ | Dead space ($V_{\text{D}}$) | Auto-PEEP |
 | --- | --- | --- | --- | --- |
 | Decelerating | ↓ | ↑ | ↓ | More |
 | Constant | ↑ | ↓ | ↑ | Less |
-![[Pasted image 20260424130217.png]]
+
+- Sinusoidal flow is seen in patients who are breathing spontaneously or on CPAP
+- Accelerating flow isn't used in humans
+
 ## Inspiratory : Expiratory Ratio
 
 - Ratio between the amount of time spent in inspiration and expiration
@@ -281,7 +264,7 @@ $$
 - In PSV: generally outside of clinician control
 - A higher ratio (higher inspiratory time) results in ↑ $P_{\text{mean}}$ and higher risk of auto-PEEP and vice versa
 
-![[an example of an inspiratory phase which is too long.jpg]]
+![[vent-long-inspiration.svg|An inspiratory phase which is too long. Flow has stopped before the end of inspiration]] ^fig-vent-long-inspiration
 
 # Typical Initial Ventilator Settings
 

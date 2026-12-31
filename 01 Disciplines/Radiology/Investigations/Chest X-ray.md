@@ -254,7 +254,7 @@ Well circumscribed, generally round density smaller than 3 cm in diameter.
 		- Mediastinal shift towards the side of collapse
 		- Juxtaphrenic peak sign (particularly with upper lobe collapse)
 
-![[Pasted image 20260322110038.png]]
+![[Pasted image 20260322110038.png|Chest X-ray. ICU One Pager by Nick Mark (onepagericu.com), CC BY-SA 3.0]]
 
 <figure style="text-align: center;">
   <img src="Pasted image 20260321142224.png" width="75%">

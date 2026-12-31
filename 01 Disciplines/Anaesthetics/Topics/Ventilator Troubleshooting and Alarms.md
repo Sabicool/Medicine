@@ -20,7 +20,13 @@ Rotations:
 9. Use bedside ultrasound to diagnose pneumothorax and if confirmed, treat with **finger thoracostomy**
 10. If no pneumothorax, review the list of common causes
 
-![[Pasted image 20260414005005.png]]
+**Common causes:**
+- Displaced tube or mainstem intubation
+- Cuff leak or rupture
+- Tube obstruction, including ball valve obstruction
+- Barotrauma or pneumothorax
+- Auto-PEEP
+- Haemodynamic collapse after intubation, often from inadequate preload or sedatives, so give IV fluid (10 mL/kg) and/or adrenaline in 10–20 mcg boluses
 
 ## DOPES Mnemonic
 
@@ -79,9 +85,9 @@ P_peak - P_plateau > 5 cmH₂O (↑ peak only)?
   → OK to leave peak pressure limit high if Pplateau remains < 30 cmH₂O
 ```
 
-![[Pasted image 20260415215827.png]]
+![[Pasted image 20260415215827.png|High peak pressures. ICU One Pager by Nick Mark (onepagericu.com), CC BY-SA 3.0]]
 
-![[Pasted image 20260414225715.png]]
+![[vent-gas-trapping.svg|Dynamic hyperinflation on the flow waveform. The next breath starts before expiratory flow reaches zero]]
 
 ---
 

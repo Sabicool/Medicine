@@ -16,8 +16,9 @@ tags:
 	- The control variable: pressure vs. volume
 	- Breath sequence: spontaneous vs. mandatory
 	- Targeting scheme: set point, dual targeting, servo control, adaptive etc.
-# Continuous Mnadatory Ventilation (CMV)
-![[Pasted image 20260418193629.png]]
+# Continuous Mandatory Ventilation (CMV)
+
+![[vent-mode-cmv.svg|Continuous mandatory ventilation. Breaths come on time and the patient's efforts are ignored]] ^fig-vent-mode-cmv
 
 - The main feature is that it ignores attempts at breathing and all components of the respiratory phase delivered by the ventilator are mandatory (i.e. controlled by time)
 	- This means it is time triggered and typically time cycled
@@ -37,10 +38,7 @@ tags:
 - Control: flow (volume)
 - Cycling: time but can be volume cycled to avoid inspiratory pauses
 
-<figure style="text-align: center;">
-  <img src="Pasted image 20260328150712.png">
-  <figcaption><b>Figure 1.</b> Assist control. Note that the 1st, 3rd and 4th breaths are patient triggered with the second breath being time triggered.</figcaption>
-</figure>
+![[vent-mode-ac.svg|Assist control. The 1st, 3rd and 4th breaths are patient triggered and the 2nd is time triggered, but all get the same tidal volume]] ^fig-vent-mode-ac
 
 - Advantages
 	- Guarantees a minimum minute ventilation
@@ -51,7 +49,7 @@ tags:
 - Indications
 	- Critically ill patients requiring full ventilatory support and in whom fluctuations in $V_{\text{T}}$ is undesirable
 
-![[Pasted image 20260415224535.png]]
+![[Pasted image 20260415224535.png|Assist control. ICU One Pager by Nick Mark (onepagericu.com), CC BY-SA 3.0]]
 
 - For restrictive lung diseases, assist control with volume or pressure control is the mode of choice [@owensVentilatorBook2021]
 
@@ -59,7 +57,9 @@ tags:
 - Not continuously mandatory, the patient can decide their own respiratory rate and take a number of pressure supported breaths; the machine also gives a set number of mandatory breaths
 - Advantages:
 	- Guarantees a minimum minute ventilation
-![[Pasted image 20260418195327.png]]
+
+![[vent-mode-imv.svg|Intermittent mandatory ventilation. Mandatory breaths come on time, even on top of the patient's own breath]] ^fig-vent-mode-imv
+
 - Mandatory breaths are volume controlled
 - Mandatory breaths are time triggered and the pressure supported breaths are flow triggered
 - Time cycled but can be volume cycled to avoid inspiratory pauses
@@ -81,12 +81,7 @@ tags:
 	- Control: pressure
 	- Cycling: flow
 
-<figure style="text-align: center;">
-  <img src="Pasted image 20260328151410.png">
-  <figcaption><b>Figure 2.</b> SIMV (with pressure support). Note that the first and fourth breaths are synchronised pressure triggered fully supported breath with tidal volume set for ~600 mL. The second, third and fifth breaths are spontaneous non-synchronised breaths assisted with pressure support with 10 cm of water.</figcaption>
-</figure>
-
-![[SIMV.jpg]]
+![[vent-mode-simv.svg|SIMV with pressure support. The 1st and 4th breaths are mandatory with a set tidal volume, and the 4th is synchronised because the effort fell in the trigger window. The 2nd, 3rd and 5th are spontaneous breaths with pressure support]] ^fig-vent-mode-simv
 
 - User sets a rate and volume
 - There is a window of opportunity around each timed breath, during which a patient effort will be converted into a mandatory breath
@@ -115,10 +110,7 @@ tags:
 - Control: pressure
 - Cycling: time
 
-<figure style="text-align: center;">
-  <img src="Pasted image 20260328151929.png">
-  <figcaption><b>Figure 3.</b> Pressure Control Ventilation. Inspiratory pressure is set at 25cm of water. Flow starts high with each breath and rapidly declines (known as a decelerating flow contour).</figcaption>
-</figure>
+![[vent-mode-pcv.svg|Pressure control ventilation. Flow starts high with each breath and rapidly declines (known as a decelerating flow contour)]] ^fig-vent-mode-pcv
 
 - Indications
 	- Patients who are at a particularly high risk of barotrauma (i.e. those with low compliance)
@@ -126,17 +118,14 @@ tags:
 
 # Pressure Support Ventilation (PSV/SPONT)
 - The ventilator only controls the pressure support level and the rate, volume, cycling time etc are controlled by the patient
-	- You can only control the the pressure support value (indirectly controlling the tidal volume) and the flow cycling trigger (decreasing it will make the breath last longer)
+	- You can only control the pressure support value (indirectly controlling the tidal volume) and the flow cycling trigger (decreasing it will make the breath last longer)
 - There are no mandatory breaths; every breath must be triggered by the patient
 	- This mode is typically combined with SIMV as the non-mandatory component
 - Trigger: Pressure or flow
 - Control: Pressure
 - Cycling: Flow
 
-<figure style="text-align: center;">
-  <img src="Pasted image 20260328152917.png">
-  <figcaption><b>Figure 4.</b> Pressure support ventilation. The pressure support is set at ~15cm of water. Inspiration is terminated by the removal of pressure support once the flow drops to 25% of its maximum</figcaption>
-</figure>
+![[vent-mode-psv.svg|Pressure support ventilation. Inspiration ends once flow drops to 25% of its maximum]] ^fig-vent-mode-psv
 
 - Advantages:
 	- Probably the most comfortable mode for the awake, conscious patient
@@ -165,7 +154,8 @@ tags:
 	- The next breath is delivered at a calculated pressure depending on the compliance from the previous breath; if the controlled target volume is exceeded, the ventilator adjusts the flow rate so that the next breath the pressure is slightly lower
 - Using this data, it then determines the appropriate pressure level required to achieve the prescribed tidal volume
 - The main feature is that the lowest possible pressure to achieve the volume control target is applied
-![[Pasted image 20260419194520.png]]
+
+![[vent-mode-prvc.svg|Pressure-regulated volume control. Pressure is adjusted breath by breath until the target volume is reached]] ^fig-vent-mode-prvc
 
 - Advantages and disadvantages are similar to SIMV with the added benefits from PCV
 - Advantages:

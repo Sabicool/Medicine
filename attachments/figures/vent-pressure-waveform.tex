@@ -1,0 +1,23 @@
+% Airway pressure in a constant-flow breath with an inspiratory pause
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\draw[thin,->] (0,-5.000) -- (0,0.100);
+\draw[thin,cicmgrey] (0,-5.000) -- (11.000,-5.000);
+\node[font=\footnotesize,align=center,rotate=90,anchor=south] at (-0.12,-2.500) {Pressure};
+\draw[cicmaccent,line width=1.2pt,line join=round] (0.000,-4.074) -- (2.735,-4.074) -- (2.750,-2.593) -- (4.660,-0.741) -- (4.675,-2.048) -- (4.797,-2.093) -- (4.950,-2.132) -- (5.317,-2.180) -- (5.836,-2.201) -- (6.814,-2.207) -- (6.829,-4.074) -- (11.000,-4.074);
+\node[font=\footnotesize,anchor=north east] at (11.000,-5.030) {Time};
+\draw[thin,cicmgrey,densely dashed] (4.278,-0.741) -- (11.000,-0.741) node[font=\footnotesize,cicmink,anchor=south east,inner sep=1.5pt] {};
+\draw[thin,cicmgrey,densely dashed] (6.111,-2.222) -- (11.000,-2.222) node[font=\footnotesize,cicmink,anchor=south east,inner sep=1.5pt] {};
+\node[font=\footnotesize,anchor=west,align=center] at (11.061,-0.741) {\textbf{peak pressure}};
+\node[font=\footnotesize,anchor=west,align=center] at (11.061,-2.222) {\textbf{plateau pressure}};
+\node[font=\footnotesize,anchor=west,align=center] at (11.061,-4.074) {\textbf{PEEP}};
+\draw[thin,<->,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=1.2pt,shorten >=1.2pt] (7.944,-2.222) -- (7.944,-0.741); \node[font=\footnotesize,anchor=west,align=left] at (7.944,-1.481) {resistance\\(peak $-$ plateau)};
+\draw[thin,<->,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=1.2pt,shorten >=1.2pt] (7.944,-4.074) -- (7.944,-2.222); \node[font=\footnotesize,anchor=west,align=left] at (7.944,-3.148) {elastic recoil\\(plateau $-$ PEEP)};
+\draw[thin,cicmgrey,densely dashed] (2.078,-2.593) -- (2.750,-2.593) node[font=\footnotesize,cicmink,anchor=south east,inner sep=1.5pt] {};
+\draw[thin,<->,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=1.2pt,shorten >=1.2pt] (2.322,-4.074) -- (2.322,-2.593); \node[font=\footnotesize,anchor=east,align=left] at (2.322,-3.333) {resistance};
+\draw[thin,<-,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=3.5pt,cicmink] (5.036,-2.148) -- (5.042,-2.870) node[font=\footnotesize,anchor=north,align=center,inner sep=1.5pt] {plateau decay};
+\node[font=\footnotesize,rotate=43,anchor=south] at (3.544,-1.593) {slope reflects elastance};
+\end{tikzpicture}
+\end{document}

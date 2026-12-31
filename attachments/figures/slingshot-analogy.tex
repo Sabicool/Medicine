@@ -1,0 +1,47 @@
+% Slingshot analogy for preload, afterload, contractility and stroke volume
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\definecolor{wooddark}{HTML}{4E3118}
+\definecolor{woodmid}{HTML}{8A5A2E}
+\definecolor{woodlight}{HTML}{C08F58}
+\definecolor{banddark}{HTML}{6F1226}
+\begin{document}
+\begin{tikzpicture}
+\pgfmathsetseed{11}
+\tikzset{wood/.style={line cap=round,line join=round},
+  limb/.pic={}}
+\def\limb#1{\draw[wood,wooddark,line width=8.4mm] #1; \draw[wood,woodmid,line width=7.4mm] #1;
+  \begin{scope}[xshift=-0.9mm] \draw[wood,woodlight,opacity=0.35,line width=3.8mm] #1; \draw[wood,woodlight,opacity=0.55,line width=1.6mm] #1; \end{scope}}
+\def\band#1#2{\draw[banddark,line width=2.4mm] #1 -- #2; \draw[cicmaccent,line width=1.9mm] #1 -- #2; \draw[white,opacity=0.35,line width=0.4mm] ([yshift=0.4mm]$#1$) -- ([yshift=0.4mm]$#2$);}
+\coordinate (R) at (1.0,0.1);
+% flight path
+\draw[cicmgrey,dashed,line width=0.9pt,-{Stealth[length=2.6mm,width=2mm]}] (6.6,1.35) .. controls (8.6,2.35) and (11.6,2.0) .. (13.1,-1.75);
+% far prong and band
+\limb{(5.15,-1.55) .. controls (4.7,-0.6) and (4.45,0.2) .. (4.4,1.75)}
+\band{(4.4,1.35)}{(1.05,0.2)}
+\draw[banddark,line width=2.4mm] (3.98,1.43) -- (4.82,1.27); \draw[cicmaccent,line width=1.9mm] (4.0,1.425) -- (4.8,1.275);
+% handle and near prong
+\limb{(5.2,-4.0) -- (5.2,-1.7) .. controls (5.5,-0.9) and (5.95,-0.2) .. (6.05,1.05)}
+\foreach \y in {-3.7,-3.3,...,-1.9} \draw[wooddark,opacity=0.35,line width=0.35pt] (4.9,\y) .. controls (5.1,\y-0.12) and (5.3,\y+0.1) .. (5.5,\y-0.05);
+% rock
+\begin{scope}[shift={(R)}]
+\clip (-0.78,0.05) .. controls (-0.8,0.5) and (-0.45,0.78) .. (0.0,0.76) .. controls (0.45,0.78) and (0.82,0.4) .. (0.76,-0.05) .. controls (0.74,-0.5) and (0.35,-0.78) .. (-0.05,-0.74) .. controls (-0.5,-0.74) and (-0.78,-0.4) .. cycle;
+\shade[ball color=cicmgrey!75] (0,0) circle (0.98);
+\foreach \i in {1,...,150} \fill[cicmink,opacity=0.35] (rand*0.8,rand*0.8) circle (0.25pt+0.35pt*rnd);
+\end{scope}
+\draw[cicmink!80,line width=0.7pt,shift={(R)}] (-0.78,0.05) .. controls (-0.8,0.5) and (-0.45,0.78) .. (0.0,0.76) .. controls (0.45,0.78) and (0.82,0.4) .. (0.76,-0.05) .. controls (0.74,-0.5) and (0.35,-0.78) .. (-0.05,-0.74) .. controls (-0.5,-0.74) and (-0.78,-0.4) .. cycle;
+% near band and pouch
+\band{(6.0,0.65)}{(0.3,-0.12)}
+\draw[banddark,line width=2.4mm] (5.62,0.7) -- (6.44,0.58); \draw[cicmaccent,line width=1.9mm] (5.64,0.697) -- (6.42,0.583);
+\draw[banddark,line width=3.6mm,line cap=round] (0.22,0.42) -- (0.28,-0.42); \draw[cicmaccent,line width=3.0mm,line cap=round] (0.22,0.42) -- (0.28,-0.42);
+% landed rock
+\begin{scope}[shift={(13.1,-2.3)},scale=0.62] \shade[ball color=cicmgrey!75,opacity=0.55] (0,0) circle (0.76); \end{scope}
+\draw[thin,cicmgrey] (6.2,-2.78) -- (14.0,-2.78);
+% labels
+\draw[thin,<-,shorten <=3pt] (2.75,0.86) -- (2.45,2.0) node[label,anchor=south,align=center,inner sep=2pt] {\textbf{Contractility}\\{\footnotesize recoil of the band}};
+\draw[thin,<-,shorten <=3pt] (0.75,-0.62) -- (0.55,-1.25) node[label,anchor=north,align=center,inner sep=2pt] {\textbf{Afterload}\\{\footnotesize mass of the rock}};
+\draw[thin,cicmgrey,densely dashed] (1.0,-2.2) -- (1.0,-3.0) (4.75,-1.9) -- (4.75,-3.0);
+\draw[<->,shorten <=1.2pt,shorten >=1.2pt,>={Stealth[length=1.9mm,width=1.5mm]}] (1.0,-2.75) -- node[label,below,align=center] {\textbf{Preload}\\{\footnotesize how far the band is stretched}} (4.75,-2.75);
+\node[label,align=center,anchor=south] at (10.4,2.1) {\textbf{Stroke volume}\\{\footnotesize how far the rock travels}};
+\end{tikzpicture}
+\end{document}

@@ -26,9 +26,7 @@ Rotations:
 	- At high PEEP, healthy alveoli become overdistended → ↑ resistance to blood flow → blood shunts towards poorly ventilated alveoli → ↑ physiologic dead space → worsened V/Q mismatch
 	- High PEEP can also increase pulmonary vascular resistance, worsening intracardiac R-L shunts
 
-<figure style="text-align: center;">
-  <img src="Pasted image 20260328195659.png" width="75%">
-</figure>
+![[vent-peep-recruitment.svg|Alveolar recruitment and alveolar dead space as PEEP rises]] ^fig-vent-peep-recruitment
 
 # Effects on Haemodynamics
 
@@ -70,7 +68,7 @@ $$
 
 # Auto-PEEP (aka Intrinsic PEEP)
 
-![[expiratory hold manoeuvre.jpg]]
+![[vent-expiratory-hold.svg|Expiratory hold manoeuvre. With flow stopped, airway pressure rises above the set PEEP by the auto-PEEP]] ^fig-vent-expiratory-hold
 
 - Auto-PEEP is positive airway pressure that occurs at the end of expiration due to **incomplete exhalation**
 - Consequences include:
@@ -98,16 +96,7 @@ $$
 
 - Quantify using an **end-expiratory breath hold** — the rise in pressure above the applied PEEP represents the auto-PEEP
 
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
-  <figure style="text-align: center;">
-    <img src="Pasted image 20260328234056.png" style="width: 100%;">
-    <figcaption><b>Figure 9.</b> Auto-PEEP absent</figcaption>
-  </figure>
-  <figure style="text-align: center;">
-    <img src="Pasted image 20260328234107.png" style="width: 100%;">
-    <figcaption><b>Figure 10.</b> Auto-PEEP present</figcaption>
-  </figure>
-</div>
+![[vent-gas-trapping.svg|Expiratory flow with auto-PEEP absent and present]]
 
 ## Treatment
 
@@ -134,10 +123,7 @@ $$
 | **Expiration** | **Delayed Termination** — ventilator inspires longer than patient wants | ↑ cycling threshold (earlier), change to time cycling |
 | **Expiration** | **Premature Termination** — ventilator ceases before patient has finished inspiring | ↓ cycling threshold (later), change to time cycling |
 
-<figure style="text-align: center;">
-  <img src="Pasted image 20260329005150.png">
-  <figcaption><b>Figure 11.</b> Flow dyssynchrony. Note the concave or scalloped appearance of the inspiration waveform</figcaption>
-</figure>
+![[vent-flow-dyssynchrony.svg|Flow dyssynchrony. Note the concave or scalloped appearance of the inspiration waveform]] ^fig-vent-flow-dyssynchrony
 
 - **Delayed termination** identified by a sharp spike in airway pressure at the end of inspiration
 
@@ -147,7 +133,4 @@ $$
 
 - Any pneumonia that occurs **>48 hours** after intubation
 
-<figure style="text-align: center;">
-  <img src="Pasted image 20260329005934.png">
-  <figcaption><b>Figure 12.</b> Mechanism of ventilator associated pneumonia</figcaption>
-</figure>
+![[vap-mechanisms.svg|Mechanism of ventilator associated pneumonia]] ^fig-vap-mechanisms

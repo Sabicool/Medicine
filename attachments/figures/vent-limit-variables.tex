@@ -1,0 +1,52 @@
+% Pressure, flow and volume as the limit variable, all time cycled
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\draw[thin,->] (0.0,-2.200) -- (0.0,0.100);
+\draw[thin,cicmgrey] (0.0,-2.200) -- (4.100,-2.200);
+\node[font=\footnotesize,align=center,rotate=90,anchor=south] at (-0.12,-1.100) {Pressure};
+\draw[cicmaccent,line width=1.2pt,line join=round] (0.000,-1.833) -- (0.513,-1.833) -- (0.533,-1.450) -- (0.564,-1.164) -- (0.600,-1.031) -- (0.620,-0.997) -- (0.651,-0.972) -- (0.697,-0.958) -- (0.774,-0.954) -- (1.819,-0.953) -- (2.055,-0.953) -- (2.060,-1.833) -- (4.100,-1.833);
+\draw[thin,->] (0.0,-4.780) -- (0.0,-2.480);
+\draw[thin,cicmgrey] (0.0,-3.680) -- (4.100,-3.680);
+\node[font=\footnotesize,align=center,rotate=90,anchor=south] at (-0.12,-3.680) {Flow};
+\draw[cicmblue,line width=1.2pt,line join=round] (0.000,-3.680) -- (0.513,-3.680) -- (0.533,-3.196) -- (0.554,-2.941) -- (0.584,-2.783) -- (0.605,-2.753) -- (0.625,-2.752) -- (0.661,-2.785) -- (0.815,-3.004) -- (0.933,-3.143) -- (1.066,-3.267) -- (1.215,-3.371) -- (1.384,-3.458) -- (1.579,-3.529) -- (1.799,-3.582) -- (2.055,-3.621) -- (2.060,-4.753) -- (2.209,-4.481) -- (2.378,-4.255) -- (2.563,-4.081) -- (2.665,-4.008) -- (2.778,-3.943) -- (3.019,-3.844) -- (3.306,-3.773) -- (3.654,-3.727) -- (4.100,-3.700);
+\draw[thin,->] (0.0,-6.510) -- (0.0,-5.060);
+\draw[thin,cicmgrey] (0.0,-6.510) -- (4.100,-6.510);
+\node[font=\footnotesize,align=center,rotate=90,anchor=south] at (-0.12,-5.835) {Volume};
+\draw[cicmochre,line width=1.2pt,line join=round] (0.000,-6.510) -- (0.523,-6.508) -- (0.564,-6.454) -- (0.723,-6.126) -- (0.846,-5.920) -- (0.989,-5.733) -- (1.143,-5.584) -- (1.327,-5.455) -- (1.532,-5.358) -- (1.773,-5.283) -- (2.060,-5.230) -- (2.209,-5.554) -- (2.378,-5.824) -- (2.465,-5.931) -- (2.563,-6.032) -- (2.665,-6.119) -- (2.778,-6.197) -- (2.896,-6.261) -- (3.019,-6.315) -- (3.306,-6.399) -- (3.654,-6.454) -- (4.100,-6.487);
+\node[font=\footnotesize,anchor=north east] at (4.100,-6.540) {Time};
+\node[font=\footnotesize,anchor=south,align=center] at (2.050,0.12) {\textbf{Pressure limited}\\{\footnotesize pressure held at target}\strut};
+\draw[thin,cicmgrey,densely dashed] (0.000,-0.953) -- (4.100,-0.953) node[font=\footnotesize,cicmink,anchor=south east,inner sep=1.5pt] {limit};
+\draw[thin,cicmgrey,densely dotted] (0.513,-6.510) -- (0.513,0.1);
+\draw[thin,cicmgrey,densely dotted] (2.050,-6.510) -- (2.050,0.1);
+\draw[thin,->] (4.85,-2.200) -- (4.85,0.100);
+\draw[thin,cicmgrey] (4.85,-2.200) -- (8.950,-2.200);
+\draw[cicmaccent,line width=1.2pt,line join=round] (4.850,-1.833) -- (5.357,-1.833) -- (5.363,-1.577) -- (6.890,-0.812) -- (6.895,-1.833) -- (8.950,-1.833);
+\draw[thin,->] (4.85,-4.780) -- (4.85,-2.480);
+\draw[thin,cicmgrey] (4.85,-3.680) -- (8.950,-3.680);
+\draw[cicmblue,line width=1.2pt,line join=round] (4.850,-3.680) -- (5.357,-3.680) -- (5.363,-3.350) -- (6.890,-3.350) -- (6.895,-4.667) -- (7.044,-4.417) -- (7.213,-4.209) -- (7.397,-4.048) -- (7.612,-3.922) -- (7.853,-3.831) -- (8.140,-3.766) -- (8.494,-3.723) -- (8.950,-3.698);
+\draw[thin,->] (4.85,-6.510) -- (4.85,-5.060);
+\draw[thin,cicmgrey] (4.85,-6.510) -- (8.950,-6.510);
+\draw[cicmochre,line width=1.2pt,line join=round] (4.850,-6.510) -- (5.363,-6.510) -- (6.895,-5.333) -- (7.044,-5.630) -- (7.213,-5.879) -- (7.397,-6.070) -- (7.500,-6.150) -- (7.612,-6.222) -- (7.853,-6.330) -- (8.140,-6.408) -- (8.494,-6.459) -- (8.950,-6.489);
+\node[font=\footnotesize,anchor=north east] at (8.950,-6.540) {Time};
+\node[font=\footnotesize,anchor=south,align=center] at (6.900,0.12) {\textbf{Flow limited}\\{\footnotesize flow held at target}\strut};
+\draw[thin,cicmgrey,densely dashed] (4.850,-3.350) -- (8.950,-3.350) node[font=\footnotesize,cicmink,anchor=south east,inner sep=1.5pt] {limit};
+\draw[thin,cicmgrey,densely dotted] (5.363,-6.510) -- (5.363,0.1);
+\draw[thin,cicmgrey,densely dotted] (6.900,-6.510) -- (6.900,0.1);
+\draw[thin,->] (9.7,-2.200) -- (9.7,0.100);
+\draw[thin,cicmgrey] (9.7,-2.200) -- (13.800,-2.200);
+\draw[cicmaccent,line width=1.2pt,line join=round] (9.700,-1.833) -- (10.207,-1.833) -- (10.213,-1.247) -- (10.853,-0.513) -- (10.858,-1.031) -- (10.961,-1.067) -- (11.104,-1.086) -- (11.760,-1.094) -- (11.765,-1.833) -- (13.800,-1.833);
+\draw[thin,->] (9.7,-4.780) -- (9.7,-2.480);
+\draw[thin,cicmgrey] (9.7,-3.680) -- (13.800,-3.680);
+\draw[cicmblue,line width=1.2pt,line join=round] (9.700,-3.680) -- (10.207,-3.680) -- (10.213,-2.926) -- (10.853,-2.926) -- (10.858,-3.680) -- (11.760,-3.680) -- (11.765,-4.630) -- (11.914,-4.390) -- (12.083,-4.190) -- (12.268,-4.035) -- (12.483,-3.913) -- (12.724,-3.825) -- (13.006,-3.763) -- (13.354,-3.722) -- (13.800,-3.698);
+\draw[thin,->] (9.7,-6.510) -- (9.7,-5.060);
+\draw[thin,cicmgrey] (9.7,-6.510) -- (13.800,-6.510);
+\draw[cicmochre,line width=1.2pt,line join=round] (9.700,-6.510) -- (10.213,-6.510) -- (10.858,-5.376) -- (11.765,-5.376) -- (11.914,-5.663) -- (12.083,-5.902) -- (12.268,-6.086) -- (12.370,-6.164) -- (12.483,-6.232) -- (12.724,-6.337) -- (13.006,-6.410) -- (13.354,-6.460) -- (13.800,-6.489);
+\node[font=\footnotesize,anchor=north east] at (13.800,-6.540) {Time};
+\node[font=\footnotesize,anchor=south,align=center] at (11.750,0.12) {\textbf{Volume limited}\\{\footnotesize volume held once reached}\strut};
+\draw[thin,cicmgrey,densely dashed] (9.700,-5.385) -- (13.800,-5.385) node[font=\footnotesize,cicmink,anchor=south east,inner sep=1.5pt] {limit};
+\draw[thin,cicmgrey,densely dotted] (10.213,-6.510) -- (10.213,0.1);
+\draw[thin,cicmgrey,densely dotted] (11.750,-6.510) -- (11.750,0.1);
+\end{tikzpicture}
+\end{document}

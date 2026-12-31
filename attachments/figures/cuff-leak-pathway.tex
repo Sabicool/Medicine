@@ -1,0 +1,13 @@
+% Cuff leak test and steroids before extubation, after the Internet Book of Critical Care
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\tikzset{b/.style={box,minimum width=58mm,inner sep=5pt}}
+\node[b] (a) {passed a spontaneous breathing trial}; \node[b,below=7mm of a] (r) {\textbf{Risk factors for laryngeal oedema?}\\{\footnotesize traumatic intubation, intubated $>6$ days, large tube,}\\{\footnotesize reintubated after unplanned extubation, female}};
+\node[b,below=7mm of r] (c) {\textbf{Cuff leak test}\\{\footnotesize if there is no leak, repeat it to be sure}}; \node[accent box,minimum width=58mm,inner sep=5pt,below=7mm of c] (s) {methylprednisolone 60 mg\\{\footnotesize extubate more than 4 h later, leak or not}};
+\node[b,fill=cicmsage!25,draw=cicmsage,below=7mm of s] (e) {\textbf{Extubate}, observe in ICU}; \node[accent box,minimum width=58mm,inner sep=5pt,below=7mm of e] (t) {\textbf{If stridor:} prepare to reintubate (avoid if possible)\\{\footnotesize methylprednisolone 60--125 mg IV, nebulised adrenaline,}\\{\footnotesize consider heliox}};
+\draw[->] (a)--(r); \draw[->] (r)--node[label,right]{yes}(c); \draw[->] (c)--node[label,right]{no leak}(s); \draw[->] (s)--(e); \draw[->,dashed] (e)--(t);
+\coordinate (x) at ([xshift=14mm]r.east); \draw[->] (r.east) -- node[label,above]{no} (x) |- (e.east); \draw (c.east) -- node[label,above]{leak} (c.east-|x);
+\end{tikzpicture}
+\end{document}

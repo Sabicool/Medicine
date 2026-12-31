@@ -10,12 +10,12 @@
 \draw[->] (0,0) -- (0,4.7) node[label,rotate=90,anchor=south east,yshift=1mm] {Expired $\mathrm{CO_2}$};
 \foreach \s in {0,6} \draw[thick,cicmaccent,rounded corners=1.2pt] (\s+0.0,0.06) -- (\s+1.5,0.06) .. controls (\s+1.75,0.06) and (\s+1.7,2.75) .. (\s+2.15,2.9) -- (\s+4.7,3.3) -- (\s+4.95,0.06) -- (\s+6,0.06);
 \node[label] at (2.8,4.25) {\textbf{Expiration}}; \node[label] at (5.8,4.25) {\textbf{Inspiration}}; \node[label] at (8.8,4.25) {\textbf{Expiration}};
-\node[label,anchor=west,align=left] (tr) at (2.35,1.02) {Transitional part\\{\footnotesize dead space gas first,}\\{\footnotesize then mixed gas}};
-\draw[thin,->] (tr.west|-0,1.45) -- (1.87,1.45);
+\node[label,anchor=west,align=left] (tr) at (2.27,1.02) {Transitional part\\{\footnotesize dead space gas,}\\{\footnotesize then mixed gas}};
+\draw[thin,->,shorten >=3.5pt] (tr.west|-0,1.45) -- (1.753,1.45);
 \node[label,anchor=south] at (3.4,3.2) {Alveolar part};
 \draw[thin,cicmblue] (1.88,2.35) arc[start angle=-105,end angle=12,radius=0.5];
 \node[label,cicmblue,anchor=west] at (2.5,2.3) {Alpha angle};
 \fill[cicmink] (4.7,3.3) circle (0.7mm);
-\draw[thin,->] (5.45,3.3) node[label,anchor=west,align=left,inner sep=1pt] {End-tidal\\$\mathrm{CO_2}$} -- (4.82,3.3);
+\draw[thin,->,shorten >=3.5pt] (5.45,3.3) node[label,anchor=west,align=left,inner sep=1pt] {End-tidal\\$\mathrm{CO_2}$} -- (4.77,3.3);
 \end{tikzpicture}
 \end{document}

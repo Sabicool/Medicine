@@ -1,0 +1,19 @@
+% Oxygen saturation, cardiac output and oxygen delivery as PEEP rises
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[cicm, at={(0,0.0cm)}, scale only axis, width=80mm, height=22mm, xmin=0, xmax=10.5, ymin=0, ymax=10, xtick=\empty, ytick=\empty, ylabel={}, clip=false]
+\draw[thin,cicmgrey,densely dashed] (axis cs:5,0) -- (axis cs:5,11);
+\addplot[cicmblue,line width=1.3pt,domain=0:10] {2+6.5*(1-exp(-x/3))}; \node[label,anchor=east] at (axis cs:-0.3,5) {$S_\mathrm{a}\mathrm{O_2}$}; \node[font=\footnotesize,anchor=south] at (axis cs:5,11) {best PEEP};
+\end{axis}
+\begin{axis}[cicm, at={(0,-2.75cm)}, scale only axis, width=80mm, height=22mm, xmin=0, xmax=10.5, ymin=0, ymax=10, xtick=\empty, ytick=\empty, ylabel={}, clip=false]
+\draw[thin,cicmgrey,densely dashed] (axis cs:5,0) -- (axis cs:5,10);
+\addplot[cicmaccent,line width=1.3pt,domain=0:10] {8.4-0.055*x^2}; \node[label,anchor=east] at (axis cs:-0.3,5) {Cardiac output};
+\end{axis}
+\begin{axis}[cicm, at={(0,-5.5cm)}, scale only axis, width=80mm, height=22mm, xmin=0, xmax=10.5, ymin=0, ymax=10, xtick=\empty, ytick=\empty, ylabel={}, xlabel={PEEP}, clip=false]
+\draw[thin,cicmgrey,densely dashed] (axis cs:5,0) -- (axis cs:5,10);
+\addplot[cicmink,line width=1.3pt,domain=0:10] {3+1.72*x-0.172*x^2}; \node[label,anchor=east] at (axis cs:-0.3,5) {$\mathrm{O_2}$ delivery};
+\end{axis}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,31 @@
+% Work of breathing on the pressure-volume loop, normal and in asthma
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\draw[->] (0,0) -- (6.45,0); \draw[->] (0,0) -- (0,5.550000000000001);
+\node[font=\footnotesize,anchor=north east] at (6.45,-0.4) {Pressure};
+\node[font=\footnotesize,rotate=90,anchor=south] at (-0.08,2.7) {Volume};
+\fill[cicmbluetint] (0.000,0.000) -- (0.000,4.703) -- (3.392,4.703) -- cycle;
+\fill[cicmblue!45] (0.000,0.000) -- (3.392,4.703) .. controls (1.696,4.442) and (0.242,2.265) .. (0.000,0.000);
+\fill[cicmaccent!30] (0.000,0.000) -- (3.392,4.703) .. controls (3.150,2.439) and (1.454,0.523) .. (0.000,0.000);
+\draw[cicmaccent,line width=1.2pt] (0.000,0.000) .. controls (1.454,0.523) and (3.150,2.439) .. (3.392,4.703); \draw[cicmblue,line width=1.2pt] (3.392,4.703) .. controls (1.696,4.442) and (0.242,2.265) .. (0.000,0.000); \draw[dashed] (0.000,0.000) -- (3.392,4.703);
+\fill[cicmink] (1.424,2.727) circle (1.2pt);\draw[thin] (1.424,2.727) -- (1.714,4.921) node[font=\footnotesize,anchor=south,align=center,inner sep=1.5pt] {resistive (expiratory)};
+\fill[cicmink] (1.923,2.025) circle (1.2pt);\draw[thin] (1.923,2.025) -- (2.787,0.784) node[font=\footnotesize,anchor=north west,align=center,inner sep=1.5pt] {resistive\\(inspiratory)};
+\node[font=\footnotesize,anchor=west,align=center] at (0.097,4.355) {elastic};
+\node[label,anchor=south,align=center] at (3.150,5.800000000000001) {\textbf{Normal}\\{\footnotesize no intrinsic PEEP\strut}};
+\draw[->] (7.5,0) -- (13.950000000000001,0); \draw[->] (7.5,0) -- (7.5,5.550000000000001);
+\node[font=\footnotesize,anchor=north east] at (13.950000000000001,-0.4) {Pressure};
+\fill[cicmochre!28] (7.500,0.435) rectangle (9.438,4.703);
+\fill[cicmbluetint] (9.438,0.435) -- (9.438,4.703) -- (12.831,4.703) -- cycle;
+\fill[cicmblue!45] (9.438,0.435) -- (12.831,4.703) .. controls (10.902,4.442) and (9.681,2.700) .. (9.438,0.435);
+\fill[cicmaccent!30] (9.438,0.435) -- (12.831,4.703) .. controls (12.588,2.439) and (11.474,0.958) .. (9.438,0.435);
+\draw[cicmaccent,line width=1.2pt] (9.438,0.435) .. controls (11.474,0.958) and (12.588,2.439) .. (12.831,4.703); \draw[cicmblue,line width=1.2pt] (12.831,4.703) .. controls (10.902,4.442) and (9.681,2.700) .. (9.438,0.435); \draw[dashed] (9.438,0.435) -- (12.831,4.703);
+\fill[cicmink] (10.818,2.945) circle (1.2pt);\draw[thin] (10.818,2.945) -- (11.109,4.921) node[font=\footnotesize,anchor=south,align=center,inner sep=1.5pt] {resistive (expiratory)};
+\fill[cicmink] (11.471,2.243) circle (1.2pt);\draw[thin] (11.471,2.243) -- (12.225,1.219) node[font=\footnotesize,anchor=north,align=center,inner sep=1.5pt] {resistive\\(inspiratory)};
+\node[font=\footnotesize,anchor=west,align=center] at (9.535,4.355) {elastic};
+\node[label,anchor=south,align=center] at (10.650,5.800000000000001) {\textbf{Asthma}\\{\footnotesize intrinsic PEEP and more resistive work\strut}};
+\node[font=\footnotesize,anchor=center,align=center] at (8.469,2.613) {work against\\intrinsic\\PEEP};
+\draw[thin] (9.438,0.000) -- ++(0,-0.08) node[font=\footnotesize,anchor=north,inner sep=1.5pt] {intrinsic PEEP};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,26 @@
+% Pressure-volume loop of a constant-flow, volume-controlled breath
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\draw[->] (0,0) -- (11.55,0); \draw[->] (0,0) -- (0,7.3500000000000005);
+\node[font=\footnotesize,anchor=north east] at (11.55,-0.4) {Pressure};
+\node[font=\footnotesize,rotate=90,anchor=south] at (-0.08,3.6) {Volume};
+\fill[cicmaccenttint] (1.583,0.000) -- (2.293,0.045) -- (2.778,0.090) -- (3.122,0.135) -- (3.569,0.225) -- (3.851,0.315) -- (4.053,0.405) -- (4.274,0.540) -- (4.485,0.720) -- (4.605,0.855) -- (4.732,1.035) -- (4.858,1.260) -- (4.981,1.530) -- (5.188,2.070) -- (5.822,3.870) -- (5.981,4.275) -- (6.123,4.590) -- (6.294,4.905) -- (6.449,5.130) -- (6.648,5.355) -- (6.855,5.535) -- (7.125,5.715) -- (7.384,5.850) -- (7.708,5.985) -- (8.117,6.120) -- (8.638,6.255) -- (9.063,6.345) -- (9.849,6.480) -- (10.494,6.570) -- (10.494,6.615) -- (9.818,6.615) -- (9.208,6.603) -- (8.135,6.552) -- (7.211,6.472) -- (6.798,6.426) -- (6.065,6.326) -- (5.179,6.166) -- (4.713,6.057) -- (4.330,5.949) -- (4.018,5.843) -- (3.763,5.738) -- (3.555,5.635) -- (3.314,5.484) -- (3.135,5.337) -- (2.966,5.146) -- (2.902,5.053) -- (2.826,4.916) -- (2.720,4.649) -- (2.642,4.350) -- (2.570,3.941) -- (2.287,1.632) -- (2.225,1.221) -- (2.164,0.922) -- (2.070,0.615) -- (2.011,0.484) -- (1.947,0.370) -- (1.870,0.263) -- (1.789,0.172) -- (1.692,0.082) -- (1.583,0.000) -- cycle;
+\draw[cicmaccent,line width=1.2pt,line join=round] (1.583,0.000) -- (2.293,0.045) -- (2.778,0.090) -- (3.122,0.135) -- (3.569,0.225) -- (3.851,0.315) -- (4.053,0.405) -- (4.274,0.540) -- (4.485,0.720) -- (4.605,0.855) -- (4.732,1.035) -- (4.858,1.260) -- (4.981,1.530) -- (5.188,2.070) -- (5.822,3.870) -- (5.981,4.275) -- (6.123,4.590) -- (6.294,4.905) -- (6.449,5.130) -- (6.648,5.355) -- (6.855,5.535) -- (7.125,5.715) -- (7.384,5.850) -- (7.708,5.985) -- (8.117,6.120) -- (8.638,6.255) -- (9.063,6.345) -- (9.849,6.480) -- (10.494,6.570) -- (10.494,6.615) -- (9.818,6.615) -- (9.208,6.603) -- (8.135,6.552) -- (7.211,6.472) -- (6.798,6.426) -- (6.065,6.326) -- (5.179,6.166) -- (4.713,6.057) -- (4.330,5.949) -- (4.018,5.843) -- (3.763,5.738) -- (3.555,5.635) -- (3.314,5.484) -- (3.135,5.337) -- (2.966,5.146) -- (2.902,5.053) -- (2.826,4.916) -- (2.720,4.649) -- (2.642,4.350) -- (2.570,3.941) -- (2.287,1.632) -- (2.225,1.221) -- (2.164,0.922) -- (2.070,0.615) -- (2.011,0.484) -- (1.947,0.370) -- (1.870,0.263) -- (1.789,0.172) -- (1.692,0.082) -- (1.583,0.000) -- cycle;
+\draw[thin] (1.583,0.000) -- ++(0,-0.08) node[font=\footnotesize,anchor=north,inner sep=1.5pt] {PEEP};
+\fill[cicmink] (4.439,0.675) circle (1.5pt);
+\draw[thin,<-,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=5pt] (4.439,0.675) -- (6.497,0.506) node[font=\footnotesize,anchor=west,align=center,inner sep=1.5pt] {\textbf{lower inflection point}\\collapsed units open};
+\fill[cicmink] (6.604,5.310) circle (1.5pt);
+\draw[thin,<-,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=5pt] (6.604,5.310) -- (7.744,4.635) node[font=\footnotesize,anchor=north west,align=center,inner sep=1.5pt] {\textbf{beaking}\\overdistension};
+\fill[cicmink] (2.966,5.146) circle (1.5pt);
+\draw[thin,<-,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=5pt] (2.966,5.146) -- (3.282,4.640) node[font=\footnotesize,anchor=north west,align=center,inner sep=1.5pt] {\textbf{upper inflection}\\\textbf{point}\\regional\\overdistension};
+\fill[cicmink] (5.440,2.790) circle (1.5pt);
+\draw[thin,<-,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=5pt] (5.440,2.790) -- (6.580,2.565) node[font=\footnotesize,anchor=west,align=center,inner sep=1.5pt] {steepest slope,\\best compliance};
+\draw[->,cicmaccent,line width=1.2pt] (5.891,4.050) -- (5.981,4.275);
+\draw[->,cicmaccent,line width=1.2pt] (2.388,2.461) -- (2.369,2.299);
+\node[font=\footnotesize,anchor=east,align=center] at (2.217,2.475) {expiration};
+\draw[thin,cicmgrey,densely dashed] (0.000,6.615) -- (10.494,6.615);
+\node[font=\footnotesize,anchor=south west,align=center] at (0.095,6.615) {tidal volume};
+\end{tikzpicture}
+\end{document}

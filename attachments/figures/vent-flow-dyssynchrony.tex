@@ -1,0 +1,19 @@
+% Flow dyssynchrony: a scalloped pressure upstroke when set flow is below demand
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\draw[thin,->] (0,-3.400) -- (0,0.100);
+\draw[thin,cicmgrey] (0,-3.400) -- (9.500,-3.400);
+\node[font=\footnotesize,align=center,rotate=90,anchor=south] at (-0.12,-1.700) {Pressure};
+\draw[cicmaccent,line width=1.2pt,line join=round] (0.000,-2.869) -- (0.672,-2.869) -- (0.679,-2.019) -- (1.527,-0.956) -- (1.534,-2.869) -- (5.429,-2.869) -- (5.435,-2.015) -- (5.463,-1.981) -- (5.591,-2.264) -- (5.646,-2.355) -- (5.693,-2.411) -- (5.734,-2.439) -- (5.775,-2.446) -- (5.815,-2.431) -- (5.856,-2.392) -- (5.931,-2.258) -- (6.012,-2.026) -- (6.114,-1.631) -- (6.250,-0.995) -- (6.284,-0.953) -- (6.290,-2.869) -- (9.500,-2.869);
+\draw[thin,->] (0,-5.980) -- (0,-3.680);
+\draw[thin,cicmgrey] (0,-4.880) -- (9.500,-4.880);
+\node[font=\footnotesize,align=center,rotate=90,anchor=south] at (-0.12,-4.880) {Flow};
+\draw[cicmblue,line width=1.2pt,line join=round] (0.000,-4.880) -- (0.672,-4.880) -- (0.679,-4.126) -- (1.527,-4.126) -- (1.534,-5.830) -- (1.649,-5.681) -- (1.771,-5.549) -- (1.900,-5.432) -- (2.043,-5.327) -- (2.192,-5.239) -- (2.355,-5.162) -- (2.531,-5.097) -- (2.721,-5.044) -- (3.142,-4.968) -- (3.671,-4.920) -- (4.370,-4.894) -- (5.429,-4.883) -- (5.435,-4.126) -- (6.284,-4.126) -- (6.290,-5.833) -- (6.399,-5.692) -- (6.508,-5.571) -- (6.623,-5.463) -- (6.752,-5.361) -- (6.888,-5.274) -- (7.030,-5.199) -- (7.186,-5.133) -- (7.349,-5.079) -- (7.715,-4.996) -- (8.156,-4.940) -- (8.720,-4.906) -- (9.500,-4.888);
+\node[font=\footnotesize,anchor=north east] at (9.500,-6.010) {Time};
+\node[font=\footnotesize,anchor=south,align=center] at (1.289,0.12) {flow meets demand\strut};
+\node[font=\footnotesize,anchor=south,align=center] at (6.039,0.12) {flow too low for demand\strut};
+\draw[thin,<-,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=3.5pt,cicmink] (5.801,-2.439) -- (5.849,-0.744) node[font=\footnotesize,anchor=south,align=center,inner sep=1.5pt] {scalloped upstroke};
+\end{tikzpicture}
+\end{document}

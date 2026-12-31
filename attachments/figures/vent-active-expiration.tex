@@ -1,0 +1,19 @@
+% Active expiratory effort before a mandatory breath has finished
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\draw[thin,->] (0,-3.000) -- (0,0.100);
+\draw[thin,cicmgrey] (0,-3.000) -- (9.500,-3.000);
+\node[font=\footnotesize,align=center,rotate=90,anchor=south] at (-0.12,-1.500) {Pressure};
+\draw[cicmaccent,line width=1.2pt,line join=round] (0.000,-2.605) -- (0.672,-2.605) -- (0.679,-1.974) -- (1.527,-1.184) -- (1.534,-2.605) -- (5.429,-2.605) -- (5.435,-1.971) -- (6.005,-1.441) -- (6.161,-0.557) -- (6.223,-0.316) -- (6.284,-0.165) -- (6.290,-2.605) -- (9.500,-2.605);
+\draw[thin,->] (0,-5.580) -- (0,-3.280);
+\draw[thin,cicmgrey] (0,-4.480) -- (9.500,-4.480);
+\node[font=\footnotesize,align=center,rotate=90,anchor=south] at (-0.12,-4.480) {Flow};
+\draw[cicmblue,line width=1.2pt,line join=round] (0.000,-4.480) -- (0.672,-4.480) -- (0.679,-3.726) -- (1.527,-3.726) -- (1.534,-5.430) -- (1.649,-5.281) -- (1.771,-5.149) -- (1.900,-5.032) -- (2.043,-4.927) -- (2.192,-4.839) -- (2.355,-4.762) -- (2.531,-4.697) -- (2.721,-4.644) -- (3.142,-4.568) -- (3.671,-4.520) -- (4.370,-4.494) -- (5.429,-4.483) -- (5.435,-3.726) -- (6.284,-3.726) -- (6.290,-5.433) -- (6.399,-5.292) -- (6.508,-5.171) -- (6.623,-5.063) -- (6.752,-4.961) -- (6.888,-4.874) -- (7.030,-4.799) -- (7.186,-4.733) -- (7.349,-4.679) -- (7.715,-4.596) -- (8.156,-4.540) -- (8.720,-4.506) -- (9.500,-4.488);
+\node[font=\footnotesize,anchor=north east] at (9.500,-5.610) {Time};
+\node[font=\footnotesize,anchor=south,align=center] at (1.221,0.12) {relaxed\strut};
+\node[font=\footnotesize,anchor=south,align=center] at (5.971,0.12) {patient exhales early\strut};
+\draw[thin,<-,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=3.5pt,cicmink] (6.284,-0.316) -- (7.329,-0.553) node[font=\footnotesize,anchor=west,align=center,inner sep=1.5pt] {pressure spike};
+\end{tikzpicture}
+\end{document}

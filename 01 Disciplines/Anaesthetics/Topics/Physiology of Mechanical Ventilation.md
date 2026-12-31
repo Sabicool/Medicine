@@ -52,11 +52,11 @@ $$\text{Ventilation Pressure}=\text{Resistive Pressure}+\text{Elastic Pressure}$
 	- **Cycling** phase: controlled by the cycle variable
 	- **Expiratory** phase: governed by the PEEP variable; the patient exhales passively
 
-![[Pasted image 20260404113909.png|697]]
+![[vent-breath-phases.svg|The four phases of a ventilator breath on the airway pressure trace]] ^fig-vent-breath-phases
 
 # Monitoring
 
-![[Pasted image 20260329183832.png]]
+![[vent-inspiratory-hold.svg|Inspiratory hold. With no flow, airway pressure falls from peak to plateau]] ^fig-vent-inspiratory-hold
 
 $$P_\text{Peak}\propto\frac{\text{Airway Resistance}}{\text{Compliance}}$$
 $$P_\text{Plateau}\propto\frac{1}{\text{Compliance}}$$

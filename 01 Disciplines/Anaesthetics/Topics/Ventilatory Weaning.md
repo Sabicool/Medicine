@@ -11,7 +11,7 @@ Rotations:
 	- Lifting sedation
 	- Weaning/liberation trial
 
-![[Pasted image 20260415215525.png]]
+![[Pasted image 20260415215525.png|Ventilator weaning. ICU One Pager by Nick Mark (onepagericu.com), CC BY-SA 3.0]]
 
 # Spontaneous Breathing Trial (SBT)
 
@@ -76,10 +76,7 @@ Passing means the patient is strong enough to sustain the work of breathing, but
 1. **Risk of post-extubation laryngeal oedema**
 2. **Will the patient be able to maintain their airway**
 
-<figure style="text-align: center;">
-  <img src="Pasted image 20260414231602.png" width="75%">
-  <figcaption><b>Figure 19.</b> Assessment of risk of post-extubation laryngeal oedema</figcaption>
-</figure>
+![[cuff-leak-pathway.svg|Assessment of risk of post-extubation laryngeal oedema. Based on the Internet Book of Critical Care (emcrit.org/ibcc/extubation)]] ^fig-cuff-leak-pathway
 
 Assessment of ability to maintain airway is based on four factors (subjective):
 1. Patient's mental status

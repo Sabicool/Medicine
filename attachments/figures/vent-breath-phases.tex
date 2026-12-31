@@ -1,0 +1,19 @@
+% The four phases of a ventilator breath on the airway pressure trace
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\fill[cicmaccenttint] (4.440,-4.800) rectangle (4.920,0.1);
+\fill[cicmbluetint] (2.720,-4.800) rectangle (4.440,0.1);
+\fill[cicmaccenttint] (2.240,-4.800) rectangle (2.720,0.1);
+\draw[thin,->] (0,-4.800) -- (0,0.100);
+\draw[thin,cicmgrey] (0,-4.800) -- (11.200,-4.800);
+\node[font=\footnotesize,align=center,rotate=90,anchor=south] at (-0.12,-2.400) {Pressure};
+\draw[cicmaccent,line width=1.2pt,line join=round] (0.000,-3.657) -- (2.293,-3.657) -- (2.400,-4.193) -- (2.453,-4.326) -- (2.480,-4.343) -- (2.493,-4.339) -- (2.520,-4.304) -- (2.560,-4.193) -- (2.667,-3.657) -- (2.680,-3.657) -- (2.733,-2.463) -- (2.787,-1.789) -- (2.827,-1.484) -- (2.867,-1.285) -- (2.907,-1.156) -- (2.960,-1.051) -- (3.013,-0.991) -- (3.067,-0.958) -- (3.133,-0.936) -- (3.227,-0.922) -- (4.693,-0.914) -- (4.707,-3.657) -- (11.200,-3.657);
+\node[font=\footnotesize,anchor=north east] at (11.200,-4.830) {Time};
+\draw[thin,<-,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=3.5pt,cicmink] (2.360,-4.020) -- (1.333,-2.286) node[font=\footnotesize,anchor=south,align=center,inner sep=1.5pt] {\textbf{trigger}\\what starts it};
+\node[font=\footnotesize,anchor=south,align=center] at (3.607,0.12) {\textbf{inspiration}\\what limits it\strut};
+\draw[thin,<-,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=3.5pt,cicmink] (4.699,-2.057) -- (5.773,-1.600) node[font=\footnotesize,anchor=west,align=center,inner sep=1.5pt] {\textbf{cycling}\\what ends it};
+\node[font=\footnotesize,anchor=center,align=center] at (9.067,-2.971) {\textbf{expiration}\\passive, down to PEEP};
+\end{tikzpicture}
+\end{document}

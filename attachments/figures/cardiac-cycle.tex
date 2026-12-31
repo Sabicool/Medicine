@@ -19,21 +19,21 @@
 \begin{axis}[cicm, scale only axis, width=118mm, xmin=-0.2, xmax=0.86, axis x line=none, clip=false, ytick style={draw=none}, axis y line=left, axis line style={-, line width=0.6pt}, ylabel style={font=\footnotesize, align=center}, name=e, at={(v.south west)}, anchor=north west, yshift=-3mm, height=17mm, ymin=-0.4, ymax=1.25, ytick=\empty, axis y line=none]
   \addplot[cicmink,line width=1pt] coordinates {(-0.2,0)(-0.18,0)};
   \draw[line width=1pt] (axis cs:-0.18,0) .. controls (axis cs:-0.16,0) and (axis cs:-0.16,0.2) .. (axis cs:-0.145,0.2) .. controls (axis cs:-0.13,0.2) and (axis cs:-0.13,0) .. (axis cs:-0.11,0) -- (axis cs:-0.035,0) -- (axis cs:-0.025,-0.12) -- (axis cs:-0.005,1.1) -- (axis cs:0.015,-0.28) -- (axis cs:0.027,0) -- (axis cs:0.14,0) .. controls (axis cs:0.20,0.02) and (axis cs:0.21,0.34) .. (axis cs:0.24,0.34) .. controls (axis cs:0.27,0.34) and (axis cs:0.27,0) .. (axis cs:0.31,0) -- (axis cs:0.62,0) .. controls (axis cs:0.64,0) and (axis cs:0.64,0.2) .. (axis cs:0.655,0.2) .. controls (axis cs:0.67,0.2) and (axis cs:0.67,0) .. (axis cs:0.69,0) -- (axis cs:0.765,0) -- (axis cs:0.775,-0.12) -- (axis cs:0.795,1.1) -- (axis cs:0.815,-0.28) -- (axis cs:0.827,0) -- (axis cs:0.86,0);
-  \node[font=\footnotesize,anchor=south] at (axis cs:-0.145,0.2) {P}; \node[font=\footnotesize,anchor=south] at (axis cs:0.24,0.34) {T}; \node[font=\footnotesize,anchor=west] at (axis cs:0.005,0.9) {QRS};
+  \node[font=\footnotesize,anchor=south] at (axis cs:-0.145,0.2) {P}; \node[font=\footnotesize,anchor=south] at (axis cs:0.24,0.34) {T}; \node[font=\footnotesize,anchor=east] at (axis cs:-0.02,0.9) {QRS};
   \node[font=\footnotesize,anchor=east] at (axis cs:-0.215,0.2) {ECG};
 \end{axis}
 \begin{axis}[cicm, scale only axis, width=118mm, xmin=-0.2, xmax=0.86, axis x line=none, clip=false, ytick style={draw=none}, axis y line=left, axis line style={-, line width=0.6pt}, ylabel style={font=\footnotesize, align=center}, name=s, at={(e.south west)}, anchor=north west, yshift=-2mm, height=9mm, ymin=-1, ymax=1, ytick=\empty, axis y line=none]
   \addplot[cicmink,line width=0.6pt,samples=700,domain=-0.2:0.86] {0.95*sin(deg(700*x))*(exp(-((x-0.015)/0.016)^2)+0.75*exp(-((x-0.335)/0.012)^2)+exp(-((x-0.815)/0.016)^2))};
   \node[font=\footnotesize,anchor=east] at (axis cs:-0.215,0) {Sounds};
-  \node[font=\footnotesize,anchor=west] at (axis cs:0.05,0.5) {S1}; \node[font=\footnotesize,anchor=west] at (axis cs:0.365,0.5) {S2};
+  \node[font=\footnotesize,anchor=east] at (axis cs:-0.008,0.6) {S1}; \node[font=\footnotesize,anchor=west,inner sep=0pt] at (axis cs:0.358,0.6) {S2};
 \end{axis}
 \foreach \a/\t in {0/{MV closes},0.05/{AV opens},0.32/{AV closes},0.40/{MV opens}} {
   \path (p.south west) -- (p.south east) coordinate[pos={(\a+0.2)/1.06}] (q); \draw[thin,cicmgrey,densely dashed] (q|-p.north) -- (q|-s.south);
 }
 \path (p.north west) -- (p.north east) coordinate[pos=0.1887] (a) coordinate[pos=0.2358] (b) coordinate[pos=0.4906] (c) coordinate[pos=0.5660] (d);
 \foreach \n/\t/\an/\dx in {a/MV closes/south east/1mm, b/AV opens/south west/-1mm, c/AV closes/south east/1mm, d/MV opens/south west/-1mm} \node[font=\footnotesize,anchor=\an,xshift=\dx,text height=1.5ex,text depth=0.4ex] at (\n) {\t};
-\node[font=\footnotesize\bfseries,anchor=south,yshift=5mm] at ($(b)!0.5!(c)$) {Systole};
-\node[font=\footnotesize\bfseries,anchor=south,yshift=5mm] at ($(d)!0.5!(p.north east)$) {Diastole};
+\node[font=\footnotesize\bfseries,anchor=south,yshift=5mm] at ($(b)!0.5!(c)$) {Systole\strut};
+\node[font=\footnotesize\bfseries,anchor=south,yshift=5mm] at ($(d)!0.5!(p.north east)$) {Diastole\strut};
 \begin{scope}[shift={(s.south west)},yshift=-6mm]
 \fill[cicmbluetint] (0,-0.15) rectangle (0.5,0.15); \node[font=\footnotesize,anchor=west] at (0.55,0) {isovolumetric (all valves shut)};
 \fill[cicmaccenttint,opacity=0.55] (5.6,-0.15) rectangle (6.1,0.15); \node[font=\footnotesize,anchor=west] at (6.15,0) {ejection};

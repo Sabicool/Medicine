@@ -1,0 +1,23 @@
+% Expiratory flow with and without gas trapping
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\draw[thin,->] (0.0,-3.600) -- (0.0,0.100);
+\draw[thin,cicmgrey] (0.0,-1.800) -- (6.100,-1.800);
+\node[font=\footnotesize,align=center,rotate=90,anchor=south] at (-0.62,-1.800) {Flow\\(L/min)};
+\draw[thin] (-0.07,-3.343) -- (0.0,-3.343) node[font=\scriptsize,anchor=east,xshift=-1.5pt] {$-$60};
+\draw[thin] (-0.07,-1.800) -- (0.0,-1.800) node[font=\scriptsize,anchor=east,xshift=-1.5pt] {0};
+\draw[thin] (-0.07,-0.257) -- (0.0,-0.257) node[font=\scriptsize,anchor=east,xshift=-1.5pt] {60};
+\draw[cicmblue,line width=1.2pt,line join=round] (0.000,-1.800) -- (0.286,-1.800) -- (0.290,-0.566) -- (0.896,-0.566) -- (0.900,-3.355) -- (1.055,-2.927) -- (1.138,-2.750) -- (1.230,-2.585) -- (1.327,-2.442) -- (1.428,-2.320) -- (1.540,-2.213) -- (1.656,-2.124) -- (1.782,-2.050) -- (1.917,-1.988) -- (2.067,-1.938) -- (2.237,-1.897) -- (2.638,-1.842) -- (3.195,-1.813) -- (3.200,-0.566) -- (3.805,-0.566) -- (3.810,-3.368) -- (3.965,-2.937) -- (4.047,-2.758) -- (4.139,-2.592) -- (4.236,-2.448) -- (4.338,-2.324) -- (4.449,-2.216) -- (4.565,-2.127) -- (4.691,-2.052) -- (4.827,-1.990) -- (4.977,-1.939) -- (5.141,-1.899) -- (5.543,-1.843) -- (6.100,-1.814);
+\node[font=\footnotesize,anchor=north east] at (6.100,-3.630) {Time};
+\node[font=\footnotesize\bfseries,anchor=south,align=center] at (3.292,0.12) {No gas trapping\strut};
+\draw[thin,<-,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=3.5pt,cicmink] (3.001,-1.820) -- (2.421,-2.469) node[font=\footnotesize,anchor=north,align=center,inner sep=1.5pt] {flow reaches\\zero};
+\draw[thin,->] (7.0,-3.600) -- (7.0,0.100);
+\draw[thin,cicmgrey] (7.0,-1.800) -- (13.100,-1.800);
+\draw[cicmblue,line width=1.2pt,line join=round] (7.000,-1.927) -- (7.286,-1.907) -- (7.290,-0.566) -- (7.896,-0.566) -- (7.900,-2.364) -- (8.385,-2.220) -- (8.917,-2.104) -- (9.513,-2.011) -- (10.195,-1.940) -- (10.200,-0.566) -- (10.805,-0.566) -- (10.810,-2.397) -- (11.289,-2.246) -- (11.822,-2.122) -- (12.417,-2.024) -- (13.100,-1.948);
+\node[font=\footnotesize,anchor=north east] at (13.100,-3.630) {Time};
+\node[font=\footnotesize\bfseries,anchor=south,align=center] at (10.292,0.12) {Gas trapping (auto-PEEP)\strut};
+\draw[thin,<-,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=3.5pt,cicmink] (10.108,-1.947) -- (9.517,-2.726) node[font=\footnotesize,anchor=north,align=center,inner sep=1.5pt] {next breath starts\\before flow reaches zero};
+\end{tikzpicture}
+\end{document}

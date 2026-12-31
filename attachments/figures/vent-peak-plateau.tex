@@ -1,0 +1,39 @@
+% Peak and plateau pressure with high resistance and with low compliance
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\draw[thin,->] (0.0,-4.600) -- (0.0,0.100);
+\draw[thin,cicmgrey] (0.0,-4.600) -- (3.850,-4.600);
+\node[font=\footnotesize,align=center,rotate=90,anchor=south] at (-0.62,-2.300) {Pressure\\(cmH$_2$O)};
+\draw[thin] (-0.07,-4.600) -- (0.0,-4.600) node[font=\scriptsize,anchor=east,xshift=-1.5pt] {0};
+\draw[thin] (-0.07,-3.389) -- (0.0,-3.389) node[font=\scriptsize,anchor=east,xshift=-1.5pt] {10};
+\draw[thin] (-0.07,-2.179) -- (0.0,-2.179) node[font=\scriptsize,anchor=east,xshift=-1.5pt] {20};
+\draw[thin] (-0.07,-0.968) -- (0.0,-0.968) node[font=\scriptsize,anchor=east,xshift=-1.5pt] {30};
+\draw[cicmaccent,line width=1.2pt,line join=round] (0.000,-3.995) -- (0.585,-3.995) -- (0.592,-3.026) -- (1.518,-1.816) -- (1.525,-2.670) -- (1.651,-2.723) -- (1.814,-2.754) -- (2.036,-2.769) -- (2.414,-2.774) -- (2.421,-3.995) -- (3.850,-3.995);
+\node[font=\footnotesize,anchor=north east] at (3.850,-4.630) {Time};
+\node[font=\footnotesize,anchor=south,align=center] at (1.925,0.12) {\textbf{Normal}\\{\footnotesize reference}\strut};
+\draw[thin,<->,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=1.2pt,shorten >=1.2pt] (2.888,-2.784) -- (2.888,-1.816); \node[font=\footnotesize,anchor=west,align=left] at (2.888,-2.300) {resistive};
+\draw[thin,<->,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=1.2pt,shorten >=1.2pt] (2.888,-3.995) -- (2.888,-2.784); \node[font=\footnotesize,anchor=west,align=left] at (2.888,-3.389) {elastic};
+\draw[thin,cicmgrey,densely dashed] (1.481,-2.784) -- (2.962,-2.784) node[font=\footnotesize,cicmink,anchor=south east,inner sep=1.5pt] {};
+\draw[thin,cicmgrey,densely dashed] (1.481,-1.816) -- (2.962,-1.816) node[font=\footnotesize,cicmink,anchor=south east,inner sep=1.5pt] {};
+\draw[thin,->] (4.6,-4.600) -- (4.6,0.100);
+\draw[thin,cicmgrey] (4.6,-4.600) -- (8.450,-4.600);
+\draw[cicmaccent,line width=1.2pt,line join=round] (4.600,-3.995) -- (5.185,-3.995) -- (5.192,-2.058) -- (6.118,-0.847) -- (6.125,-2.670) -- (6.251,-2.723) -- (6.414,-2.754) -- (6.636,-2.769) -- (7.014,-2.774) -- (7.021,-3.995) -- (8.450,-3.995);
+\node[font=\footnotesize,anchor=north east] at (8.450,-4.630) {Time};
+\node[font=\footnotesize,anchor=south,align=center] at (6.525,0.12) {\textbf{High resistance}\\{\footnotesize peak rises, plateau does not}\strut};
+\draw[thin,<->,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=1.2pt,shorten >=1.2pt] (7.488,-2.784) -- (7.488,-0.847); \node[font=\footnotesize,anchor=west,align=left] at (7.488,-1.816) {resistive};
+\draw[thin,<->,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=1.2pt,shorten >=1.2pt] (7.488,-3.995) -- (7.488,-2.784); \node[font=\footnotesize,anchor=west,align=left] at (7.488,-3.389) {elastic};
+\draw[thin,cicmgrey,densely dashed] (6.081,-2.784) -- (7.562,-2.784) node[font=\footnotesize,cicmink,anchor=south east,inner sep=1.5pt] {};
+\draw[thin,cicmgrey,densely dashed] (6.081,-0.847) -- (7.562,-0.847) node[font=\footnotesize,cicmink,anchor=south east,inner sep=1.5pt] {};
+\draw[thin,->] (9.2,-4.600) -- (9.2,0.100);
+\draw[thin,cicmgrey] (9.2,-4.600) -- (13.050,-4.600);
+\draw[cicmaccent,line width=1.2pt,line join=round] (9.200,-3.995) -- (9.785,-3.995) -- (9.792,-3.026) -- (10.718,-0.605) -- (10.725,-1.450) -- (10.851,-1.503) -- (11.014,-1.534) -- (11.236,-1.548) -- (11.614,-1.554) -- (11.621,-3.995) -- (13.050,-3.995);
+\node[font=\footnotesize,anchor=north east] at (13.050,-4.630) {Time};
+\node[font=\footnotesize,anchor=south,align=center] at (11.125,0.12) {\textbf{Low compliance}\\{\footnotesize peak and plateau both rise}\strut};
+\draw[thin,<->,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=1.2pt,shorten >=1.2pt] (12.088,-1.574) -- (12.088,-0.605); \node[font=\footnotesize,anchor=west,align=left] at (12.088,-1.089) {resistive};
+\draw[thin,<->,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=1.2pt,shorten >=1.2pt] (12.088,-3.995) -- (12.088,-1.574); \node[font=\footnotesize,anchor=west,align=left] at (12.088,-2.784) {elastic};
+\draw[thin,cicmgrey,densely dashed] (10.681,-1.574) -- (12.162,-1.574) node[font=\footnotesize,cicmink,anchor=south east,inner sep=1.5pt] {};
+\draw[thin,cicmgrey,densely dashed] (10.681,-0.605) -- (12.162,-0.605) node[font=\footnotesize,cicmink,anchor=south east,inner sep=1.5pt] {};
+\end{tikzpicture}
+\end{document}

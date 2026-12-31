@@ -1,0 +1,30 @@
+% Expiratory hold: with the valves shut, airway pressure rises to total PEEP
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\fill[cicmbluetint] (5.162,-9.060) rectangle (10.323,0.1);
+\draw[thin,->] (0,-4.400) -- (0,0.100);
+\draw[thin,cicmgrey] (0,-4.400) -- (12.200,-4.400);
+\node[font=\footnotesize,align=center,rotate=90,anchor=south] at (-0.12,-2.200) {Pressure};
+\draw[cicmaccent,line width=1.2pt,line join=round] (0.000,-3.520) -- (0.927,-3.520) -- (0.938,-2.112) -- (2.405,-0.352) -- (2.417,-1.594) -- (2.510,-1.637) -- (2.616,-1.671) -- (2.886,-1.717) -- (2.898,-3.520) -- (5.173,-3.520) -- (5.244,-3.298) -- (5.326,-3.101) -- (5.420,-2.936) -- (5.525,-2.805) -- (5.631,-2.715) -- (5.760,-2.643) -- (5.912,-2.591) -- (6.100,-2.555) -- (6.405,-2.531) -- (6.863,-2.521) -- (10.323,-2.518) -- (10.335,-3.520) -- (12.200,-3.520);
+\draw[thin,->] (0,-6.980) -- (0,-4.680);
+\draw[thin,cicmgrey] (0,-5.880) -- (12.200,-5.880);
+\node[font=\footnotesize,align=center,rotate=90,anchor=south] at (-0.12,-5.880) {Flow};
+\draw[cicmblue,line width=1.2pt,line join=round] (0.000,-5.880) -- (0.927,-5.880) -- (0.938,-5.068) -- (2.405,-5.068) -- (2.417,-5.880) -- (2.886,-5.880) -- (2.898,-6.181) -- (3.977,-6.110) -- (5.162,-6.050) -- (5.173,-5.880) -- (10.323,-5.880) -- (10.335,-6.050) -- (12.200,-5.986);
+\draw[thin,->] (0,-9.060) -- (0,-7.260);
+\draw[thin,cicmgrey] (0,-9.060) -- (12.200,-9.060);
+\node[font=\footnotesize,align=center,rotate=90,anchor=south] at (-0.12,-8.210) {Volume};
+\draw[cicmochre,line width=1.2pt,line join=round] (0.000,-9.060) -- (0.938,-9.060) -- (2.417,-7.632) -- (2.898,-7.632) -- (3.425,-7.809) -- (3.977,-7.971) -- (4.563,-8.120) -- (5.173,-8.254) -- (10.335,-8.254) -- (11.226,-8.415) -- (12.200,-8.555);
+\node[font=\footnotesize,anchor=north east] at (12.200,-9.090) {Time};
+\node[font=\footnotesize\bfseries,anchor=south,align=center] at (7.742,0.12) {expiratory hold\strut};
+\draw[thin,cicmgrey,densely dashed] (5.162,-3.520) -- (10.323,-3.520) node[font=\footnotesize,cicmink,anchor=south east,inner sep=1.5pt] {};
+\draw[thin,cicmgrey,densely dashed] (10.323,-2.518) -- (10.792,-2.518) node[font=\footnotesize,cicmink,anchor=south east,inner sep=1.5pt] {};
+\node[font=\footnotesize,anchor=north,align=center] at (7.742,-3.590) {set PEEP};
+\draw[thin,<->,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=1.2pt,shorten >=1.2pt] (7.742,-3.520) -- (7.742,-2.518); \node[font=\footnotesize,anchor=west,align=left] at (7.742,-3.019) {\textbf{auto-PEEP}};
+\node[font=\footnotesize,anchor=south,align=center] at (7.742,-2.448) {total PEEP};
+\draw[thin,<-,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=3.5pt,cicmink] (4.577,-6.077) -- (3.637,-6.523) node[font=\footnotesize,anchor=north,align=center,inner sep=1.5pt] {gas still flowing out\\when the hold starts};
+\node[font=\footnotesize,anchor=south,align=center] at (7.742,-5.795) {no flow};
+\node[font=\footnotesize,anchor=center,align=center] at (7.742,-8.657) {trapped gas};
+\end{tikzpicture}
+\end{document}

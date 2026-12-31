@@ -291,7 +291,7 @@ $$
 	- Aspirin ingestion causing hyperventilation
 - Most drug overdose causes respiratory acidosis
 ## A-a Gradient and Oxygenation
-![[ICU_One_pager_hypoxemia.png]]
+![[ICU_One_pager_hypoxemia.png|Hypoxia and hypoxaemia. ICU One Pager by Nick Mark (onepagericu.com), CC BY-SA 3.0]]
 - Hypoxia = pathophysiological state of inadequate oxygenation for aerobic metabolism; aetiologies include hypoxaemia, anaemia, dyshaemoglobinaemia, histotoxic hypoxia (e.g. cyanide poisoning)
 - Hypoxaemia = ↓ concentration of oxygen in arterial blood
 - $P_\text{a}\ce{O2}$ is the amount of oxygen dissolved in the blood and is measured directly from the ABG (normal >85 mmHg for young adult, child and >75 mmHg for elderly)
@@ -517,7 +517,7 @@ $$
 - [Hypoxia & Hypoxemia — ICU One Pager](https://onepagericu.com/hypoxia)
 # Useful resources
 - https://onepagericu.com/acid-base
-![[2024-04-24_09-38-53_screenshot.png]]
+![[2024-04-24_09-38-53_screenshot.png|Acid-base. ICU One Pager by Nick Mark (onepagericu.com), CC BY-SA 3.0]]
 
 [^1]: With the exception being patients with extreme diets (e.g. severe anorexia)
 [^2]: The normal A-a gradient also increases with higher $F_\text{I}\ce{O2}$ and may be >100 mmHg in an elderly patient on 100% $\ce{O2}$

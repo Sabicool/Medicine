@@ -7,8 +7,8 @@
 \addplot[cicmaccent,line width=1.2pt,domain=-2:10] {6.8*(1-exp(-(x+2)/3))};
 \addplot[cicmblue,line width=1.2pt,dashed,samples at={-3,0,7}] {min(7,7-x)};
 \fill[cicmink] (axis cs:1.995,5.005) circle (0.8mm);
-\draw[thin,<-] (axis cs:2.15,5.25) -- (axis cs:3.4,7.7) node[font=\footnotesize,anchor=south,inner sep=1pt] {operating point};
-\draw[thin,<-] (axis cs:7,0.15) -- (axis cs:8,1.6) node[font=\footnotesize,anchor=south,inner sep=1pt] {MSFP};
+\draw[thin,<-,shorten <=1.7mm] (axis cs:1.995,5.005) -- (axis cs:3.4,7.7) node[font=\footnotesize,anchor=south,inner sep=1pt] {operating point};
+\draw[thin,<-,shorten <=3.5pt] (axis cs:7,0) -- (axis cs:8,1.6) node[font=\footnotesize,anchor=south,inner sep=1pt] {MSFP};
 \end{axis}
 \begin{axis}[cicm, at={(5.15cm,0)}, anchor=south west, scale only axis, width=42mm, height=44mm, xmin=-3, xmax=11, ymin=0, ymax=10, xtick=\empty, ytick=\empty, clip=false, xlabel={Right atrial pressure}, ylabel={}, label style={font=\footnotesize}, title={\textbf{$\uparrow$ MSFP}\\{\footnotesize fluid: $\uparrow$ CO and $\uparrow$ RAP}}, title style={align=center,font=\small,yshift=-1mm}]
 \addplot[cicmaccent,line width=1.2pt,domain=-2:10] {6.8*(1-exp(-(x+2)/3))};

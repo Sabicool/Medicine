@@ -1,0 +1,12 @@
+% How ventilator-associated pneumonia develops
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\tikzset{b/.style={box,minimum width=32mm,minimum height=9mm}}
+\node[b] (a) at (0,3) {enteral feeding}; \node[b] (p) at (0,0) {PPI therapy}; \node[b] (g) at (0,1.5) {$\uparrow$ gastric pH}; \node[b] (l) at (4.6,2.25) {$\uparrow$ gastric\\bacterial load}; \node[b] (m) at (9.0,2.25) {microaspiration};
+\node[accent box,minimum width=30mm,minimum height=11mm] (v) at (9.0,-0.9) {\textbf{pneumonia}}; \node[b,fill=cicmpaper] (h) at (4.6,-0.9) {impaired defences\\{\footnotesize $\downarrow$ cough, $\downarrow$ mucociliary}\\{\footnotesize clearance}};
+\node[b,fill=cicmpaper] (e) at (0,-2.9) {contaminated\\equipment}; \node[b,fill=cicmpaper] (i) at (4.6,-2.9) {inhaled bacteria}; \node[b,fill=cicmpaper] (s) at (9.0,-2.9) {blood-borne spread};
+\draw[->] (a.east) -- (l.west|-0,2.45); \draw[->] (p) -- (g); \draw[->] (g.east) -- (l.west|-0,2.05); \draw[->] (l) -- (m); \draw[->,thick,cicmaccent] (m) -- (v); \draw[->] (h) -- (v); \draw[->] (e) -- (i); \draw[->] (i.north east) -- (v.south west); \draw[->] (s) -- (v);
+\end{tikzpicture}
+\end{document}

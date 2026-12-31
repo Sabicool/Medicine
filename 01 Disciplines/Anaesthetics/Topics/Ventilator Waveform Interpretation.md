@@ -9,13 +9,13 @@ Rotations:
 
 # Pressure Waveform
 
-![[ventilator pressure waveform.jpg]]
+![[vent-pressure-waveform.svg|Airway pressure in a constant-flow breath with an inspiratory pause]] ^fig-vent-pressure-waveform
 
 # Peak Pressure
 
 - High peak pressure suggests possibility of airway narrowing (e.g. ET tube being kinked, ventilator tubing being full of fluid or bronchospasm)
 
-![[pressure ciurve high vs normal airway resistance.jpg]]
+![[vent-peak-plateau.svg|Peak and plateau pressure with high airway resistance and with low compliance]] ^fig-vent-peak-plateau
 
 # Plateau Pressure
 
@@ -23,12 +23,10 @@ Rotations:
 
 $$
 \begin{align*}
-\text{Plateau Pressure}&=\frac{\text{Tidal Volume}}{\text{Static Compliance}} & \text{Static Pressure}&=\frac{\text{Tidal Volume}}{\text{Driving Pressure}} \\
+\text{Plateau Pressure}&=\frac{\text{Tidal Volume}}{\text{Static Compliance}}+\text{PEEP} & \text{Static Compliance}&=\frac{\text{Tidal Volume}}{\text{Driving Pressure}} \\
 \text{Driving Pressure} & = \text{Plateau Pressure}- \text{PEEP}
 \end{align*}
 $$
-
-![[pressure curve high vs normal lung compliance.jpg]]
 
 # Plateau Decay
 
@@ -40,7 +38,7 @@ $$
 
 # Flow Waveform
 
-![[ventilator flow waveform.jpg]]
+![[vent-flow-waveform.svg|Flow over time in volume control and pressure control]] ^fig-vent-flow-waveform
 
 # Maximum Flow
 
@@ -58,47 +56,35 @@ $$
 - If expiratory flow is prolonged, the airway resistance must be increased
 - If flow does not reach zero by the beginning of the next breath, there must be gas trapping
 
-![[flow curves in increased airway resistance and gas trapping.jpg]]
+![[vent-gas-trapping.svg|Expiratory flow with and without gas trapping]] ^fig-vent-gas-trapping
 
 # Pressure-Volume Loop
 
-![[anatomy of the pressure-volume loop.jpg]]
+![[vent-pv-loop-anatomy.svg|Pressure-volume loop of a volume-controlled breath with constant flow]] ^fig-vent-pv-loop-anatomy
 
 - Above mode is mandatory with volume as the control variable and flow as constant
 - **Lower inflection point ($P_{\text{flex}}$):** the airway pressure which designates the critical opening pressure (takes more pressure to re-inflate a collapsed alveolus than it takes to distend a deflated one)
 - **Upper inflection point:** corresponds to the deflation of the most hyperinflated lung units
 
-## Idealised Pressure-Volume Loop of Volume-Controlled Ventilation
+## Pressure-Volume Loops by Mode
 
-![[pressure-volume loop of an ideal CMV patient.jpg]]
-
-## Idealised Pressure-Volume Loop of Pressure-Controlled Ventilation
-
-![pressure-volume loop of an ideal PCV patient](https://www.derangedphysiology.com/main/sites/default/files/php/Respiratory-failure-and-mechanical-ventilation/images/pressure-volume%20loop%20of%20an%20ideal%20PCV%20patient.jpg)
-
-## Realistic Pressure-Volume Loop of Pressure-Controlled Ventilation
-
-![[pressure volume loop in SIMV-PRVC.jpg]]
+![[vent-pv-loop-modes.svg|Pressure-volume loops in volume control, pressure control and a patient-triggered pressure-controlled breath]] ^fig-vent-pv-loop-modes
 
 # Changes with Respiratory Compliance
 
 - As lungs decrease in compliance, in volume-controlled mode higher peak airway pressures will develop and a beaked region will develop indicating alveolar overdistention
 
-![[influence of changes in lung compliance on the pressure-volume curve in CMV.jpg]]
-
 - In pressure-controlled mode, the volume generated will decrease resulting in hypoventilation and hypercapnoea
 
-![[influence of changes in lung compliance on the pressure-volume curve in PCV.jpg]]
+![[vent-pv-loop-compliance.svg|Effect of falling lung compliance on the loop in volume control and pressure control]] ^fig-vent-pv-loop-compliance
 
 # Air Leak
 
 - With an air leak in the circuit, the volume does not return to zero
 
-![[pressure volume loop with a leak.jpg]]
-
 # Patient-Ventilator Dyssynchrony
 
-![[A pressure-volume loop with patient-ventilator dyssynchrony.jpg]]
+![[vent-pv-loop-problems.svg|Pressure-volume loops with an air leak and with patient-ventilator dyssynchrony]] ^fig-vent-pv-loop-problems
 
 # Work of Breathing
 
@@ -113,13 +99,4 @@ $$
 - Hence the work of breathing is the area to the left of the pressure-volume loop
 - Anything that increases the convexity of the inspiratory curve or pushes the whole loop to the right increases the work of breathing
 
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
-  <figure style="text-align: center;">
-    <img src="work of breathing on a pressure-volume loop.jpg" style="width: 100%;">
-    <figcaption><b>Figure 17.</b> Work of Breathing (normal)</figcaption>
-  </figure>
-  <figure style="text-align: center;">
-    <img src="work of breathing and intrinsic peep.jpg" style="width: 100%;">
-    <figcaption><b>Figure 18.</b> Work of Breathing in asthma</figcaption>
-  </figure>
-</div>
+![[vent-work-of-breathing.svg|Work of breathing on the pressure-volume loop, normal and in asthma]] ^fig-vent-work-of-breathing

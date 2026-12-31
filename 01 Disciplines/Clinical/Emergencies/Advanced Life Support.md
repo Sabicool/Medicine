@@ -34,7 +34,7 @@ tags:
 > - Reducing time to defibrillation
 > Once defibrillator pads are attached, do a rhythm assessment as soon as possible. Chest compressions and ventilation must be undertaken immediately but should not delay attempts to deliver the first shock to defibrillate those patients in VF/pVT
 
-![[Pasted image 20260322105755.png]]
+![[Pasted image 20260322105755.png|Cardiac arrest. ICU One Pager by Nick Mark (onepagericu.com), CC BY-SA 3.0]]
 
 > [!NOTE] 5 Phase Approach to the Cardiac Arrest
 > 1. Identify the arrest ([[Basic Life Support|DRSABCD]], call for help)

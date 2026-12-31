@@ -8,7 +8,7 @@ aliases:
 ---
 ![[Pasted image 20260416004448.png]]
 
-![[Pasted image 20260415230036.png]]
+![[Pasted image 20260415230036.png|Non-invasive ventilation. ICU One Pager by Nick Mark (onepagericu.com), CC BY-SA 3.0]]
 # Definitions
 
 - CPAP

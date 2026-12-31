@@ -1,0 +1,11 @@
+% Alveolar recruitment and dead space as PEEP rises
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[cicm, scale only axis, width=88mm, height=50mm, xmin=0, xmax=10.5, ymin=0, ymax=10.5, xtick={1,9.5}, xticklabels={low,high}, ytick=\empty, xlabel={PEEP}, ylabel={Relative effect}, clip=false]
+\addplot[cicmblue,line width=1.3pt,domain=0:10] {0.8+7.4/(1+exp(-1.35*(x-3.6)))}; \addplot[cicmaccent,line width=1.3pt,dashed,domain=0:10] {0.8+0.07*exp(0.49*x)-0.07};
+\node[label,cicmblue,anchor=south east] at (axis cs:4.2,6.6) {alveolar recruitment}; \node[label,cicmaccent,anchor=north west] at (axis cs:7.3,2.6) {alveolar dead space};
+\end{axis}
+\end{tikzpicture}
+\end{document}

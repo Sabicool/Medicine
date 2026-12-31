@@ -1,0 +1,21 @@
+% Inspiratory and expiratory flow in volume and pressure control
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\draw[thin,->] (0,-4.600) -- (0,0.100);
+\draw[thin,cicmgrey] (0,-2.300) -- (12.600,-2.300);
+\node[font=\footnotesize,align=center,rotate=90,anchor=south] at (-0.62,-2.300) {Flow\\(L/min)};
+\draw[thin] (-0.07,-4.271) -- (0,-4.271) node[font=\scriptsize,anchor=east,xshift=-1.5pt] {$-$60};
+\draw[thin] (-0.07,-2.300) -- (0,-2.300) node[font=\scriptsize,anchor=east,xshift=-1.5pt] {0};
+\draw[thin] (-0.07,-0.329) -- (0,-0.329) node[font=\scriptsize,anchor=east,xshift=-1.5pt] {60};
+\draw[cicmblue,line width=1.2pt,line join=round] (0.000,-2.300) -- (0.843,-2.300) -- (0.851,-0.723) -- (1.916,-0.723) -- (1.924,-2.300) -- (2.605,-2.300) -- (2.614,-4.287) -- (2.758,-3.975) -- (2.903,-3.712) -- (3.056,-3.478) -- (3.227,-3.264) -- (3.405,-3.080) -- (3.601,-2.919) -- (3.814,-2.782) -- (4.044,-2.667) -- (4.282,-2.577) -- (4.546,-2.503) -- (4.836,-2.444) -- (5.168,-2.397) -- (5.542,-2.363) -- (5.976,-2.338) -- (7.160,-2.309) -- (7.185,-1.629) -- (7.219,-1.106) -- (7.262,-0.803) -- (7.288,-0.725) -- (7.322,-0.688) -- (7.356,-0.695) -- (7.398,-0.737) -- (7.722,-1.207) -- (7.866,-1.378) -- (8.011,-1.523) -- (8.164,-1.652) -- (8.335,-1.770) -- (8.514,-1.871) -- (8.701,-1.956) -- (8.709,-3.931) -- (8.846,-3.688) -- (8.982,-3.482) -- (9.126,-3.297) -- (9.280,-3.132) -- (9.441,-2.987) -- (9.620,-2.856) -- (9.808,-2.746) -- (10.012,-2.650) -- (10.225,-2.573) -- (10.455,-2.508) -- (10.710,-2.454) -- (10.999,-2.409) -- (11.681,-2.349) -- (12.600,-2.317);
+\node[font=\footnotesize,anchor=north east] at (12.600,-4.630) {Time};
+\node[font=\footnotesize\bfseries,anchor=south,align=center] at (1.703,0.12) {Constant flow\\{\footnotesize\mdseries volume control}\strut};
+\node[font=\footnotesize\bfseries,anchor=south,align=center] at (8.003,0.12) {Decelerating flow\\{\footnotesize\mdseries pressure control}\strut};
+\draw[thin,<-,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=3.5pt,cicmink] (2.214,-2.300) -- (2.980,-1.380) node[font=\footnotesize,anchor=south west,align=center,inner sep=1.5pt] {inspiratory\\pause};
+\draw[thin,<-,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=3.5pt,cicmink] (2.647,-4.209) -- (3.746,-4.206) node[font=\footnotesize,anchor=west,align=center,inner sep=1.5pt] {peak expiratory flow};
+\draw[thin,<-,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=3.5pt,cicmink] (8.701,-2.037) -- (9.705,-1.380) node[font=\footnotesize,anchor=south west,align=center,inner sep=1.5pt] {end-inspiratory flow};
+\draw[thin,<-,>={Stealth[length=1.9mm,width=1.5mm]},shorten <=3.5pt,cicmink] (5.788,-2.347) -- (5.789,-3.023) node[font=\footnotesize,anchor=north,align=center,inner sep=1.5pt] {back to zero\\before next breath};
+\end{tikzpicture}
+\end{document}

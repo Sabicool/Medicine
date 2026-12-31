@@ -5,7 +5,7 @@ Rotations:
   - "[[02 Rotations/Intensive Care Unit|Intensive Care Unit]]"
   - "[[Anaesthetics]]"
 ---
-![[Pasted image 20260329010927.png]]
+![[Pasted image 20260329010927.png|Mechanical ventilation. ICU One Pager by Nick Mark (onepagericu.com), CC BY-SA 3.0]]
 
 # Mechanical Ventilation
 

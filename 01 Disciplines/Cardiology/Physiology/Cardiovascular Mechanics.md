@@ -131,8 +131,10 @@ $$
 ![[frank-starling-contractility.svg|Frank-Starling curves. At the same end-diastolic volume, stroke volume depends on contractility]] ^fig-frank-starling-contractility
 
 # Analogy
-![[Pasted image 20260424123516.png]]
-- Stoke volume here is how far the rock will travel when released
+
+![[slingshot-analogy.svg|Slingshot analogy for the determinants of stroke volume]] ^fig-slingshot-analogy
+
+- Stroke volume here is how far the rock will travel when released
 # Venous Return
 - At most circumstances $\text{Cardiac Output}=\text{Venous Return}$
 $$
