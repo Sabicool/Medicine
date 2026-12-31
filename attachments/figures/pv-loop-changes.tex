@@ -1,0 +1,38 @@
+% How preload, afterload, contractility and compliance change the PV loop
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[cicm, at={(0cm,6.3cm)}, anchor=south west, scale only axis, width=60mm, height=42mm, xmin=0, xmax=155, ymin=0, ymax=175, xtick=\empty, ytick=\empty, xlabel={LV volume}, ylabel={LV pressure}, label style={font=\footnotesize}, title={\textbf{$\uparrow$ Preload}\\{\footnotesize $\uparrow$ stroke volume, $\uparrow$ pulse pressure}}, title style={align=center,font=\small,yshift=-1mm}]
+\path[fill=cicmaccenttint,fill opacity=0.6,draw=cicmaccent,draw opacity=1,line width=1.3pt] (axis cs:54,2.42) -- (axis cs:61.17,3.02) -- (axis cs:68.33,3.72) -- (axis cs:75.50,4.50) -- (axis cs:82.67,5.40) -- (axis cs:89.83,6.42) -- (axis cs:97.00,7.57) -- (axis cs:104.17,8.89) -- (axis cs:111.33,10.39) -- (axis cs:118.50,12.10) -- (axis cs:125.67,14.04) -- (axis cs:132.83,16.25) -- (axis cs:140.00,18.76) -- (axis cs:140,84) .. controls (axis cs:129.7,133) and (axis cs:92.7,139) .. (axis cs:54,110) -- cycle;
+\path[draw=cicmgrey,line width=0.8pt,densely dashed] (axis cs:50,2.11) -- (axis cs:55.83,2.56) -- (axis cs:61.67,3.07) -- (axis cs:67.50,3.63) -- (axis cs:73.33,4.25) -- (axis cs:79.17,4.95) -- (axis cs:85.00,5.71) -- (axis cs:90.83,6.57) -- (axis cs:96.67,7.52) -- (axis cs:102.50,8.57) -- (axis cs:108.33,9.74) -- (axis cs:114.17,11.04) -- (axis cs:120.00,12.49) -- (axis cs:120,80) .. controls (axis cs:111.6,120) and (axis cs:81.5,126) .. (axis cs:50,100) -- cycle;
+\addplot[cicmgrey,line width=0.6pt,domain=10:78,samples=2] {2.5*(x-10)};
+\addplot[cicmgrey,line width=0.6pt,domain=10:150,samples=60] {2*(exp(0.018*(x-10))-1)};
+\end{axis}
+\begin{axis}[cicm, at={(7.6cm,6.3cm)}, anchor=south west, scale only axis, width=60mm, height=42mm, xmin=0, xmax=155, ymin=0, ymax=175, xtick=\empty, ytick=\empty, xlabel={LV volume}, ylabel={LV pressure}, label style={font=\footnotesize}, title={\textbf{$\uparrow$ Afterload}\\{\footnotesize $\downarrow$ stroke volume, $\uparrow$ systolic and diastolic pressure}}, title style={align=center,font=\small,yshift=-1mm}]
+\path[fill=cicmaccenttint,fill opacity=0.6,draw=cicmaccent,draw opacity=1,line width=1.3pt] (axis cs:68,3.68) -- (axis cs:72.33,4.14) -- (axis cs:76.67,4.64) -- (axis cs:81.00,5.18) -- (axis cs:85.33,5.76) -- (axis cs:89.67,6.39) -- (axis cs:94.00,7.07) -- (axis cs:98.33,7.81) -- (axis cs:102.67,8.60) -- (axis cs:107.00,9.46) -- (axis cs:111.33,10.39) -- (axis cs:115.67,11.40) -- (axis cs:120.00,12.49) -- (axis cs:120,112) .. controls (axis cs:113.8,158) and (axis cs:91.4,164) .. (axis cs:68,145) -- cycle;
+\path[draw=cicmgrey,line width=0.8pt,densely dashed] (axis cs:50,2.11) -- (axis cs:55.83,2.56) -- (axis cs:61.67,3.07) -- (axis cs:67.50,3.63) -- (axis cs:73.33,4.25) -- (axis cs:79.17,4.95) -- (axis cs:85.00,5.71) -- (axis cs:90.83,6.57) -- (axis cs:96.67,7.52) -- (axis cs:102.50,8.57) -- (axis cs:108.33,9.74) -- (axis cs:114.17,11.04) -- (axis cs:120.00,12.49) -- (axis cs:120,80) .. controls (axis cs:111.6,120) and (axis cs:81.5,126) .. (axis cs:50,100) -- cycle;
+\addplot[cicmgrey,line width=0.6pt,domain=10:78,samples=2] {2.5*(x-10)};
+\addplot[cicmgrey,line width=0.6pt,domain=10:150,samples=60] {2*(exp(0.018*(x-10))-1)};
+\end{axis}
+\begin{axis}[cicm, at={(0cm,0cm)}, anchor=south west, scale only axis, width=60mm, height=42mm, xmin=0, xmax=155, ymin=0, ymax=175, xtick=\empty, ytick=\empty, xlabel={LV volume}, ylabel={LV pressure}, label style={font=\footnotesize}, title={\textbf{$\uparrow$ Contractility}\\{\footnotesize ESPVR steepens, so $\uparrow$ stroke volume}}, title style={align=center,font=\small,yshift=-1mm}]
+\path[fill=cicmaccenttint,fill opacity=0.6,draw=cicmaccent,draw opacity=1,line width=1.3pt] (axis cs:39,1.37) -- (axis cs:45.75,1.81) -- (axis cs:52.50,2.30) -- (axis cs:59.25,2.85) -- (axis cs:66.00,3.48) -- (axis cs:72.75,4.19) -- (axis cs:79.50,4.99) -- (axis cs:86.25,5.89) -- (axis cs:93.00,6.91) -- (axis cs:99.75,8.06) -- (axis cs:106.50,9.36) -- (axis cs:113.25,10.83) -- (axis cs:120.00,12.49) -- (axis cs:120,84) .. controls (axis cs:110.3,138) and (axis cs:75.5,144) .. (axis cs:39,116) -- cycle;
+\path[draw=cicmgrey,line width=0.8pt,densely dashed] (axis cs:50,2.11) -- (axis cs:55.83,2.56) -- (axis cs:61.67,3.07) -- (axis cs:67.50,3.63) -- (axis cs:73.33,4.25) -- (axis cs:79.17,4.95) -- (axis cs:85.00,5.71) -- (axis cs:90.83,6.57) -- (axis cs:96.67,7.52) -- (axis cs:102.50,8.57) -- (axis cs:108.33,9.74) -- (axis cs:114.17,11.04) -- (axis cs:120.00,12.49) -- (axis cs:120,80) .. controls (axis cs:111.6,120) and (axis cs:81.5,126) .. (axis cs:50,100) -- cycle;
+\addplot[cicmgrey,line width=0.6pt,domain=10:78,samples=2] {2.5*(x-10)};
+\addplot[cicmblue,line width=1pt,domain=10:52,samples=2] {4*(x-10)};
+\addplot[cicmgrey,line width=0.6pt,domain=10:150,samples=60] {2*(exp(0.018*(x-10))-1)};
+\end{axis}
+\begin{axis}[cicm, at={(7.6cm,0cm)}, anchor=south west, scale only axis, width=60mm, height=42mm, xmin=0, xmax=155, ymin=0, ymax=175, xtick=\empty, ytick=\empty, xlabel={LV volume}, ylabel={LV pressure}, label style={font=\footnotesize}, title={\textbf{$\downarrow$ Compliance}\\{\footnotesize EDPVR steepens, so $\downarrow$ EDV despite $\uparrow$ LVEDP}}, title style={align=center,font=\small,yshift=-1mm}]
+\path[fill=cicmaccenttint,fill opacity=0.6,draw=cicmaccent,draw opacity=1,line width=1.3pt] (axis cs:46.8,3.50) -- (axis cs:51.07,4.19) -- (axis cs:55.33,4.96) -- (axis cs:59.60,5.82) -- (axis cs:63.87,6.80) -- (axis cs:68.13,7.89) -- (axis cs:72.40,9.12) -- (axis cs:76.67,10.51) -- (axis cs:80.93,12.07) -- (axis cs:85.20,13.82) -- (axis cs:89.47,15.79) -- (axis cs:93.73,18.00) -- (axis cs:98.00,20.49) -- (axis cs:98,74) .. controls (axis cs:91.9,111) and (axis cs:69.8,117) .. (axis cs:46.8,92) -- cycle;
+\path[draw=cicmgrey,line width=0.8pt,densely dashed] (axis cs:50,2.11) -- (axis cs:55.83,2.56) -- (axis cs:61.67,3.07) -- (axis cs:67.50,3.63) -- (axis cs:73.33,4.25) -- (axis cs:79.17,4.95) -- (axis cs:85.00,5.71) -- (axis cs:90.83,6.57) -- (axis cs:96.67,7.52) -- (axis cs:102.50,8.57) -- (axis cs:108.33,9.74) -- (axis cs:114.17,11.04) -- (axis cs:120.00,12.49) -- (axis cs:120,80) .. controls (axis cs:111.6,120) and (axis cs:81.5,126) .. (axis cs:50,100) -- cycle;
+\addplot[cicmgrey,line width=0.6pt,domain=10:78,samples=2] {2.5*(x-10)};
+\addplot[cicmgrey,line width=0.6pt,domain=10:150,samples=60] {2*(exp(0.018*(x-10))-1)};
+\addplot[cicmblue,line width=1pt,domain=10:130,samples=60] {2*(exp(0.0275*(x-10))-1)};
+\end{axis}
+\begin{scope}[yshift=-12mm,xshift=2mm]
+\draw[cicmgrey,densely dashed] (0,0)--(0.8,0); \node[label,anchor=west] at (0.85,0) {normal loop};
+\draw[cicmaccent,line width=1.3pt] (3.7,0)--(4.5,0); \node[label,anchor=west] at (4.55,0) {new loop};
+\draw[cicmblue,line width=1pt] (7,0)--(7.8,0); \node[label,anchor=west] at (7.85,0) {shifted ESPVR or EDPVR};
+\end{scope}
+\end{tikzpicture}
+\end{document}

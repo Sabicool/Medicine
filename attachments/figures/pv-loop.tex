@@ -1,0 +1,26 @@
+% LV pressure-volume loop with valve events, stroke work and potential energy
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[cicm, scale only axis, width=100mm, height=66mm, xmin=0, xmax=150, ymin=0, ymax=160, xtick={50,120}, xticklabels={ESV,EDV}, ytick={80,120}, yticklabels={DBP,SBP}, xlabel={LV volume}, xlabel style={at={(axis description cs:1,-0.02)},anchor=north west,xshift=-9mm}, ylabel={LV pressure}, clip=false]
+\fill[cicmbluetint] (axis cs:10,0) -- (axis cs:50,100) -- (axis cs:50.0,2.11) -- (axis cs:46.0,1.82) -- (axis cs:42.0,1.56) -- (axis cs:38.0,1.31) -- (axis cs:34.0,1.08) -- (axis cs:30.0,0.87) -- (axis cs:26.0,0.67) -- (axis cs:22.0,0.48) -- (axis cs:18.0,0.31) -- (axis cs:14.0,0.15) -- (axis cs:10.0,0.00) -- cycle;
+\path[fill=cicmaccenttint,draw=cicmaccent,line width=1.4pt] (axis cs:50,2.11) -- (axis cs:55.83,2.56) -- (axis cs:61.67,3.07) -- (axis cs:67.50,3.63) -- (axis cs:73.33,4.25) -- (axis cs:79.17,4.95) -- (axis cs:85.00,5.71) -- (axis cs:90.83,6.57) -- (axis cs:96.67,7.52) -- (axis cs:102.50,8.57) -- (axis cs:108.33,9.74) -- (axis cs:114.17,11.04) -- (axis cs:120.00,12.49) -- (axis cs:120,80) .. controls (axis cs:111.6,127) and (axis cs:81.5,133) .. (axis cs:50,100) -- cycle;
+\addplot[cicmink,dashed,line width=0.8pt,domain=10:70,samples=2] {2.5*(x-10)};
+\addplot[cicmink,dashed,line width=0.8pt,domain=10:145,samples=60] {2*(exp(0.018*(x-10))-1)};
+
+\draw[thin,cicmgrey,densely dotted] (axis cs:0,80) -- (axis cs:120,80); \draw[thin,cicmgrey,densely dotted] (axis cs:0,120) -- (axis cs:93,120);
+\fill[cicmink] (axis cs:50,100) circle (0.8mm);
+\fill[cicmink] (axis cs:50,2.1) circle (0.8mm);
+\fill[cicmink] (axis cs:120,12.5) circle (0.8mm);
+\fill[cicmink] (axis cs:120,80) circle (0.8mm);
+\draw[->,cicmaccent,line width=1.4pt] (axis cs:120,40) -- (axis cs:120,50); \draw[->,cicmaccent,line width=1.4pt] (axis cs:50,56) -- (axis cs:50,46);
+\node[label,anchor=west] at (axis cs:122,80) {aortic valve opens}; \node[label,anchor=south east,align=right] at (axis cs:119,13) {mitral valve\\closes};
+\node[label,anchor=south east] at (axis cs:48,100) {aortic valve closes}; \node[label,anchor=south west] at (axis cs:51,6) {mitral valve opens};
+\node[label,align=center] at (axis cs:86,64) {\textbf{External work}\\(stroke work)}; \node[label,align=center] at (axis cs:35.5,24) {\textbf{Potential}\\\textbf{energy}};
+\node[label,anchor=west,align=left] at (axis cs:70,151) {ESPVR {\footnotesize (slope is contractility)}};
+\node[label,anchor=west,align=left] at (axis cs:126,38) {EDPVR\\{\footnotesize (compliance)}};
+\draw[decorate,decoration={brace,mirror,amplitude=4pt}] ([yshift=-7mm]axis cs:50,0) -- ([yshift=-7mm]axis cs:120,0) node[label,midway,below=5pt] {stroke volume};
+\end{axis}
+\end{tikzpicture}
+\end{document}

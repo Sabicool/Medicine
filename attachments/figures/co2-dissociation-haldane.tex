@@ -1,0 +1,21 @@
+% CO2 dissociation curves of oxygenated and deoxygenated blood, with the physiological range enlarged
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[cicm, name=a, scale only axis, width=62mm, height=54mm, xmin=0, xmax=15.5, ymin=0, ymax=80, xtick={5,10,15}, ytick={0,20,40,60,80}, xlabel={$P\mathrm{CO_2}$ (kPa)}, ylabel={$\mathrm{CO_2}$ content (mL/100 mL)}]
+\addplot[cicmblue,line width=1.2pt,dashed,domain=0.4:15] {52*(x/6.1)^0.36};
+\addplot[cicmaccent,line width=1.2pt,domain=0.4:15] {48*(x/5.3)^0.36};
+\draw[thin,cicmink] (axis cs:4.6,44.5) rectangle (axis cs:6.8,55.5);
+\end{axis}
+\begin{axis}[cicm, name=z, at={(a.south east)}, anchor=south west, xshift=13mm, scale only axis, width=56mm, height=54mm, xmin=4.6, xmax=6.8, ymin=44.5, ymax=55.5, xtick={5.3,6.1}, ytick={48,52}, xlabel={$P\mathrm{CO_2}$ (kPa)}, title={Boxed area enlarged}, title style={font=\small,yshift=-1mm}, axis background/.style={fill=cicmpaper!50}, clip=false]
+\addplot[cicmblue,line width=1.2pt,dashed,domain=4.6:6.7] {52*(x/6.1)^0.36};
+\addplot[cicmaccent,line width=1.2pt,domain=4.6:6.7] {48*(x/5.3)^0.36};
+\draw[thin,cicmgrey,densely dotted] (axis cs:4.6,48) -| (axis cs:5.3,44.5); \draw[thin,cicmgrey,densely dotted] (axis cs:4.6,52) -| (axis cs:6.1,44.5);
+\draw[->,line width=1.2pt] (axis cs:5.3,48) -- (axis cs:6.08,51.88);
+\fill (axis cs:5.3,48) circle (0.8mm) (axis cs:6.1,52) circle (0.8mm);
+\node[label,anchor=north west] at (axis cs:5.3,47.9) {arterial}; \node[label,anchor=south east] at (axis cs:6.1,52.2) {venous};
+\node[label,cicmblue,anchor=south] at (axis cs:6.35,54) {deoxygenated}; \node[label,cicmaccent,anchor=north] at (axis cs:6.4,50.4) {oxygenated};
+\end{axis}
+\end{tikzpicture}
+\end{document}

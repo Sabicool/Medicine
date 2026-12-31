@@ -1,0 +1,36 @@
+% Cardiac function and venous return curves: operating point, MSFP and contractility
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[cicm, at={(0.0cm,0)}, anchor=south west, scale only axis, width=42mm, height=44mm, xmin=-3, xmax=11, ymin=0, ymax=10, xtick=\empty, ytick=\empty, clip=false, xlabel={Right atrial pressure}, ylabel={CO or venous return}, label style={font=\footnotesize}, title={\textbf{Steady state}\\{\footnotesize the curves cross at one point}}, title style={align=center,font=\small,yshift=-1mm}]
+\addplot[cicmaccent,line width=1.2pt,domain=-2:10] {6.8*(1-exp(-(x+2)/3))};
+\addplot[cicmblue,line width=1.2pt,dashed,samples at={-3,0,7}] {min(7,7-x)};
+\fill[cicmink] (axis cs:1.995,5.005) circle (0.8mm);
+\draw[thin,<-] (axis cs:2.15,5.25) -- (axis cs:3.4,7.7) node[font=\footnotesize,anchor=south,inner sep=1pt] {operating point};
+\draw[thin,<-] (axis cs:7,0.15) -- (axis cs:8,1.6) node[font=\footnotesize,anchor=south,inner sep=1pt] {MSFP};
+\end{axis}
+\begin{axis}[cicm, at={(5.15cm,0)}, anchor=south west, scale only axis, width=42mm, height=44mm, xmin=-3, xmax=11, ymin=0, ymax=10, xtick=\empty, ytick=\empty, clip=false, xlabel={Right atrial pressure}, ylabel={}, label style={font=\footnotesize}, title={\textbf{$\uparrow$ MSFP}\\{\footnotesize fluid: $\uparrow$ CO and $\uparrow$ RAP}}, title style={align=center,font=\small,yshift=-1mm}]
+\addplot[cicmaccent,line width=1.2pt,domain=-2:10] {6.8*(1-exp(-(x+2)/3))};
+\addplot[cicmblue,line width=1.2pt,dashed,opacity=0.45,samples at={-3,0,5}] {min(5,5-x)};
+\addplot[cicmblue,line width=1.2pt,dashed,opacity=0.7,samples at={-3,0,7}] {min(7,7-x)};
+\addplot[cicmblue,line width=1.2pt,dashed,samples at={-3,0,9}] {min(9,9-x)};
+\fill[cicmgrey] (axis cs:0.839,4.161) circle (0.8mm);
+\fill[cicmgrey] (axis cs:1.995,5.005) circle (0.8mm);
+\fill[cicmink] (axis cs:3.345,5.655) circle (0.8mm);
+\end{axis}
+\begin{axis}[cicm, at={(10.3cm,0)}, anchor=south west, scale only axis, width=42mm, height=44mm, xmin=-3, xmax=11, ymin=0, ymax=10, xtick=\empty, ytick=\empty, clip=false, xlabel={Right atrial pressure}, ylabel={}, label style={font=\footnotesize}, title={\textbf{Contractility}\\{\footnotesize $\uparrow$ gives $\uparrow$ CO and $\downarrow$ RAP}}, title style={align=center,font=\small,yshift=-1mm}]
+\addplot[cicmaccent,line width=1.2pt,opacity=0.45,domain=-2:10] {3.4*(1-exp(-(x+2)/3))};
+\addplot[cicmaccent,line width=1.2pt,opacity=0.7,domain=-2:10] {6.8*(1-exp(-(x+2)/3))};
+\addplot[cicmaccent,line width=1.2pt,domain=-2:3.8] {10.5*(1-exp(-(x+2)/3))};
+\addplot[cicmblue,line width=1.2pt,dashed,samples at={-3,0,7}] {min(7,7-x)};
+\fill[cicmgrey] (axis cs:4.052,2.948) circle (0.8mm);
+\fill[cicmgrey] (axis cs:1.995,5.005) circle (0.8mm);
+\fill[cicmink] (axis cs:0.729,6.271) circle (0.8mm);
+\end{axis}
+\begin{scope}[yshift=-11mm,xshift=1mm]
+\draw[cicmaccent,thick] (0,0)--(0.8,0); \node[label,anchor=west] at (0.85,0) {cardiac function};
+\draw[cicmblue,thick,dashed] (4.6,0)--(5.4,0); \node[label,anchor=west] at (5.45,0) {venous return};
+\end{scope}
+\end{tikzpicture}
+\end{document}

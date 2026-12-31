@@ -1,0 +1,25 @@
+% Pacemaker cell action potential with the current behind each phase
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[cicm, name=a, scale only axis, width=120mm, height=50mm, xmin=0, xmax=12, ymin=-100, ymax=42, xtick=\empty, ytick={-60,-40,0}, ylabel={Membrane potential (mV)}, axis x line=none, clip=false]
+\draw[thin,cicmgrey,densely dashed] (axis cs:0,-40) -- (axis cs:12,-40) node[label,cicmink,anchor=south,pos=0.13] {threshold};
+\draw[cicmaccent,line width=1.4pt] (axis cs:0,-60) .. controls (axis cs:1.5,-58) and (axis cs:3.0,-48) .. (axis cs:3.9,-40) .. controls (axis cs:4.5,-32) and (axis cs:4.7,10) .. (axis cs:5.3,10) .. controls (axis cs:6.0,10) and (axis cs:6.3,-58) .. (axis cs:7.4,-60) .. controls (axis cs:8.9,-58) and (axis cs:10.4,-48) .. (axis cs:11.3,-40) .. controls (axis cs:11.6,-36) and (axis cs:11.8,-24) .. (axis cs:12,-14);
+\node[font=\small\bfseries] at (axis cs:1.8,-68) {4};
+\node[font=\small\bfseries] at (axis cs:4.15,-15) {0};
+\node[font=\small\bfseries] at (axis cs:6.55,-15) {3};
+\node[font=\small\bfseries] at (axis cs:9.2,-68) {4};
+\end{axis}
+\begin{scope}[shift={(a.south west)},yshift=-19mm]
+\fill[cicmpaper] (0,-0.12) rectangle (12,0.12);
+\node[font=\footnotesize,anchor=east] at (-0.1,0.55) {outside}; \node[font=\footnotesize,anchor=east] at (-0.1,-0.55) {inside};
+\node[label] at (2.2,1.35) {\textbf{Phase 4}};
+\node[label] at (6.0,1.35) {\textbf{Phase 0}};
+\node[label] at (9.8,1.35) {\textbf{Phase 3}};
+\draw[->,thick,cicmaccent] (2.2,0.45) -- (2.2,-0.45); \node[label,cicmaccent,anchor=south] at (2.2,0.45) {$\mathrm{Na^+}$}; \node[font=\footnotesize,cicmaccent,anchor=north,align=center] at (2.2,-0.5) {$I_{\mathrm{f}}$ (funny current)};
+\draw[->,thick,cicmaccent] (6.0,0.45) -- (6.0,-0.45); \node[label,cicmaccent,anchor=south] at (6.0,0.45) {$\mathrm{Ca^{2+}}$}; \node[font=\footnotesize,cicmaccent,anchor=north,align=center] at (6.0,-0.5) {$I_{\mathrm{Ca,L}}$};
+\draw[->,thick,cicmblue] (9.8,-0.45) -- (9.8,0.45); \node[label,cicmblue,anchor=south] at (9.8,0.45) {$\mathrm{K^+}$}; \node[font=\footnotesize,cicmblue,anchor=north,align=center] at (9.8,-0.5) {$I_{\mathrm{K}}$};
+\end{scope}
+\end{tikzpicture}
+\end{document}

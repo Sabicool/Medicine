@@ -1,0 +1,32 @@
+% Ventricular myocyte action potential with the current behind each phase
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[cicm, name=a, scale only axis, width=120mm, height=50mm, xmin=0, xmax=12, ymin=-100, ymax=42, xtick=\empty, ytick={-90,-40,0}, ylabel={Membrane potential (mV)}, axis x line=none, clip=false]
+\draw[thin,cicmgrey,densely dashed] (axis cs:0,0) -- (axis cs:12,0);
+\draw[cicmaccent,line width=1.4pt] (axis cs:0,-88) -- (axis cs:2.2,-88) -- (axis cs:2.4,28) .. controls (axis cs:2.5,30) and (axis cs:2.55,8) .. (axis cs:2.9,7) .. controls (axis cs:4,12) and (axis cs:6,6) .. (axis cs:6.7,-4) .. controls (axis cs:7.7,-20) and (axis cs:8.0,-86) .. (axis cs:9.4,-88) -- (axis cs:12,-88);
+\node[font=\small\bfseries] at (axis cs:1.1,-78) {4};
+\node[font=\small\bfseries] at (axis cs:2.05,-30) {0};
+\node[font=\small\bfseries] at (axis cs:2.85,24) {1};
+\node[font=\small\bfseries] at (axis cs:4.9,20) {2};
+\node[font=\small\bfseries] at (axis cs:8.15,-28) {3};
+\node[font=\small\bfseries] at (axis cs:10.7,-78) {4};
+\end{axis}
+\begin{scope}[shift={(a.south west)},yshift=-19mm]
+\fill[cicmpaper] (0,-0.12) rectangle (12,0.12);
+\node[font=\footnotesize,anchor=east] at (-0.1,0.55) {outside}; \node[font=\footnotesize,anchor=east] at (-0.1,-0.55) {inside};
+\node[label] at (1.0,1.35) {\textbf{Phase 4}};
+\node[label] at (2.9,1.35) {\textbf{Phase 0}};
+\node[label] at (4.7,1.35) {\textbf{Phase 1}};
+\node[label] at (7.2,1.35) {\textbf{Phase 2}};
+\node[label] at (10.4,1.35) {\textbf{Phase 3}};
+\draw[->,thick,cicmblue] (1.0,-0.45) -- (1.0,0.45); \node[label,cicmblue,anchor=south] at (1.0,0.45) {$\mathrm{K^+}$}; \node[font=\footnotesize,cicmblue,anchor=north,align=center] at (1.0,-0.5) {$I_{\mathrm{K1}}$};
+\draw[->,thick,cicmaccent] (2.9,0.45) -- (2.9,-0.45); \node[label,cicmaccent,anchor=south] at (2.9,0.45) {$\mathrm{Na^+}$}; \node[font=\footnotesize,cicmaccent,anchor=north,align=center] at (2.9,-0.5) {$I_{\mathrm{Na}}$};
+\draw[->,thick,cicmblue] (4.7,-0.45) -- (4.7,0.45); \node[label,cicmblue,anchor=south] at (4.7,0.45) {$\mathrm{K^+}$}; \node[font=\footnotesize,cicmblue,anchor=north,align=center] at (4.7,-0.5) {$I_{\mathrm{to}}$};
+\draw[->,thick,cicmaccent] (6.6,0.45) -- (6.6,-0.45); \node[label,cicmaccent,anchor=south] at (6.6,0.45) {$\mathrm{Ca^{2+}}$}; \node[font=\footnotesize,cicmaccent,anchor=north,align=center] at (6.6,-0.5) {$I_{\mathrm{Ca,L}}$};
+\draw[->,thick,cicmblue] (7.8,-0.45) -- (7.8,0.45); \node[label,cicmblue,anchor=south] at (7.8,0.45) {$\mathrm{K^+}$}; \node[font=\footnotesize,cicmblue,anchor=north,align=center] at (7.8,-0.5) {$I_{\mathrm{Kr}},I_{\mathrm{Ks}}$};
+\draw[->,thick,cicmblue] (10.4,-0.45) -- (10.4,0.45); \node[label,cicmblue,anchor=south] at (10.4,0.45) {$\mathrm{K^+}$}; \node[font=\footnotesize,cicmblue,anchor=north,align=center] at (10.4,-0.5) {$I_{\mathrm{Kr}},I_{\mathrm{Ks}},I_{\mathrm{K1}}$};
+\end{scope}
+\end{tikzpicture}
+\end{document}

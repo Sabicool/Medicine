@@ -1,0 +1,44 @@
+% Tense and relaxed haemoglobin, with oxygen and 2,3-DPG binding
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\begin{scope}
+\draw[fill=cicmbluetint,draw=cicmblue,rounded corners=4.5mm] (-2.01,0.25) rectangle (-0.25,2.01);
+\draw[thin,fill=white] (-1.13,1.05) circle (3.1mm); \node[font=\footnotesize] at (-1.13,1.05) {Fe};
+\node[font=\footnotesize] at (-1.73,1.73) {$\alpha$};
+\draw[fill=cicmbluetint,draw=cicmblue,rounded corners=4.5mm] (0.25,0.25) rectangle (2.01,2.01);
+\draw[thin,fill=white] (1.13,1.05) circle (3.1mm); \node[font=\footnotesize] at (1.13,1.05) {Fe};
+\node[font=\footnotesize] at (1.73,1.73) {$\beta$};
+\draw[fill=cicmbluetint,draw=cicmblue,rounded corners=4.5mm] (-2.01,-2.01) rectangle (-0.25,-0.25);
+\draw[thin,fill=white] (-1.13,-1.21) circle (3.1mm); \node[font=\footnotesize] at (-1.13,-1.21) {Fe};
+\node[font=\footnotesize] at (-1.73,-1.73) {$\beta$};
+\draw[fill=cicmbluetint,draw=cicmblue,rounded corners=4.5mm] (0.25,-2.01) rectangle (2.01,-0.25);
+\draw[thin,fill=white] (1.13,-1.21) circle (3.1mm); \node[font=\footnotesize] at (1.13,-1.21) {Fe};
+\node[font=\footnotesize] at (1.73,-1.73) {$\alpha$};
+\node[fill=cicmochre,text=white,font=\footnotesize,rounded corners=1mm,rotate=45,inner sep=2.5pt] at (0,0) {2,3-DPG};
+\node[label,align=center] at (0,2.65) {\textbf{Tense}}; \node[label,align=center] at (0,-2.75) {Deoxyhaemoglobin\\{\footnotesize low $\mathrm{O_2}$ affinity}};
+\end{scope}
+\begin{scope}[xshift=9.4cm]
+\draw[fill=cicmaccenttint,draw=cicmaccent,rounded corners=4.5mm] (-1.86,0.10) rectangle (-0.10,1.86);
+\draw[thin,fill=white] (-0.98,0.90) circle (3.1mm); \node[font=\footnotesize] at (-0.98,0.90) {Fe};
+\node[font=\footnotesize] at (-1.58,1.58) {$\alpha$};
+\fill[cicmaccent] (-0.52,1.40) circle (2.3mm); \node[font=\scriptsize,text=white] at (-0.52,1.40) {$\mathrm{O_2}$};
+\draw[fill=cicmaccenttint,draw=cicmaccent,rounded corners=4.5mm] (0.10,0.10) rectangle (1.86,1.86);
+\draw[thin,fill=white] (0.98,0.90) circle (3.1mm); \node[font=\footnotesize] at (0.98,0.90) {Fe};
+\node[font=\footnotesize] at (1.58,1.58) {$\beta$};
+\fill[cicmaccent] (0.52,1.40) circle (2.3mm); \node[font=\scriptsize,text=white] at (0.52,1.40) {$\mathrm{O_2}$};
+\draw[fill=cicmaccenttint,draw=cicmaccent,rounded corners=4.5mm] (-1.86,-1.86) rectangle (-0.10,-0.10);
+\draw[thin,fill=white] (-0.98,-1.06) circle (3.1mm); \node[font=\footnotesize] at (-0.98,-1.06) {Fe};
+\node[font=\footnotesize] at (-1.58,-1.58) {$\beta$};
+\fill[cicmaccent] (-0.52,-0.56) circle (2.3mm); \node[font=\scriptsize,text=white] at (-0.52,-0.56) {$\mathrm{O_2}$};
+\draw[fill=cicmaccenttint,draw=cicmaccent,rounded corners=4.5mm] (0.10,-1.86) rectangle (1.86,-0.10);
+\draw[thin,fill=white] (0.98,-1.06) circle (3.1mm); \node[font=\footnotesize] at (0.98,-1.06) {Fe};
+\node[font=\footnotesize] at (1.58,-1.58) {$\alpha$};
+\fill[cicmaccent] (0.52,-0.56) circle (2.3mm); \node[font=\scriptsize,text=white] at (0.52,-0.56) {$\mathrm{O_2}$};
+\node[label,align=center] at (0,2.65) {\textbf{Relaxed}}; \node[label,align=center] at (0,-2.75) {Oxyhaemoglobin\\{\footnotesize high $\mathrm{O_2}$ affinity}};
+\end{scope}
+\draw[->,thick,cicmaccent] (2.7,0.45) -- (6.9,0.45); \node[label,anchor=south] at (4.8,0.5) {$4\,\mathrm{O_2}$ bind, 2,3-DPG leaves};
+\draw[<-,thick,cicmblue] (2.7,-0.45) -- (6.9,-0.45); \node[label,anchor=north] at (4.8,-0.5) {$4\,\mathrm{O_2}$ leave, 2,3-DPG binds};
+\end{tikzpicture}
+\end{document}

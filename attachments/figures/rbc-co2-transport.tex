@@ -1,0 +1,19 @@
+% Carbon dioxide carriage by the red cell, with the chloride shift
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}
+\draw[fill=cicmaccenttint,draw=cicmaccent,line width=1.2pt] (5.6,0) ellipse (5.2 and 2.75);
+\node[label] at (5.6,2.3) {\textbf{Red cell}}; \node[label] at (-0.9,2.6) {\textbf{Plasma}};
+\node[label] (o) at (-1.1,0) {$\mathrm{CO_2}$}; \node[label] (c) at (1.85,0) {$\mathrm{CO_2}+\mathrm{H_2O}$}; \node[label] (h) at (5.15,0) {$\mathrm{H_2CO_3}$}; \node[label] (b) at (7.95,0) {$\mathrm{HCO_3^-}+\mathrm{H^+}$};
+\draw[->] (o) -- (c.west); \draw[<->] (c) -- node[font=\footnotesize,above,align=center] {carbonic\\anhydrase} (h); \draw[<->] (h) -- (b);
+\node[box,fill=white,draw=cicmblue,minimum height=8mm] (d) at (8.0,1.5) {deoxyHb\,$\mathrm{H^+}$}; \draw[->,cicmblue] ([xshift=6.5mm]b.north) -- ([xshift=6.5mm]b.north|-d.south);
+\node[font=\footnotesize,cicmblue,anchor=east,align=right] at (6.75,1.35) {$\mathrm{H^+}$ buffered\\on histidine};
+\node[box,fill=white,draw=cicmblue,minimum height=8mm] (m) at (3.6,-1.6) {carbaminohaemoglobin}; \draw[->,cicmblue] ([xshift=-4mm]c.south) |- (m.west);
+\begin{scope}[shift={(9.65,-1.72)}]
+\draw[fill=cicmochre!35,draw=cicmochre,rounded corners=0.8mm,rotate=-32] (-0.3,-0.75) rectangle (0.3,0.75);
+\end{scope}
+\draw[->,thick] (7.4,-0.3) .. controls (7.6,-1.4) .. (9.4,-1.45) -- (11.1,-1.45) node[label,anchor=west] {$\mathrm{HCO_3^-}$ to plasma};
+\draw[->,thick,cicmsage] (11.1,-2.05) node[label,anchor=west] {$\mathrm{Cl^-}$ in {\footnotesize (chloride shift)}} -- (9.4,-2.05) -- (8.3,-1.85);
+\end{tikzpicture}
+\end{document}
