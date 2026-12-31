@@ -187,7 +187,7 @@ tags:
 		- Ensure that the fluids are actually running
 	- **Hyper/hypokalaemia, hypocalcaemia, acidaemia and other metabolic disorders**
 		- Hyperkalaemia ($\ce{K+}$>6.5)
-			- Give 10-20 mL of 10% calcium chloride solution IV immediately for hyperkalaemia (e.g. in renal patient who has a cardiac arrest)
+			- Give 10 mL of 10% calcium chloride IV as a rapid bolus for hyperkalaemia (e.g. in renal patient who has a cardiac arrest), and consider repeating if the arrest is prolonged or refractory
 				- Do not give calcium solutions and sodium bicarbonate simultaneously by the same route, establish a second IV line
 				- Also give shifting agents (glucose 25 g + 10 units of short acting insulin)
 				- Calcium gluconate may be used in place of calcium chloride when its not available but calcium chloride is preferred because of its higher concentration of elemental calcium
@@ -196,7 +196,7 @@ tags:
 			- IV calcium chloride as above
 			- May occur in setting of shock, sepsis, pancreatitis and drug toxicities
 		- Hypokalaemia ($\ce{K+}$<3.5)
-			- Potassium 5 mmol IV as a bolus with a consideration for administration of magnesium sulflate 2g IV
+			- Potassium 5 mmol IV as a bolus with a consideration for administration of magnesium sulfate 5 mmol IV
 	- **[[Hypothermia]]**
 		- Check core temperature with a low-reading thermometer (distal oesophageal probe once the airway is secured)
 		- Rewarm with forced warm air and warmed IV fluids; in hypothermic cardiac arrest, transfer for ECLS (VA-ECMO) rewarming if available
@@ -251,13 +251,13 @@ tags:
 	- It is generally accepted that asystole for more than 20 min in the absence of a reversible cause and with ongoing ALS constitutes reasonable grounds for stopping further resuscitation attempts
 - Consider following drugs (see [[Drugs in Cardiac Arrest]]):
 # Drugs to Consider During Arrest
-- Drugs injected peripherally must be followed by a flush of at least 20 mL of fluid to facilitate drug delivery to the central circulation => **more practical to use a continuously running IV line than intermittent bolus flushing**
+- Drugs injected peripherally must be followed by a flush of at least 20-30 mL of fluid to facilitate drug delivery to the central circulation => **more practical to use a continuously running IV line than intermittent bolus flushing**
 - In ventricular fibrillation/ventricular tachycardia (see below or see [[Drugs in Cardiac Arrest]])
-	- Calcium: give 10 mL of 10% calcium chloride or 20 mL of 10% calcium gluconate IV for hyperkalaemia, hypocalcaemia or calcium-channel blocker overdose and repeat as necessary
+	- Calcium: give 10 mL of 10% calcium chloride or 30 mL of 10% calcium gluconate IV for hyperkalaemia, hypocalcaemia or calcium-channel blocker overdose and repeat as necessary
 	- Lignocaine: initial bolus of 1 mg/kg IV for VF or pVT, when amiodarone is not available, followed by 0.5 mg/kg if necessary. Omit if amiodarone has been given
-	- Magnesium: give 2.5 g (10 mmol or 5 mL) of 49.3% magnesium sulfate IV in suspected hypomagnesaemia such as in patients with torsades de pointes, on potassium-losing diuretics or with digoxin toxicity
-		- Can repeat this bolus once and follow by an infusion of 20mmol over 4 hours (5mmol/h)
-	- Sodium bicarbonate: give 50 mmol of 8.4% (50 mL) IV boluses for hyperkalaemia, tricyclic antidepressant or other sodium-channel blocker overdose or severe metabolic acidosis or protracted arrest greater than 15 min
+	- Magnesium: give 5 mmol (2.5 mL) of 49.3% magnesium sulfate IV in suspected hypomagnesaemia such as in patients with torsades de pointes, on potassium-losing diuretics or with digoxin toxicity
+		- Can repeat this bolus once and follow by an infusion of 20 mmol over 2-4 hours
+	- Sodium bicarbonate: give 1 mmol/kg of 8.4% (1 mL/kg) IV over 2-3 minutes for hyperkalaemia, tricyclic antidepressant or other sodium-channel blocker overdose or severe metabolic acidosis or protracted arrest greater than 15 min, then guided by ABGs
 	- Potassium: Give bolus of 5mmol IV for a low serum potassium especially when patient is on digoxin therapy or hypomagnesaemia
 - In asystole or PEA
 	- Make sure the ECG leads are not disconnected or broken by observing for compression artefact on the ECG screen during CPR
