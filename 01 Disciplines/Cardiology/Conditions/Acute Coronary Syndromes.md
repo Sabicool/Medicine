@@ -4,7 +4,7 @@ Rotations:
   - "[[02 Rotations/Cardiology|Cardiology]]"
 aliases:
   - ACS
-date: 2026-02-21
+date: 2026-12-31
 tags:
   - notes
 ---
@@ -134,21 +134,21 @@ Basic level (MONASH)
 ## Thrombolysis Dosing
 Tenecteplase 5 mg/mL, given as an IV bolus over 10 seconds:
 
-| Weight | 18-69 years | ≥70 years (half dose) |
-|---|---|---|
-| <60 kg | 30 mg (6 mL) | 15 mg (3 mL) |
-| 60-69 kg | 35 mg (7 mL) | 17.5 mg (3.5 mL) |
-| 70-79 kg | 40 mg (8 mL) | 20 mg (4 mL) |
-| 80-89 kg | 45 mg (9 mL) | 22.5 mg (4.5 mL) |
-| ≥90 kg | 50 mg (10 mL) | 25 mg (5 mL) |
+| Weight   | 18-69 years   | ≥70 years (half dose) |
+| -------- | ------------- | --------------------- |
+| <60 kg   | 30 mg (6 mL)  | 15 mg (3 mL)          |
+| 60-69 kg | 35 mg (7 mL)  | 17.5 mg (3.5 mL)      |
+| 70-79 kg | 40 mg (8 mL)  | 20 mg (4 mL)          |
+| 80-89 kg | 45 mg (9 mL)  | 22.5 mg (4.5 mL)      |
+| ≥90 kg   | 50 mg (10 mL) | 25 mg (5 mL)          |
 
 Anticoagulation after thrombolysis, using either enoxaparin (IV then SC) or heparin:
 
-| Drug | Time after thrombolysis | 18-74 years | ≥75 years |
-|---|---|---|---|
-| Enoxaparin IV | 15 minutes | 30 mg bolus | No IV dose |
-| Enoxaparin SC | 30 minutes | 1 mg/kg (max 100 mg) | 0.75 mg/kg (max 75 mg) |
-| **OR** heparin IV | 15 minutes | 60 units/kg bolus (max 4000 units), then 12 units/kg/hour (max 1000 units/hour), or as per local protocol | Same as 18-74 years |
+| Drug              | Time after thrombolysis | 18-74 years                                                                                               | ≥75 years              |
+| ----------------- | ----------------------- | --------------------------------------------------------------------------------------------------------- | ---------------------- |
+| Enoxaparin IV     | 15 minutes              | 30 mg bolus                                                                                               | No IV dose             |
+| Enoxaparin SC     | 30 minutes              | 1 mg/kg (max 100 mg)                                                                                      | 0.75 mg/kg (max 75 mg) |
+| **OR** heparin IV | 15 minutes              | 60 units/kg bolus (max 4000 units), then 12 units/kg/hour (max 1000 units/hour), or as per local protocol | Same as 18-74 years    |
 
 As from: [PACSA STEMI Flowchart](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0019/824140/PACSA-STEMI-Reperfusion-flow-chart-SAMPLE.pdf), updated September 2025. Only the tenecteplase cut-off changed to 70 years, so clopidogrel and enoxaparin still change at 75 years
 # NSTEACS
