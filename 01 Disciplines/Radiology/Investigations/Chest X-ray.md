@@ -36,7 +36,8 @@ Ensure the patient is not crooked (rotated/slumped to one side). Ensure lung api
 ### Inspiration
 Normally 9-10 posterior ribs should be visible, and 6-7 anterior ribs with the 7th rib intersecting the diaphragm.
 <figure style="text-align: center;">
-  <img src="Pasted image 20260319203718.png" width="45%">
+  <img src="cxr-rib-count.svg" width="50%">
+  <figcaption>Posterior ribs counted down to the right hemidiaphragm, with ten visible. Film by Mikael Häggström, CC0, annotated</figcaption>
 </figure>
 
 ### Penetration
@@ -64,8 +65,8 @@ Assess for:
 ## Cardiac Silhouette and Mediastinum
 
 <figure style="text-align: center;">
-  <img src="Pasted image 20260319202913.png">
-  <figcaption><b>Figure 3.</b> Parts of the mediastinum</figcaption>
+  <img src="cxr-mediastinum.svg">
+  <figcaption><b>Figure 3.</b> Parts of the mediastinum. Film by Mikael Häggström, CC0, annotated</figcaption>
 </figure>
 
 -  **Widened mediastinum** is defined as >8cm.
@@ -290,28 +291,23 @@ Well circumscribed, generally round density smaller than 3 cm in diameter.
 </figure>
 
 ## Lines, Tubes, Devices, Surgeries
-- Optimal placement of a central line and PICC lines places the tip at he junction of the SVC and right atrium
-<figure style="text-align: center;">
-  <img src="Pasted image 20260321144449.png" width="50%">
-</figure>
-
-<figure style="text-align: center;">
-  <img src="Pasted image 20260321192905.png">
-</figure>
-
+- Optimal placement of a central line and PICC lines places the tip at the junction of the SVC and right atrium
+	- Upper SVC suits right sided lines, and the lower SVC or cavoatrial junction suits left sided lines so that they sit parallel with the SVC
+	- Left innominate vein is a poor position for left sided lines
 - PA Catheter (Swan-Ganz catheter). Optimal placement places the tip at the level of the hilum, no more than 3 cm right of midline or 1 cm beyond the cardiac silhouette
+
 <figure style="text-align: center;">
-  <img src="Pasted image 20260321144718.png" width="50%">
+  <img src="cxr-line-positions.svg">
+  <figcaption>Central line and pulmonary artery catheter tip positions, drawn on schematically. Film by Mikael Häggström, CC0, annotated</figcaption>
 </figure>
 
-- Proper placement of endotracheal tubes results in the tip being ~5cm above the carina
+- Proper placement of endotracheal tubes results in the tip being ~5cm above the carina (±2 cm, with the head in a neutral position)
+	- The tip should be at the level of T3 to T4, as the carina is at about T6
+	- T1 can be identified by tracing the contour of the 1st rib
 
 <figure style="text-align: center;">
-  <img src="Pasted image 20260321144851.png" width="50%">
-</figure>
-
-<figure style="text-align: center;">
-  <img src="Pasted image 20260321192124.png">
+  <img src="cxr-ett-position.svg" width="60%">
+  <figcaption>Endotracheal tube position. Tube and airway drawn on schematically, and the distance is approximate. Film by Mikael Häggström, CC0, annotated</figcaption>
 </figure>
 
 - Nasogastric tube placement is confirmed by:
@@ -334,8 +330,8 @@ Well circumscribed, generally round density smaller than 3 cm in diameter.
   <figcaption><b>Figure 40.</b> Patient with right mastectomy and left sided breast implant</figcaption>
 </figure>
 <figure style="text-align: center;">
-  <img src="Pasted image 20260321154336.png" width="75%">
-  <figcaption><b>Figure 41.</b> Approximate location of artificial valves on chest X-ray</figcaption>
+  <img src="cxr-valve-positions.svg" width="50%">
+  <figcaption><b>Figure 41.</b> Approximate location of artificial valves on chest X-ray. Film by Mikael Häggström, CC0, annotated</figcaption>
 </figure>
 # Examples
 
@@ -346,4 +342,4 @@ Well circumscribed, generally round density smaller than 3 cm in diameter.
 - [Chest Xray Interpretation](https://derangedphysiology.com/main/required-reading/radiology-intensive-care/Chapter-104/chest-xray-interpretation-icu)
 - LITFL: [normal chest X-ray](https://litfl.com/normal-chest-x-ray/), CXR cases [016](https://litfl.com/cxr-case-016/), [028](https://litfl.com/cxr-case-028/), [079](https://litfl.com/cxr-case-079/) and [128](https://litfl.com/cxr-case-128/)
 - [Radiographic signs of lobar collapse — ICU One Pager](https://onepagericu.com)
-- Wikimedia Commons: [hyperinflation](https://commons.wikimedia.org/wiki/File:Anti1Tripsine.PNG), [pulmonary oedema](https://commons.wikimedia.org/wiki/File:AP_portable_CXR_of_a_patient_in_acute_pulmonary_oedema.jpg), [reticular](https://commons.wikimedia.org/wiki/File:IPF_amiodarone.JPG), [nodular](https://commons.wikimedia.org/wiki/File:Silikose_im_Roentgenbild.jpg), [RML pneumonia](https://commons.wikimedia.org/wiki/File:Mittellappenpneumonie.jpg), [patchy pneumonia](https://commons.wikimedia.org/wiki/File:03-01-Infiltrat_Ausgang.png), [Hampton's hump](https://commons.wikimedia.org/wiki/File:Hampton_hump_bei_schwerer_Lungenembolie_-_Roe_Thorax.jpg), [RLL atelectasis](https://commons.wikimedia.org/wiki/File:Unterlappenatelektase_rechts_pa.jpg), LUL atelectasis ([PA](https://commons.wikimedia.org/wiki/File:Oberlappenatelektase_links_pa.jpg), [lateral](https://commons.wikimedia.org/wiki/File:Oberlappenatelektase_links_seitlich.jpg)), [breast implants](https://commons.wikimedia.org/wiki/File:BreastImplant09.JPG)
+- Wikimedia Commons: [normal PA film](https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg), [hyperinflation](https://commons.wikimedia.org/wiki/File:Anti1Tripsine.PNG), [pulmonary oedema](https://commons.wikimedia.org/wiki/File:AP_portable_CXR_of_a_patient_in_acute_pulmonary_oedema.jpg), [reticular](https://commons.wikimedia.org/wiki/File:IPF_amiodarone.JPG), [nodular](https://commons.wikimedia.org/wiki/File:Silikose_im_Roentgenbild.jpg), [RML pneumonia](https://commons.wikimedia.org/wiki/File:Mittellappenpneumonie.jpg), [patchy pneumonia](https://commons.wikimedia.org/wiki/File:03-01-Infiltrat_Ausgang.png), [Hampton's hump](https://commons.wikimedia.org/wiki/File:Hampton_hump_bei_schwerer_Lungenembolie_-_Roe_Thorax.jpg), [RLL atelectasis](https://commons.wikimedia.org/wiki/File:Unterlappenatelektase_rechts_pa.jpg), LUL atelectasis ([PA](https://commons.wikimedia.org/wiki/File:Oberlappenatelektase_links_pa.jpg), [lateral](https://commons.wikimedia.org/wiki/File:Oberlappenatelektase_links_seitlich.jpg)), [breast implants](https://commons.wikimedia.org/wiki/File:BreastImplant09.JPG)

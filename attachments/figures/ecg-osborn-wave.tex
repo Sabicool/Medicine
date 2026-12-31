@@ -1,0 +1,15 @@
+% Osborn wave and short QT in hypercalcaemia
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}
+\begin{tikzpicture}[tr/.style={cicmink,line width=.9pt,line join=round},g/.style={cicmaccent!22,line width=.15pt},G/.style={cicmaccent!38,line width=.35pt},s/.style={font=\footnotesize,align=center},b/.style={decorate,decoration={brace,mirror,amplitude=4pt},line width=.7pt}]
+\begin{scope}[shift={(0,0)}]
+\begin{scope}\draw[g,step=.2](0,-1.4)grid(4,3);\draw[G,step=1](0,-1.4)grid(4,3);\end{scope}\draw[tr](0.000,0.000)--(0.320,0.001)--(0.380,0.007)--(0.420,0.018)--(0.480,0.061)--(0.600,0.229)--(0.640,0.259)--(0.660,0.259)--(0.700,0.229)--(0.800,0.084)--(0.840,0.043)--(0.880,0.018)--(0.960,0.002)--(1.200,0.000)--(1.260,-0.140)--(1.360,1.721)--(1.380,1.904)--(1.500,-0.400)--(1.600,0.000)--(2.000,0.002)--(2.100,0.009)--(2.160,0.020)--(2.220,0.040)--(2.280,0.073)--(2.340,0.124)--(2.400,0.195)--(2.540,0.404)--(2.600,0.482)--(2.660,0.530)--(2.700,0.540)--(2.720,0.538)--(2.760,0.518)--(2.800,0.482)--(2.860,0.404)--(3.020,0.169)--(3.080,0.105)--(3.140,0.060)--(3.220,0.025)--(3.300,0.009)--(3.400,0.002)--(3.600,0.000)--(4.020,0.000);
+\node[font=\bfseries] at (2,3.3){Normal};\draw[thin,cicmblue](1.2,-.15)--(1.2,-.75)(3.3,-.15)--(3.3,-.75);\draw[thin,<->,cicmblue,shorten <=1.5pt,shorten >=1.5pt](1.2,-.65)--(3.3,-.65);\node[s,cicmblue,anchor=north,fill=white,inner sep=1.5pt] at (2.25,-.8){QT};
+\end{scope}
+\begin{scope}[shift={(5.6,0)}]
+\begin{scope}\draw[g,step=.2](0,-1.4)grid(4,3);\draw[G,step=1](0,-1.4)grid(4,3);\end{scope}\draw[tr](0.000,0.000)--(0.320,0.001)--(0.380,0.007)--(0.420,0.018)--(0.480,0.061)--(0.600,0.229)--(0.640,0.259)--(0.660,0.259)--(0.700,0.229)--(0.800,0.084)--(0.840,0.043)--(0.880,0.018)--(0.960,0.002)--(1.200,0.000)--(1.260,-0.140)--(1.360,1.982)--(1.380,2.228)--(1.500,0.504)--(1.520,0.413)--(1.600,0.840)--(1.720,0.131)--(1.740,0.082)--(1.800,0.007)--(1.900,0.033)--(1.940,0.056)--(1.980,0.089)--(2.040,0.160)--(2.180,0.373)--(2.240,0.430)--(2.280,0.440)--(2.320,0.424)--(2.360,0.385)--(2.400,0.330)--(2.500,0.174)--(2.560,0.099)--(2.620,0.049)--(2.700,0.016)--(2.760,0.006)--(2.860,0.001)--(3.600,0.000)--(4.020,0.000);
+\node[font=\bfseries] at (2,3.3){Severe hypercalcaemia};\draw[thin,cicmaccent](1.2,-.15)--(1.2,-.75)(2.75,-.15)--(2.75,-.75);\draw[thin,<->,cicmaccent,shorten <=1.5pt,shorten >=1.5pt](1.2,-.65)--(2.75,-.65);\node[s,cicmaccent,anchor=north,fill=white,inner sep=1.5pt] at (1.975,-.8){QT};
+\draw[->,cicmaccent,shorten >=3pt](2.75,1.75)--(1.66,.92);\node[s,cicmaccent,anchor=west,align=left,fill=white,inner sep=2pt] at (2.5,2.0){Osborn (J) wave};\end{scope}
+\end{tikzpicture}
+\end{document}

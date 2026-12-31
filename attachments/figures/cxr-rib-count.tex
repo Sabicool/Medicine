@@ -1,0 +1,22 @@
+% Posterior ribs counted. Film: Mikael Haggstrom, Wikimedia Commons, CC0
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{graphicx}
+\begin{document}
+\definecolor{hot}{HTML}{FF5470}\definecolor{sky}{HTML}{7CC8F0}\definecolor{sun}{HTML}{FFC94D}
+\begin{tikzpicture}[x=0.007042cm,y=-0.007042cm,s/.style={font=\footnotesize,align=center},w/.style={white,font=\footnotesize\bfseries}]
+\node[inner sep=0,anchor=north west] at (0,0){\includegraphics[width=8cm,trim=0 0 0 0,clip]{cxr-normal-pa.jpg}};
+\node[sun,inner sep=0,font=\footnotesize\bfseries] at (470,108){1};
+\node[sun,inner sep=0,font=\footnotesize\bfseries] at (470,165){2};
+\node[sun,inner sep=0,font=\footnotesize\bfseries] at (470,231){3};
+\node[sun,inner sep=0,font=\footnotesize\bfseries] at (470,308){4};
+\node[sun,inner sep=0,font=\footnotesize\bfseries] at (470,386){5};
+\node[sun,inner sep=0,font=\footnotesize\bfseries] at (470,482){6};
+\node[sun,inner sep=0,font=\footnotesize\bfseries] at (470,580){7};
+\node[sun,inner sep=0,font=\footnotesize\bfseries] at (470,690){8};
+\node[sun,inner sep=0,font=\footnotesize\bfseries] at (470,797){9};
+\node[sun,inner sep=0,font=\footnotesize\bfseries] at (470,902){10};
+\draw[hot,line width=1pt] plot[smooth] coordinates {(150,1093)(200,1078)(270,1046)(330,1032)(400,1024)(445,1028)};
+\node[w,font=\scriptsize\bfseries] at (330,1125){right hemidiaphragm};
+\end{tikzpicture}
+\end{document}

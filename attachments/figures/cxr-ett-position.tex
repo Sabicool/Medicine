@@ -1,0 +1,21 @@
+% Endotracheal tube position. Airway drawn on schematically. Film: Mikael Haggstrom, Wikimedia Commons, CC0
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{graphicx}
+\begin{document}
+\definecolor{hot}{HTML}{FF5470}\definecolor{sky}{HTML}{7CC8F0}\definecolor{sun}{HTML}{FFC94D}
+\begin{tikzpicture}[x=0.013644cm,y=-0.013644cm,s/.style={font=\footnotesize,align=center},w/.style={white,font=\footnotesize\bfseries}]
+\node[inner sep=0,anchor=north west] at (230,0){\includegraphics[width=9.22359cm,trim=173.147 421.575 173.147 0,clip]{cxr-normal-pa.jpg}};
+\node[sun,font=\small\bfseries] at (470,108){T1};\draw[sun,line width=.6pt](486,108)--(505,108);
+\node[sun,font=\small\bfseries] at (470,165){T2};\draw[sun,line width=.6pt](486,165)--(505,165);
+\node[sun,font=\small\bfseries] at (470,232){T3};\draw[sun,line width=.6pt](486,232)--(505,232);
+\node[sun,font=\small\bfseries] at (470,310){T4};\draw[sun,line width=.6pt](486,310)--(505,310);
+\node[sun,font=\small\bfseries] at (470,392){T5};\draw[sun,line width=.6pt](486,392)--(505,392);
+\node[sun,font=\small\bfseries] at (470,482){T6};\draw[sun,line width=.6pt](486,482)--(505,482);
+\draw[sky,line width=1.3pt](531,60)--(527,400)--(523,525)..controls(520,548)and(490,560)..(455,590);\draw[sky,line width=1.3pt](580,60)--(568,400)--(562,520)..controls(568,552)and(600,580)..(690,606);\draw[sky,line width=1.3pt](478,640)..controls(505,600)and(540,580)..(556,556)..controls(575,592)and(620,625)..(690,642);
+\draw[white,line width=3.2pt,line cap=round](555,2)--(548,362);\draw[cicmink,line width=1.4pt,line cap=round](555,2)--(548,359);
+\draw[hot,dashed,line width=.8pt](548,365)--(745,365)(556,556)--(745,556);\draw[<->,hot,line width=1pt,shorten <=1.5pt,shorten >=1.5pt](728,365)--(728,556);
+\node[w,anchor=west] at (745,460){5 cm};\node[w,anchor=west] at (750,365){tube tip, T4};\node[w,anchor=west] at (750,556){carina, T6};
+\draw[sun,line width=.9pt,decorate,decoration={brace,mirror,amplitude=4pt}](448,205)--(448,370);\node[sun,font=\footnotesize\bfseries,anchor=east,align=right] at (432,288){ideal level\\T3 to T4};
+\end{tikzpicture}
+\end{document}

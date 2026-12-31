@@ -48,12 +48,12 @@ tags:
 		- In comparison to dextrocardia, it has normal R-wave progression
 		![[Pasted image 20251225143355.png|Left and right arm lead reversal. LITFL ECG Library, CC BY-NC-SA 4.0]]	
 ## P Wave
-- P wave configurations in lead II:![[Pasted image 20250125174339.png]]
+- P wave configurations in lead II:
 	- P mitrale => left atrial enlargement
-		- ![[Pasted image 20250125174805.png]]
 	- P pulmonale => right atrial enlargement
-		- ![[Pasted image 20250125174756.png]]
-	- ![[Pasted image 20250125174729.png]]
+
+![[ecg-p-waves.svg|P wave shapes in leads II and V1]] ^fig-p-waves
+
 ## PR Interval
 - Start of P wave to the start of the QRS complex
 - Normal duration is 120-200 msec (3-5 small squares)
@@ -114,10 +114,12 @@ $$
 	2. ST-segment elevation/depression
 	3. Q waves (although not always)
 	4. T wave inversion
-	- ![[Pasted image 20250125181257.png]]
+
+![[ecg-ischaemia-evolution.svg|Order of ECG changes in ischaemia]] ^fig-ischaemia-evolution
+
 - Posterior STEMI features on a standard ECG:
 	- Reciprocal changes in anterior leads (V1-3) such as:
-		- ST elevation in V1-3
+		- ST depression in V1-3
 		- Tall, braod (30msec) R waves (uspide down Q waves)
 		- Upright T waves
 		- Dominant R waves in V2
@@ -143,18 +145,22 @@ $$
 		- Reciprocal ST segmeent elevation in aVR
 	- Typical STEMI morphology may precede or follow the De Winter pattern
 	- Treat as a STEMi equivalent
-	- ![[uEQZGZ3QzCxAYoZ3o7K4cnKHpA8-rTyrxHzi7SxnrcKLzbmUr4CRwlD0rS6ZcuT1u2aOiHP7ut2T0DbuXmOZCmiYVMs3q7rVAz3fhM2UfEEwUGIkdCjodWLCTab958EV.png]]
+	- See [[#^fig-stemi-equivalents|Figure]]
 - Wellen's snydrome
 	- ECG features: deeply inverted or biphasic T waves in V2-3
-	- ![[vDqa5N5as-o3h6fD2Zzc8i9Dexbm1I2EJpp4EI8JYSx2D3IoaR9VemI0rq8bfhFKzHoMq2hUhhRpuXKlQjX0Rw3UfZPTuQZcqG95GwFVzUdBb-JURLa5a0gSVUfc5nvZ.png]]
 	- ![[ecg-wellens-inverted.jpg|Deeply inverted T waves. LITFL ECG Library, CC BY-NC-SA 4.0]]
 	- ![[ecg-wellens-biphasic.jpg|Biphasic T waves. LITFL ECG Library, CC BY-NC-SA 4.0]]
 	- Highly specific for critical stenosis of the proximal LAD and often do poorly with medical therapy
 	- However do not mix with the right ventricular strain pattern:
 		- ![[ecg-rv-strain.jpg|Right ventricular strain in massive PE. LITFL ECG Library, CC BY-NC-SA 4.0]]
 - ST and T wave changes in LBBB/paced rhythms
-	- ![[5tBriKSEHBkUMBHC14AMkqpTNzVZ_GW6wOQo6HZC6Ve07mUPwjcZGYpGV1LOpHcrFQJyAzhcpY1YLv0xk1s2kQqvpE9ONZoYhx0qG1udEfbXSUtBGYG9xxLq2Qx5ypv-.png]]
-	- ![[mWIdptGF9fX9PPoSk9TeeLEu58onxuNUoR2g-RgjNMqbFdEXnc8DMm8a-ttCsgB6slSkIZufyEqEQEFkCdwdD-00vfirSfSY5DHRUUonJ0pP6pls4hfsdS16cgmObKMB.png]]
+	- The ST segment and T wave normally point away from the main QRS deflection (discordance)
+	- Concordant or disproportionate ST changes are abnormal
+
+![[ecg-lbbb-discordance.svg|Expected ST and T wave discordance in LBBB or paced rhythms]] ^fig-lbbb-discordance
+
+![[stemi-equivalents.svg|ECG patterns treated as STEMI, after the NSW PACSA STEMI flowchart and the 2025 Australian ACS guideline]] ^fig-stemi-equivalents
+
 - Left main coronary artery occlusion
 	- ECG features (although note that these findings aren't necessarily specific)
 		- Widespread ST depression in mostly leads I, II and V4-6
@@ -179,22 +185,38 @@ https://www.youtube.com/watch?v=H6yTQm2h8dc
 - Note that all the P waves as the same morphology indicating that they likely originate from the same area/place
 ### SA Nodal Exit Block
 - Depolorisation of the SA node itself does not produce any discernable ECG features
-![[Pasted image 20250105130252.png]]
-![[Pasted image 20250105130341.png]]
+
+| Degree | SA node discharges | ECG appearance |
+| --- | --- | --- |
+| 1st | All reach the atria, but with a delay | Indistinguishable from normal |
+| 2nd, type 1 (Wenckebach) | Some are blocked | P-P interval progressively shortens before a pause with a missing P wave; the pause is less than two of the preceding P-P intervals |
+| 2nd, type 2 | Some are blocked | Constant P-P interval; the pause is a multiple of it, typically two |
+| 3rd | None reach the atria | Indistinguishable from sinus arrest |
+
+![[ecg-sa-exit-block-types.svg|Second degree SA exit block, types 1 and 2]] ^fig-sa-exit-block
+
  - Difficult to diagnose SA nodal exit block on ECG, generally some kind of EP study is needed
 ### Sinus Pause
-![[Pasted image 20250105130434.png]]
+- Temporary interruption in sinus rhythm from failure of impulse generation within the SA node
+- Typically defined as >2-3 seconds
+- Should be distinguished from SA nodal exit block if possible
+
+![[ecg-sinus-pause.svg|Sinus pause of 3.2 seconds]] ^fig-sinus-pause
+
 ### Sinus Arrest
 - Sinus arrest = long sinus pause
 	- Will result in asystole if no escape rhythm present
-![[Pasted image 20250105130531.png]]
+
+![[ecg-sinus-arrest.svg|Sinus arrest with a junctional escape rhythm]] ^fig-sinus-arrest
+
 ### Sick Sinus Syndrome
 ![[Sinus Node Dysfunction Venn Diagram.excalidraw.png]]
 %%[[Sinus Node Dysfunction Venn Diagram.excalidraw.md|🖋 Edit in Excalidraw]]%%
 - Sick sinus syndrome = sinus node dysfunction + secondary symptoms (e.g. lightheadedness, syncope, heart failure symptoms)
 - Tachycardia-bradycardia syndrome = sick sinus syndrome + atrial tachyarrhythmia (e.g. atrial flutter or atrial fibrillation)
-![[Sick Sinus Syndrome ECG Example.excalidraw.png]]
-%%[[Sick Sinus Syndrome ECG Example.excalidraw.md|🖋 Edit in Excalidraw]]%%
+	- Atrial fibrillation is usually asymptomatic but can cause chest pain or palpitations, while the bradycardia after it converts can cause lightheadedness
+
+![[ecg-tachy-brady.svg|Tachycardia-bradycardia syndrome, with atrial fibrillation converting to sinus bradycardia]] ^fig-tachy-brady
 
 # Tachyarrhythmias
 # Hypertrophy

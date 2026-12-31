@@ -1,0 +1,15 @@
+% Approximate positions of prosthetic valves. Film: Mikael Haggstrom, Wikimedia Commons, CC0
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{graphicx}
+\begin{document}
+\definecolor{hot}{HTML}{FF5470}\definecolor{sky}{HTML}{7CC8F0}\definecolor{sun}{HTML}{FFC94D}
+\begin{tikzpicture}[x=0.007042cm,y=-0.007042cm,s/.style={font=\footnotesize,align=center},w/.style={white,font=\footnotesize\bfseries}]
+\node[inner sep=0,anchor=north west] at (0,0){\includegraphics[width=8cm,trim=0 0 0 0,clip]{cxr-normal-pa.jpg}};
+\draw[white,dashed,line width=.7pt](573,560)--(573,1130)(330,800)--(930,800);
+\draw[hot,line width=1.8pt,rotate around={-30:(588,768)}](588,768)ellipse[x radius=34,y radius=20];\node[white,font=\footnotesize\bfseries,anchor=east] at (538,752){Aortic};
+\draw[sky,line width=1.8pt,rotate around={20:(690,690)}](690,690)ellipse[x radius=34,y radius=20];\node[white,font=\footnotesize\bfseries,anchor=west] at (735,672){Pulmonary};
+\draw[sun,line width=1.8pt,rotate around={-55:(668,868)}](668,868)ellipse[x radius=46,y radius=30];\node[white,font=\footnotesize\bfseries,anchor=west] at (716,890){Mitral};
+\draw[white,line width=1.8pt,rotate around={60:(520,905)}](520,905)ellipse[x radius=48,y radius=30];\node[white,font=\footnotesize\bfseries,anchor=east] at (462,930){Tricuspid};
+\end{tikzpicture}
+\end{document}

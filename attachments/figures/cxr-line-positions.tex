@@ -1,0 +1,26 @@
+% CVC and PA catheter tip positions. Film: Mikael Haggstrom, Wikimedia Commons, CC0
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{graphicx}
+\begin{document}
+\definecolor{hot}{HTML}{FF5470}\definecolor{sky}{HTML}{7CC8F0}\definecolor{sun}{HTML}{FFC94D}
+\begin{tikzpicture}[x=0.008451cm,y=-0.008451cm,s/.style={font=\footnotesize,align=center},w/.style={white,font=\footnotesize\bfseries}]
+\node[inner sep=0,anchor=north west] at (150,120){\includegraphics[width=7.06479cm,trim=112.922 150.562 112.922 90.3375,clip]{cxr-normal-pa.jpg}};
+\node[font=\bfseries] at (568,80){Central line tip};
+\fill[sky,fill opacity=.55](458,425)--(512,425)--(512,520)--(457,520)--cycle;
+\fill[hot,fill opacity=.5](457,520)--(512,520)--(512,715)--(452,715)--cycle;
+\fill[sun,fill opacity=.5](512,425)..controls(560,420)and(600,380)..(628,318)--(668,340)..controls(640,425)and(580,480)..(512,485)--cycle;
+\node[circle,fill=sky,text=cicmink,font=\scriptsize\bfseries,inner sep=1.3pt] at (484,472){A};
+\node[circle,fill=hot,text=cicmink,font=\scriptsize\bfseries,inner sep=1.3pt] at (484,618){B};
+\node[circle,fill=sun,text=cicmink,font=\scriptsize\bfseries,inner sep=1.3pt] at (590,430){C};
+\node[inner sep=0,anchor=north west] at (1030,120){\includegraphics[width=7.06479cm,trim=112.922 150.562 112.922 90.3375,clip]{cxr-normal-pa.jpg}};
+\begin{scope}[shift={(880,0)}]\node[font=\bfseries] at (568,80){Pulmonary artery catheter};
+\draw[black,opacity=.35,line width=2.6pt](470,122)..controls(478,260)and(484,420)..(482,640)..controls(480,860)and(520,960)..(640,960)..controls(730,955)and(735,800)..(690,690)..controls(665,600)and(600,590)..(520,628);\draw[sun,line width=1.5pt](470,122)..controls(478,260)and(484,420)..(482,640)..controls(480,860)and(520,960)..(640,960)..controls(730,955)and(735,800)..(690,690)..controls(665,600)and(600,590)..(520,628);\fill[hot](520,628)circle[radius=9];
+\draw[white,dashed,line width=.6pt](568,130)--(568,1090);\draw[<->,white,line width=.7pt,shorten <=1pt,shorten >=1pt](470,560)--(568,560);\draw[white,line width=.6pt](470,545)--(470,680);\node[w,font=\scriptsize\bfseries,anchor=west] at (572,540){3 cm};
+\node[w,font=\scriptsize\bfseries] at (440,850){RA};\node[w,font=\scriptsize\bfseries] at (650,900){RV};\node[w,font=\scriptsize\bfseries] at (740,640){PA};\end{scope}
+\node[circle,fill=sky,text=cicmink,font=\scriptsize\bfseries,inner sep=1.3pt] at (170,1150){A};\node[s,anchor=west,align=left] at (190,1150){upper SVC: suits right sided lines};
+\node[circle,fill=hot,text=cicmink,font=\scriptsize\bfseries,inner sep=1.3pt] at (170,1200){B};\node[s,anchor=west,align=left] at (190,1200){lower SVC and cavoatrial junction: suits left sided lines};
+\node[circle,fill=sun,text=cicmink,font=\scriptsize\bfseries,inner sep=1.3pt] at (170,1250){C};\node[s,anchor=west,align=left] at (190,1250){left innominate vein: poor position for left sided lines};
+\node[s,anchor=north west,align=left] at (1035,1125){tip (red) at the level of the hilum, no more\\than 3 cm right of the midline or 1 cm\\beyond the cardiac silhouette};
+\end{tikzpicture}
+\end{document}

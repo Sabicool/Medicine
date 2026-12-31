@@ -83,8 +83,10 @@ slides: true
 - ECG Changes
 	- Shortened QT interval 
 		- ![[Pasted image 20251025171922.png|Short QT interval in hypercalcaemia. LITFL ECG Library, CC BY-NC-SA 4.0]]
-	- Osborne J waves
-		- ![[Pasted image 20251025140406.png]]
+	- Osborn (J) waves, which are rare
+
+![[ecg-osborn-wave.svg|Osborn wave and shortened QT interval in severe hypercalcaemia]] ^fig-osborn-wave
+
 # Investigations
 - Parathyroid hormone
 - Review FBC and film for bone marrow malignancies and metastases

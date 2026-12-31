@@ -1,0 +1,19 @@
+% Mediastinal contours. Film: Mikael Haggstrom, Wikimedia Commons, CC0
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{graphicx}
+\begin{document}
+\definecolor{hot}{HTML}{FF5470}\definecolor{sky}{HTML}{7CC8F0}\definecolor{sun}{HTML}{FFC94D}
+\begin{tikzpicture}[x=0.007218cm,y=-0.007218cm,s/.style={font=\footnotesize,align=center},w/.style={white,font=\footnotesize\bfseries}]
+\node[inner sep=0,anchor=north west] at (0,0){\includegraphics[width=8.2cm,trim=0 0 0 0,clip]{cxr-normal-pa.jpg}};
+\draw[->,sun,line width=.9pt,shorten >=3pt](2,300)--(457,560);\draw[thin,cicmink](-22,300)--(-2,300);\node[s,anchor=east,align=right] at (-26,300){Superior vena cava and\\ascending aorta};
+\draw[->,sun,line width=.9pt,shorten >=3pt](2,560)--(405,650);\draw[thin,cicmink](-22,560)--(-2,560);\node[s,anchor=east,align=right] at (-26,560){Right pulmonary artery};
+\draw[->,sun,line width=.9pt,shorten >=3pt](2,860)--(394,870);\draw[thin,cicmink](-22,860)--(-2,860);\node[s,anchor=east,align=right] at (-26,860){Right atrium};
+\draw[->,sun,line width=.9pt,shorten >=3pt](1134,330)--(668,465);\draw[thin,cicmink](1138,330)--(1158,330);\node[s,anchor=west] at (1162,330){Aortic arch};
+\draw[->,sun,line width=.9pt,shorten >=3pt](1134,465)--(676,522);\draw[thin,cicmink](1138,465)--(1158,465);\node[s,anchor=west] at (1162,465){Aortopulmonary window};
+\draw[->,sun,line width=.9pt,shorten >=3pt](1134,590)--(735,560);\draw[thin,cicmink](1138,590)--(1158,590);\node[s,anchor=west] at (1162,590){Left pulmonary artery};
+\draw[->,sun,line width=.9pt,shorten >=3pt](1134,715)--(737,690);\draw[thin,cicmink](1138,715)--(1158,715);\node[s,anchor=west] at (1162,715){Left atrial appendage};
+\draw[->,sun,line width=.9pt,shorten >=3pt](1134,860)--(832,905);\draw[thin,cicmink](1138,860)--(1158,860);\node[s,anchor=west] at (1162,860){Left ventricle};
+\draw[->,sun,line width=.9pt,shorten >=3pt](1134,1000)--(643,985);\draw[thin,cicmink](1138,1000)--(1158,1000);\node[s,anchor=west] at (1162,1000){Descending aorta};
+\end{tikzpicture}
+\end{document}
