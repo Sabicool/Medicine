@@ -45,7 +45,7 @@ slides: true
 - Alveolar oedema ('batwing' appearance)
 - Kerly B lines (1-2cm horizontal, peripheral engorged subpleural lymphatics) and septal lines
 - Cardiomegaly
-- Upper love diversion
+- Upper lobe diversion
 - Pleural effusion
 - Additionally to ABCDE features above; it may show a precipitating cause such as a pneumonia
 
@@ -60,11 +60,13 @@ slides: true
 ![[heart-failure-cxr-signs.svg|Chest X-ray signs of heart failure]] ^fig-heart-failure-cxr
 
 ## Point of Care Ultrasound[^1]
-![[Pasted image 20251028203758.png|300]]![[Pasted image 20251109172142.png|300]]
+
+![[lung-us-layers.svg|Chest wall layers with aerated lung, interstitial oedema and subpleural consolidation, each above a matching scan. Scans by Shahad Al Chalaby, Justin Bowra et al. and @intensivanaveia, The POCUS Atlas, CC BY-NC 4.0, labels added.]] ^fig-lung-us-layers
+
 - B lines seen on lung ultrasound
 	- The presence of ≥3 B-lines per rib space suggests the presence of interstitial pulmonary fluid
 	- Cardiogenic pulmonary oedema generates a pattern of diffuse B-lines throughout the chest with thin pleural interfaces
-	- Non-cardiogenic pulmonary oedema shows a patchy distribution of B-lines anda. thickened pleural interface
+	- Non-cardiogenic pulmonary oedema shows a patchy distribution of B-lines and a thickened pleural interface
 - Consider POCUS in patients with undifferentiated respiratory distress
 - POCUS may identify a ruptured valve causing acute pulmonary oedema and escalate the need for cardiothoracic intervention
 - Cardiac ultrasonagraphy should generally reveal some evidence of heart failure for example:
@@ -72,7 +74,10 @@ slides: true
 	- Diastolic heart failure may be suggested by left ventricular hypertrophy and a dilated left atrium
 - Patients may be hypo/hyper/euvolaemic, therefore, the IVC will not necessarily be distended
 # Management
-- Can remember as LMNOP (backwards) at a junior level but better to approach from n ABC perspective when critically unwell.
+- Can remember as LMNOP (backwards) at a junior level but better to approach from an ABC perspective when critically unwell.
+
+![[apo-treatment.svg|The cycle driving sympathetic crashing acute pulmonary oedema, and where treatment interrupts it.]] ^fig-apo-treatment
+
 ## Treat Ventilation and Lungs
 - **P**osition the patient upright
 - **O**xygen via [[Non Invasive Ventilation|NIV]] (see [[Non Invasive Ventilation#Settings for Congestive Heart Failure|Settings for congestive heart failure]] for BiPAP settings)
@@ -94,7 +99,9 @@ slides: true
 - **N**itrates for patients acutely hypertensive:
 	- Glyceryl trinitrate 10 mcg/minute by IV infusion; increase by doubling the infusion rate every 5 minutes according to clinical response and maintaining systolic blood pressure at >90 mmHg[^4]
 	- increase cycling of NIBP
-- Consider ionotropic support if concomitant cardiogenic shock
+- Consider inotropic support if there is concomitant cardiogenic shock (see [[Acute Heart Failure]])
+	- If hypotensive, start noradrenaline first to bring the MAP up, then add dobutamine if perfusion is still poor, since dobutamine also vasodilates and can drop the blood pressure further
+	- If normotensive but poorly perfused, dobutamine can be started by itself
 	- Dobutamine 2.5 to 15mcg/kg/minute by IV infusion
 - If the patient is in [[Atrial Fibrillation]] with rapid ventricular response, thought to be contributing to poor cardiac output consider:
 	- Amiodarone 300mg by IV infusion over 30 to 60 minutes
@@ -122,7 +129,7 @@ slides: true
 	- Non-invasive ventilation with 100% oxygen: CPAP, starting with 10cm of water pressure
 		- If difficulty tolerating non-invasive ventilation can consider morphine 1 to 2.5mg intravenously
 	- If atrial fibrillation with rapid ventricular rate is contributing to poor cardiac output use: amiodarone 300mg by intravenous infusion over 30-60 minutes
-	- If pulmonary oedema is not responding to the above measures (especially if hypotensive or poorly perfused) consider adding dobutamine 2.5 to 15 mcg/kg/minute by intravenous infusion
+	- If pulmonary oedema is not responding to the above measures (especially if poorly perfused) consider adding dobutamine 2.5 to 15 mcg/kg/minute by intravenous infusion, with noradrenaline started first if hypotensive
 ## Determine precipitating cause for the acute episode
 - Six major aetiologies but see list above ([[Acute Pulmonary Oedema#Aetiologies|Aetiologies]])
 	- Ischaemic heart disease

@@ -1,0 +1,27 @@
+% probes, needles, syringe and torso shared by the procedure and point of care ultrasound figures
+\ProvidesPackage{procedure-shapes}
+\tikzset{t/.style={font=\footnotesize,align=center},h/.style={font=\small\bfseries},q/.style={draw=cicmblue,fill=cicmbluetint,rounded corners=.8mm,align=center,font=\footnotesize,inner sep=1.7mm},d/.style={draw=cicmaccent,fill=cicmaccenttint,rounded corners=.8mm,align=center,font=\footnotesize\bfseries,inner sep=1.7mm},num/.style={circle,fill=cicmink,text=white,font=\scriptsize\bfseries,inner sep=1.4pt},vein/.style={fill=cicmblue!35,draw=cicmblue,line width=.7pt},art/.style={fill=cicmaccent!30,draw=cicmaccent,line width=.7pt},need/.style={cicmink!75,line width=1.6pt},bone/.style={fill=cicmpaper,draw=cicmgrey,line width=.7pt}}
+\newcommand\torso{\echoChest
+ \draw[cicmgrey,line width=.8pt](-2.05,.3)..controls(-2.0,-.9)and(-2.3,-1.7)..(-2.35,-3.1);\draw[cicmgrey,line width=.8pt](2.05,.3)..controls(2.0,-.9)and(2.3,-1.7)..(2.35,-3.1);
+ \draw[cicmgrey!60,line width=3pt,line cap=round](-2.1,-1.55)..controls(-1.7,-1.35)and(-1.35,-1.75)..(-1.2,-2.3);\draw[cicmgrey!60,line width=3pt,line cap=round](2.1,-1.55)..controls(1.7,-1.35)and(1.35,-1.75)..(1.2,-2.3);
+ \draw[cicmgrey,line width=.7pt](0,-1.15)circle[x radius=.07,y radius=.11];}
+\newcommand\ndl[4]{\begin{scope}[shift={#1},rotate=#2]
+ \path[fill=cicmgrey!45,draw=cicmink!85,line width=.35pt](0,-.045)--(-.2,.045)--(-#3,.045)--(-#3,-.045)--cycle;\draw[white,line width=.5pt](-.22,.012)--(-#3,.012);\path[fill=cicmink!60](0,-.045)--(-.2,.045)--(-.13,-.03)--cycle;
+ \begin{scope}[shift={(-#3,0)},scale=#4]\path[fill=cicmblue!60,draw=cicmblue!80!black,line width=.5pt,rounded corners=.25mm](.06,.07)--(-.12,.09)--(-.2,.15)--(-.5,.17)--(-.5,.23)--(-.58,.23)--(-.58,-.23)--(-.5,-.23)--(-.5,-.17)--(-.2,-.15)--(-.12,-.09)--(.06,-.07)--cycle;\draw[white,line width=.5pt,opacity=.7](-.22,.07)--(-.48,.08);\end{scope}\end{scope}}
+\newcommand\syr[5]{\begin{scope}[shift={#1},rotate=#2]\begin{scope}[shift={(-#3,0)},scale=#4]
+ \path[fill=cicmgrey!35,draw=cicmink!70,line width=.5pt](-2.15,.05)rectangle(-2.95,-.05);\path[fill=cicmgrey!35,draw=cicmink!70,line width=.5pt,rounded corners=.3mm](-2.95,.26)rectangle(-3.05,-.26);
+ \path[fill=white,fill opacity=.9](-.72,-.27)rectangle(-2.35,.27);\path[fill=cicmaccent!75](-.72,-.25)rectangle(-.72-#5,.25);\path[fill=cicmink!75](-.72-#5,-.25)rectangle(-.9-#5,.25);\path[fill=cicmgrey!35](-.9-#5,-.05)rectangle(-2.35,.05);
+ \path[draw=cicmink!70,line width=.6pt,rounded corners=.3mm](-.58,-.1)--(-.66,-.1)--(-.72,-.27)--(-2.35,-.27)--(-2.35,-.42)--(-2.43,-.42)--(-2.43,.42)--(-2.35,.42)--(-2.35,.27)--(-.72,.27)--(-.66,.1)--(-.58,.1)--cycle;
+ \foreach\q in{-1.0,-1.25,...,-2.2}\draw[cicmink!70,line width=.4pt](\q,.27)--(\q,.14);\end{scope}\end{scope}\ndl{#1}{#2}{#3}{#4}}
+\newcommand\cable{\draw[cicmink!80,line width=3.4pt,line cap=round](0,2.25)..controls(.02,2.6)and(.25,2.75)..(.6,2.85);\draw[cicmgrey!70,line width=2.2pt,line cap=round](0,2.25)..controls(.02,2.6)and(.25,2.75)..(.6,2.85);}
+\newcommand\lprobe[3]{\begin{scope}[shift={#1},rotate=#2,scale=#3]\cable
+ \path[fill=cicmink!65,draw=cicmink!85,line width=.5pt,rounded corners=.4mm](-.9,0)rectangle(.9,.2);
+ \path[left color=cicmblue!30,right color=cicmblue!60,middle color=cicmblue!12,draw=cicmink!85,line width=.6pt,line join=round](-.98,.16)--(-.98,.62)..controls(-.98,.95)and(-.46,.95)..(-.42,1.35)--(-.34,2.1)..controls(-.33,2.28)and(-.25,2.32)..(-.14,2.32)--(.14,2.32)..controls(.25,2.32)and(.33,2.28)..(.34,2.1)--(.42,1.35)..controls(.46,.95)and(.98,.95)..(.98,.62)--(.98,.16)--cycle;
+ \draw[cicmink!45,line width=.5pt](-.98,.36)--(.98,.36);\draw[cicmink!35,line width=.5pt](-.37,1.85)--(.37,1.85);\fill[cicmochre,draw=cicmink!70,line width=.4pt](-.76,.58)circle[radius=.085];\end{scope}}
+\newcommand\wprobe[3]{\begin{scope}[shift={#1},scale=#2]\clip(-2,-.1)rectangle(2,#3);
+ \path[fill=cicmink!65,draw=cicmink!85,line width=.5pt,rounded corners=.5mm](-1.72,0)rectangle(1.72,.3);
+ \path[left color=cicmblue!30,right color=cicmblue!60,middle color=cicmblue!12,draw=cicmink!85,line width=.7pt,line join=round](-1.8,.16)--(-1.8,.75)..controls(-1.8,1.2)and(-1.16,1.15)..(-1.1,1.75)--(-1.02,5)--(1.02,5)--(1.1,1.75)..controls(1.16,1.15)and(1.8,1.2)..(1.8,.75)--(1.8,.16)--cycle;
+ \draw[cicmink!45,line width=.5pt](-1.8,.4)--(1.8,.4);\fill[cicmochre,draw=cicmink!70,line width=.4pt](-1.52,.68)circle[radius=.09];\end{scope}}
+\newcommand\nprobe[3]{\begin{scope}[shift={#1},rotate=#2,scale=#3]\cable
+ \path[fill=cicmink!65,draw=cicmink!85,line width=.5pt,rounded corners=.3mm](-.2,0)rectangle(.2,.2);
+ \path[left color=cicmblue!30,right color=cicmblue!60,middle color=cicmblue!12,draw=cicmink!85,line width=.6pt,line join=round](-.27,.16)--(-.27,.9)..controls(-.27,1.1)and(-.24,1.2)..(-.24,1.35)--(-.22,2.1)..controls(-.22,2.28)and(-.18,2.32)..(-.1,2.32)--(.1,2.32)..controls(.18,2.32)and(.22,2.28)..(.22,2.1)--(.24,1.35)..controls(.24,1.2)and(.27,1.1)..(.27,.9)--(.27,.16)--cycle;\draw[cicmink!45,line width=.5pt](-.27,.36)--(.27,.36);\end{scope}}

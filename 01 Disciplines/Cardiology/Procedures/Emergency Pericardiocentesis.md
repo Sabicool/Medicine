@@ -24,6 +24,9 @@ date: 2026-07-10
 	- Tuberculosis
 	- Traumatic injury
 	- Recent cardiac surgery
+
+![[echo-tamponade.svg|Diastolic collapse of the right ventricle in tamponade. Scans by Francisco Norman, The POCUS Atlas, CC BY-NC 4.0, cropped with labels added.]] ^fig-echo-tamponade
+
 # Contraindication
 - Relative
 	- A relative contraindication exists for traumatic pericardial effusion with unstable vital signs as this is an indication for an emergency thoracotomy; there will be rapid re-accumulation of blood within the pericardium
@@ -51,31 +54,33 @@ date: 2026-07-10
 - Anti-bacterial skin cleanser
 - Wire with alligator clips
 - Sterile gloves and gown
-- Local anaesthetic if permissable
+- Local anaesthetic if permissible
 # Method
 1. Palpate surface landmarks for the xiphoid process
 2. Clean area with anti-bacterial skin cleanser
 3. Drape the area
 4. Use local anaesthetic if time permits
+
+![[pericardiocentesis-approaches.svg|Subxiphoid and parasternal approaches, each with its ultrasound view. Scans from Blanco et al., Ultrasound Journal 2022, CC BY 4.0, cropped.]] ^fig-pericardiocentesis-approaches
+
 ## Sub-Xiphoid Approach
 1. Consider raising the head by 30-45 degrees
 2. Insert the spinal needle with the stylet in place using the subxiphoid approach and an ultrasound as guidance 
-3. Remove the stylet once entered the skin/dermal tissue and connect the three way stop clock and a 2 mL syringe
+3. Remove the stylet once entered the skin/dermal tissue and connect the three-way stopcock and a 20 mL syringe
 4. Advance the needle towards the left shoulder while aspirating continuously
-	![[Pasted image 20260620161924.png]]
 5. Withdraw fluid from the pericardial effusion
-6. Once happy, attach tubing to a three-way stop clock to allow further removal
+6. Once happy, attach tubing to a three-way stopcock to allow further removal
 ## Parasternal Approach
 1. Similarly insert the needle but use a perpendicular approach at the 5th intercostal space just lateral to the sternum using an ultrasound to find the largest area of collection
-	![[Pasted image 20260620162223.png]]
 2. Remove the stylet on entering the skin
 3. Attach three way needle and 20 mL syringe
 ## Electrocardiographic Monitoring
-- Connect the spinal needle to a precordial lead using the aligator clips\
-	![[Pasted image 20260620162417.png]]
+- Connect the spinal needle to a precordial lead using the alligator clips
 - Monitor for ST elevation in associated lead while advancing the needle which indicates advancement of the needle too far
-	![[Pasted image 20260620162452.png]]
 - Withdraw the needle until ST-elevation resolves and re-direct the needle for pericardiocentesis
+
+![[pericardiocentesis-ecg.svg|ST elevation appears when the needle touches the heart and settles once it’s withdrawn.]] ^fig-pericardiocentesis-ecg
+
 ## Aftercare
 - Obtain ultrasound and chest X-ray to assess for complications such as pleural effusion and pneumothorax
 - Ongoing monitoring

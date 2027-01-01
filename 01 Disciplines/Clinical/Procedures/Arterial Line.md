@@ -9,20 +9,21 @@ date: 2026-07-10
 # Contraindications
 - Coagulopathy
 - Advanced Atherosclerosis
-- Rynaud’s Phenomenon
+- Raynaud’s Phenomenon
 - Thromboangiitis obliterans
 # Method
-1. Assess collateral circulation with ultrasound and/or allen’s test
+1. Assess collateral circulation with ultrasound and/or Allen’s test
+
+![[arterial-line-techniques.svg|Inserting an arterial line over a wire and over the needle.]] ^fig-arterial-line-techniques
+
 ## Over the Wire Technique
 1. Insert the catheter (with needle) towards the radial artery and puncture the back wall (go all the way through the vessel, i.e. continue after getting flashback)
 2. Remove the needle leaving the cannula in place
 3. Withdraw the cannula until pulsatile flow returns
 4. Insert the wire through the cannula
 5. Insert the cannula (over the wire)
-![[Pasted image 20260709235630.png]]
 ## Over the Needle
 - Pretty much the same as [[IV Cannulation]]
-![[Pasted image 20260709235651.png]]
 ## Ultrasound Guidance
 ### Equipment
 
@@ -30,8 +31,8 @@ date: 2026-07-10
 - Mask
 - Sterile gown
 - Skin-preparation solution (e.g. chlorhexidine)
-- Sterile drain
-- 1% lidocaine (no adrenaline), 5mL syringe and 25 guage needle
+- Sterile drape
+- 1% lidocaine (no adrenaline), 5mL syringe and 25 gauge needle
 - Angiocatheter, usually 20G (sometimes 18G). Axillary and femoral lines need a longer catheter (15 cm or more)
 - Sterile probe cover and sterile gel
 - Sterile gauze
@@ -41,6 +42,9 @@ date: 2026-07-10
 - Monitor
 - Linear probe
 ### Method
+
+![[arterial-line-needle-tip.svg|Following the needle tip in the transverse view. A bright dot can be the shaft, in which case the tip is deeper than it looks.]] ^fig-arterial-line-needle-tip
+
 1. Wash hands and put on mask
 2. Position the forearm so that it is flat
 3. Put on sterile gloves
@@ -60,9 +64,9 @@ date: 2026-07-10
 17. Insert the angiocatheter at a 45-60° angle to the skin
 18. Slide or tilt the probe towards the needle until you can visualise the tip
 19. As you advance the needle towards the artery, tilt the probe in the direction of the needle’s trajectory
-20. Insert into the artery and observe for flushback
+20. Insert into the artery and observe for flashback
 21. Flatten the catheter and ensure with ultrasound that the needle tip is still within the artery
-22. Slide the catheter over the needle into the atrterial lumen
+22. Slide the catheter over the needle into the arterial lumen
 23. Apply pressure proximal to the needle and attach the catheter to the transducer
 24. Apply a sterile dressing
 # Sources
