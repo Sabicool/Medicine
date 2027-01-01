@@ -1,0 +1,11 @@
+% Right ventricular strain in the short axis. Scan: The POCUS Atlas, CC BY-NC 4.0
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{echo-shapes}
+\begin{document}
+\begin{tikzpicture}
+\begin{scope}[shift={(0,0)},scale=1]\echoPsax{1.25}{.85}\node[ch]at(-1.15,2.25){RV};\node[ch]at(.35,1.85){LV};\end{scope}
+\begin{scope}[shift={(5.2,0)},scale=1]\path[myo](.75,3.05)..controls(-.2,3.95)and(-2.1,3.6)..(-2.15,2.1)..controls(-2.15,1.0)and(-1.3,.2)..(-.35,.45)--cycle;\path[cav](.6,3.0)..controls(-.3,3.75)and(-2.0,3.42)..(-2.02,2.1)..controls(-2.0,1.1)and(-1.25,.4)..(-.45,.58)--cycle;\path[myo](.68,3.0)..controls(1.75,2.9)and(2.0,1.3)..(1.25,.7)..controls(.75,.3)and(.1,.25)..(-.4,.5)--cycle;\path[lvcav](.88,2.45)..controls(1.4,2.2)and(1.42,1.4)..(1.0,1.02)..controls(.7,.72)and(.35,.68)..(.05,.82)--cycle;\node[ch]at(-1.15,2.35){RV};\node[ch]at(.85,1.6){LV};\draw[->,cicmblue,line width=1.2pt](-.85,2.2)--(-.1,1.85);\end{scope}
+\echoTitle{-.2,3.75}{Normal}\echoTitle{5.05,3.75}{RV strain}\echoNote{-.2,.25}{round LV, the RV wraps around it}\echoNote{5.05,.1}{large RV, flat septum, D shaped LV}\echoScan{7.7}{-.1}{echo-scan-dsign.png}{5.2}{3.6}{\node[sc]at(0.4,0.62){RV};\node[sc]at(0.63,0.33){LV};\draw[->,white,line width=.8pt](.42,.52)--(.52,.4);}\echoTitle{10.3,3.75}{RV strain, scan}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,9 @@
+% Right ventricular strain in the long axis. Scan: The POCUS Atlas, CC BY-NC 4.0
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{echo-shapes}
+\begin{document}
+\begin{tikzpicture}
+\begin{scope}\echoPlax{open}\node[ch]at(-.3,3.25){RV};\node[ch]at(-1.1,1.65){LV};\draw[cicmblue,line width=.9pt,|-|](0.72,2.95)--(0.55,3.52);\draw[cicmblue,line width=.9pt,|-|](1.05,2.37)--(0.82,2.84);\draw[cicmblue,line width=.9pt,|-|](1.45,0.97)--(1.45,2.15);\end{scope}\begin{scope}[shift={(5.4,0)}]\echoPlax{open}\path[myo](-2.0,2.45)..controls(-2.3,3.7)and(-.9,4.55)..(.3,4.5)..controls(1.3,4.4)and(1.45,3.5)..(1.05,2.85)..controls(.4,2.5)and(-.9,2.6)..(-2.0,2.45)--cycle;\path[cav](-1.84,2.6)..controls(-2.0,3.6)and(-.85,4.4)..(.3,4.35)..controls(1.15,4.25)and(1.25,3.5)..(.92,2.97)..controls(.3,2.66)and(-.9,2.76)..(-1.84,2.6)--cycle;\node[ch]at(-.8,3.5){RV};\node[ch]at(-1.1,1.65){LV};\draw[cicmblue,line width=.9pt,|-|](0.72,2.95)--(0.55,4.25);\draw[cicmblue,line width=.9pt,|-|](1.05,2.37)--(0.82,2.84);\draw[cicmblue,line width=.9pt,|-|](1.45,0.97)--(1.45,2.15);\end{scope}\echoTitle{0,4.85}{Normal}\echoTitle{5.4,4.85}{RV strain}\echoNote{0,.4}{RV, aorta and LA\\about the same size}\echoNote{5.4,.4}{RV larger than\\the aorta and LA}\echoScan{8.3}{-.1}{echo-scan-rvplax.png}{4.8}{4.5}{\node[sc]at(0.48,0.77){RV};\node[sc]at(0.38,0.45){LV};\node[sc]at(0.68,0.28){LA};}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,116 @@
+% Shared heart and chest shapes for the echocardiography figures
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{echo-shapes}
+\colorlet{echomyo}{cicmaccent!38}
+\colorlet{echolv}{cicmochre!28}
+\colorlet{echofluid}{cicmblue!45}
+\tikzset{
+  myo/.style   = {fill=echomyo, draw=cicmaccent, line width=.6pt},
+  cav/.style   = {fill=white, draw=cicmaccent, line width=.6pt},
+  lvcav/.style = {fill=echolv, draw=cicmaccent, line width=.6pt},
+  valve/.style = {cicmink, line width=1.5pt, line cap=round},
+  sector/.style= {cicmgrey, dashed, line width=.5pt},
+  ch/.style    = {font=\footnotesize, inner sep=1pt},
+  % labels on scans: white with a dark halo is not available, so a dark plate
+  sc/.style    = {font=\scriptsize\bfseries, text=white, fill=black, fill opacity=.55, text opacity=1, inner sep=1.2pt, rounded corners=.4mm},
+  measure/.style = {cicmblue, line width=.9pt, |-|},
+}
+% --- Apical four chamber. #1 = ed or es. Apex at the top, RV on the left of the screen
+\newcommand\echoAfour[1]{%
+  \csname echoA#1\endcsname}
+\newcommand\echoAed{%
+  \path[myo] (-1.72,1.75) .. controls (-1.75,2.7) and (-1.1,3.5) .. (-.25,4.05) .. controls (.1,4.4) and (.75,4.5) .. (1.15,4.05) .. controls (1.75,3.4) and (1.95,2.5) .. (1.85,1.75) -- cycle;
+  \path[myo] (-1.72,1.78) .. controls (-1.95,.9) and (-1.6,.15) .. (-.85,.12) .. controls (-.4,.1) and (-.2,.3) .. (0,.3) .. controls (.25,.05) and (.75,.0) .. (1.15,.15) .. controls (1.75,.4) and (1.95,1.1) .. (1.85,1.78) -- cycle;
+  \path[cav] (-1.58,1.8) .. controls (-1.55,2.5) and (-1.05,3.15) .. (-.4,3.62) .. controls (-.22,3.5) and (-.2,2.6) .. (-.22,1.8) -- cycle;
+  \path[lvcav] (.14,1.8) .. controls (.1,2.6) and (.12,3.4) .. (.45,3.85) .. controls (.65,4.08) and (.85,3.95) .. (1.05,3.65) .. controls (1.45,3.0) and (1.58,2.4) .. (1.5,1.8) -- cycle;
+  \path[cav] (-1.58,1.7) .. controls (-1.78,1.0) and (-1.5,.27) .. (-.85,.25) .. controls (-.35,.25) and (-.15,.6) .. (-.16,1.7) -- cycle;
+  \path[cav] (.1,1.7) .. controls (.05,.7) and (.35,.2) .. (.95,.22) .. controls (1.5,.35) and (1.75,1.0) .. (1.55,1.7) -- cycle;
+  \coordinate (sepann) at (.14,1.75); \coordinate (latann) at (1.52,1.75); \coordinate (apx) at (.68,3.97);
+  \draw[valve](-1.58,1.75) .. controls (-1.2,1.98) .. (-.88,2.0); \draw[valve](-.2,1.75) .. controls (-.55,1.98) .. (-.88,2.0);
+  \draw[valve](.14,1.75) .. controls (.5,1.98) .. (.85,2.0); \draw[valve](1.52,1.75) .. controls (1.2,1.98) .. (.85,2.0);}
+\newcommand\echoAes{%
+  \path[myo] (-1.6,2.12) .. controls (-1.6,2.8) and (-1.1,3.5) .. (-.25,4.05) .. controls (.1,4.4) and (.75,4.5) .. (1.12,4.05) .. controls (1.65,3.4) and (1.85,2.7) .. (1.75,2.12) -- cycle;
+  \path[myo] (-1.6,2.15) .. controls (-1.98,1.1) and (-1.6,.15) .. (-.85,.12) .. controls (-.4,.1) and (-.2,.3) .. (0,.3) .. controls (.25,.05) and (.75,.0) .. (1.15,.15) .. controls (1.8,.4) and (2.0,1.3) .. (1.75,2.15) -- cycle;
+  \path[cav] (-1.42,2.17) .. controls (-1.35,2.7) and (-1.05,3.05) .. (-.55,3.35) .. controls (-.38,3.2) and (-.36,2.7) .. (-.34,2.17) -- cycle;
+  \path[lvcav] (.24,2.17) .. controls (.28,2.8) and (.38,3.4) .. (.6,3.75) .. controls (.7,3.9) and (.78,3.85) .. (.88,3.65) .. controls (1.12,3.1) and (1.25,2.6) .. (1.24,2.17) -- cycle;
+  \path[cav] (-1.45,2.07) .. controls (-1.82,1.2) and (-1.5,.27) .. (-.85,.25) .. controls (-.35,.25) and (-.15,.7) .. (-.22,2.07) -- cycle;
+  \path[cav] (.12,2.07) .. controls (.05,.8) and (.35,.2) .. (.95,.22) .. controls (1.55,.35) and (1.8,1.2) .. (1.42,2.07) -- cycle;
+  \coordinate (sepann) at (.2,2.12); \coordinate (latann) at (1.32,2.12); \coordinate (apx) at (.68,3.97);
+  \draw[valve](-1.42,2.12) .. controls (-1.15,2.33) .. (-.88,2.35); \draw[valve](-.28,2.12) .. controls (-.55,2.33) .. (-.88,2.35);
+  \draw[valve](.2,2.12) .. controls (.5,2.33) .. (.77,2.35); \draw[valve](1.32,2.12) .. controls (1.05,2.33) .. (.77,2.35);}
+% --- Parasternal long axis. Apex to the left of the screen, RV nearest the probe
+% #1 = mitral leaflet position: open, poor or shut
+\newcommand\echoPlax[1]{%
+  % posterior wall, septum, apex as one muscle shape
+  \path[myo] (.45,2.72) .. controls (-.4,2.85) and (-1.3,2.75) .. (-1.95,2.2) .. controls (-2.55,1.75) and (-2.6,1.15) .. (-2.05,.92) .. controls (-1.3,.62) and (-.3,.62) .. (.55,.78) -- (.55,1.12) -- (.45,2.4) -- cycle;
+  % RV
+  \path[myo] (-1.25,2.72) .. controls (-1.3,3.4) and (-.5,3.75) .. (.25,3.72) .. controls (.85,3.68) and (1.05,3.2) .. (.95,2.85) .. controls (.4,2.72) and (-.5,2.9) .. (-1.25,2.72) -- cycle;
+  \path[cav] (-1.08,2.88) .. controls (-1.0,3.35) and (-.4,3.6) .. (.25,3.58) .. controls (.75,3.55) and (.88,3.2) .. (.82,2.96) .. controls (.3,2.88) and (-.5,3.0) .. (-1.08,2.88) -- cycle;
+  % aortic root, LA
+  \path[myo] (.4,2.85) .. controls (.9,2.9) and (1.4,3.15) .. (2.25,3.5) -- (2.45,2.95) .. controls (1.7,2.65) and (1.1,2.3) .. (.55,1.95) -- cycle;
+  \path[cav] (.45,2.72) .. controls (.9,2.78) and (1.45,3.03) .. (2.28,3.38) -- (2.4,3.05) .. controls (1.7,2.76) and (1.1,2.4) .. (.52,2.08) -- cycle;
+  \path[myo] (.5,1.98) .. controls (1.1,2.3) and (1.8,2.5) .. (2.2,2.15) .. controls (2.55,1.6) and (2.2,.95) .. (1.5,.82) .. controls (1.1,.76) and (.8,.75) .. (.5,.85) -- cycle;
+  \path[cav] (.5,1.84) .. controls (1.1,2.15) and (1.75,2.35) .. (2.08,2.05) .. controls (2.35,1.6) and (2.1,1.08) .. (1.5,.95) .. controls (1.15,.88) and (.85,.9) .. (.5,1.08) -- cycle;
+  % LV cavity, opening into both
+  \path[fill=echolv] (.55,2.7) .. controls (-.4,2.5) and (-1.1,2.45) .. (-1.65,2.0) .. controls (-2.1,1.7) and (-2.15,1.38) .. (-1.75,1.25) .. controls (-1.1,1.02) and (-.2,1.02) .. (.52,1.12) -- cycle;
+  \draw[cicmaccent,line width=.6pt] (.47,2.7) .. controls (.45,2.55) and (.25,2.42) .. (-.1,2.4) .. controls (-.8,2.35) and (-1.2,2.35) .. (-1.65,2.0) .. controls (-2.1,1.7) and (-2.15,1.38) .. (-1.75,1.25) .. controls (-1.1,1.02) and (-.2,1.02) .. (.52,1.12);
+  \path[fill=echomyo] (.45,2.72) .. controls (.42,2.55) and (.2,2.42) .. (-.1,2.4) .. controls (-.4,2.38) .. (-.7,2.42) .. controls (-.4,2.6) .. (.0,2.72) -- cycle;
+  \draw[valve] (.58,2.72) .. controls (.72,2.6) .. (.78,2.5); \draw[valve] (.62,2.16) .. controls (.72,2.35) .. (.78,2.5);
+  \csname echoMV#1\endcsname}
+\newcommand\echoMVopen{\draw[valve] (.52,2.0) .. controls (.2,2.12) and (-.1,2.2) .. (-.42,2.14); \draw[valve] (.52,1.1) .. controls (.35,1.15) and (.2,1.18) .. (.05,1.2);}
+\newcommand\echoMVpoor{\draw[valve] (.52,2.0) .. controls (.25,1.85) and (.0,1.68) .. (-.25,1.56); \draw[valve] (.52,1.1) .. controls (.35,1.2) and (.2,1.25) .. (.05,1.27);}
+\newcommand\echoMVshut{\draw[valve] (.52,2.0) .. controls (.35,1.8) and (.2,1.6) .. (.12,1.5); \draw[valve] (.52,1.1) .. controls (.35,1.2) and (.2,1.35) .. (.12,1.5);}
+% --- Parasternal short axis at the papillary muscles. #1 = LV radius outside, #2 = inside, centre (.35,1.75)
+\newcommand\echoPsax[2]{%
+  \path[myo] (.2,3.15) .. controls (-.6,3.6) and (-1.75,3.1) .. (-1.75,2.0) .. controls (-1.75,1.2) and (-1.2,.65) .. (-.55,.8) -- cycle;
+  \path[cav] (.1,3.03) .. controls (-.6,3.42) and (-1.62,2.95) .. (-1.62,2.0) .. controls (-1.6,1.35) and (-1.15,.85) .. (-.6,.92) -- cycle;
+  \path[myo] (.35,1.75) circle[radius=#1];
+  \path[lvcav] (.35,1.75) circle[radius=#2];
+  \begin{scope}\clip (.35,1.75) circle[radius=#2];
+    \path[myo] ($(.35,1.75)+(215:#2)$) circle[radius={.36*#2}]; \path[myo] ($(.35,1.75)+(-25:#2)$) circle[radius={.36*#2}];\end{scope}
+  \draw[cicmaccent,line width=.6pt] (.35,1.75) circle[radius=#2];
+  \begin{scope}\clip (.35,1.75) circle[radius={(#1+#2)/2}];
+    \fill[echomyo] ($(.35,1.75)+(215:{#2+.05})$) circle[radius={.3*#2}]; \fill[echomyo] ($(.35,1.75)+(-25:{#2+.05})$) circle[radius={.3*#2}];\end{scope}}
+% --- Chest wall. Patient's left is on the right of the page
+\newcommand\echoChest{\echoHeart
+  \draw[cicmgrey,line width=.8pt] (-.62,6.55) .. controls (-.6,6.1) and (-.8,6.0) .. (-1.5,5.85) .. controls (-2.5,5.65) and (-2.85,5.2) .. (-2.9,4.4);
+  \draw[cicmgrey,line width=.8pt] (.62,6.55) .. controls (.6,6.1) and (.8,6.0) .. (1.5,5.85) .. controls (2.5,5.65) and (2.85,5.2) .. (2.9,4.4);
+  \draw[cicmgrey,line width=.8pt] (-2.2,4.2) .. controls (-2.35,3.2) and (-2.1,1.6) .. (-2.05,.3);
+  \draw[cicmgrey,line width=.8pt] (2.2,4.2) .. controls (2.35,3.2) and (2.1,1.6) .. (2.05,.3);
+  \foreach \s in {-1,1}{\begin{scope}[xscale=\s]
+    \draw[ribb] (.3,5.45) .. controls (.8,5.65) and (1.5,5.5) .. (2.2,5.75);
+    \foreach \a/\b/\c/\d in {4.62/4.55/5.05/1.65,4.17/4.0/4.55/1.9,3.74/3.5/4.05/2.02,3.35/3.0/3.5/2.08,3.02/2.5/2.95/2.08,2.75/2.0/2.4/2.03}{
+      \draw[rib] (.28,\a) .. controls (.7,\a-.02) and (1.0,\b) .. (1.35,\b+.08) .. controls (1.6,\b+.15) and (\d-.1,\c-.25) .. (\d,\c);}
+  \end{scope}}
+  \draw[rib] (-.28,5.12)..controls(-.8,5.15)and(-1.25,5.25)..(-1.35,5.5);\draw[rib] (.28,5.12)..controls(.8,5.15)and(1.25,5.25)..(1.35,5.5);
+  \path[draw=cicmgrey,fill=cicmpaper,line width=.6pt] (-.36,5.5) .. controls (-.1,5.38) and (.1,5.38) .. (.36,5.5) -- (.24,4.72) -- (.24,2.95) .. controls (.2,2.7) .. (0,2.3) .. controls (-.2,2.7) .. (-.24,2.95) -- (-.24,4.72) -- cycle;
+  \draw[cicmgrey,line width=.4pt] (-.24,4.7)--(.24,4.7);}
+\tikzset{rib/.style={cicmgrey!55,line width=3pt,line cap=round},ribb/.style={cicmgrey!75,line width=3pt,line cap=round}}
+\newcommand\echoHeart{%
+  \path[fill=cicmaccent!30,draw=cicmaccent,line width=.7pt] (-.55,4.2) .. controls (-.75,3.6) and (-.7,3.0) .. (-.35,2.8) .. controls (.2,2.55) and (.9,2.45) .. (1.35,2.62) .. controls (1.6,2.8) and (1.3,3.5) .. (.85,4.1) .. controls (.6,4.45) and (.1,4.5) .. (-.55,4.2) -- cycle;}
+% probe seen from the front: #1 position, #2 angle of the marker (0 = 3 o'clock)
+\newcommand\echoProbe[2]{\begin{scope}[shift={#1},rotate=#2]
+  \draw[->,cicmblue,line width=1.3pt](.36,0)--(1.0,0);
+  \path[fill=cicmblue,draw=white,line width=.5pt,rounded corners=1.1mm] (-.34,-.15) rectangle (.34,.15);
+  \fill[cicmochre] (.22,0) circle[radius=.07];\end{scope}}
+\newcommand\echoSector[2]{\draw[sector] (#1) -- ++(-128:#2) arc[start angle=-128,end angle=-52,radius=#2] -- cycle;}
+\newcommand\echoscale{1}
+% scan: #1 left x, #2 bottom y, #3 file, #4 width in cm, #5 height in cm, #6 labels in fractions of the picture
+\newcommand\echoScan[6]{\begin{scope}[shift={(#1,#2)}]\fill[black](0,0)rectangle(#4,#5);\begin{scope}\clip(0,0)rectangle(#4,#5);\node[inner sep=0]at({#4/2},{#5/2}){\includegraphics[height={\echoscale\dimexpr#5cm\relax}]{#3}};\end{scope}
+  \begin{scope}[x=#4cm,y=#5cm]#6\end{scope}\end{scope}}
+\newcommand\echoTitle[2]{\node[font=\small\bfseries,anchor=base] at (#1) {#2};}
+\newcommand\echoNote[2]{\node[font=\footnotesize,align=center,anchor=north] at (#1) {#2};}
+% basal short axis at the aortic valve
+\newcommand\echoBase{%
+  \path[myo] (.1,1.75) circle[radius=1.62]; \path[cav] (.1,1.75) circle[radius=1.5];
+  \draw[cicmaccent,line width=1.6pt] (-.42,1.55)--(-1.2,.98) (.55,1.42)--(1.2,.72);
+  \draw[valve] (-.42,2.0)--(-.72,2.35) (-1.22,2.42)--(-.92,2.42);
+  \draw[valve] (.58,2.02)--(.86,2.25) (1.3,2.62)--(1.05,2.42);
+  \path[fill=cicmaccent!18,draw=cicmaccent,line width=1pt] (.1,1.75) circle[radius=.58];
+  \foreach \a in {90,210,330}{\draw[valve](.1,1.75)--++(\a:.56);}}
+% short axis at the mitral valve
+\newcommand\echoFish{\path[myo] (.2,3.15) .. controls (-.6,3.6) and (-1.75,3.1) .. (-1.75,2.0) .. controls (-1.75,1.2) and (-1.2,.65) .. (-.55,.8) -- cycle;
+  \path[cav] (.1,3.03) .. controls (-.6,3.42) and (-1.62,2.95) .. (-1.62,2.0) .. controls (-1.6,1.35) and (-1.15,.85) .. (-.6,.92) -- cycle;
+  \path[myo] (.35,1.75) circle[radius=1.25]; \path[lvcav] (.35,1.75) circle[radius=.9];
+  \path[draw=cicmink,line width=1.4pt,fill=white] (-.35,1.6) .. controls (0,1.98) and (.7,1.98) .. (1.05,1.6) .. controls (.7,1.28) and (0,1.28) .. cycle;}
+\endinput

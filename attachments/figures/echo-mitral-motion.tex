@@ -1,0 +1,11 @@
+% Anterior mitral leaflet motion in early diastole. Scan: The POCUS Atlas, CC BY-NC 4.0
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{echo-shapes}
+\begin{document}
+\begin{tikzpicture}
+\begin{scope}[shift={(0,0)},scale=1]\echoPlax{open}\draw[cicmblue,dashed,line width=1pt](-1.95,1.55)--(.5,1.88);\node[ch,cicmblue]at(-1.2,1.35){midline};\end{scope}
+\begin{scope}[shift={(5.9,0)},scale=1]\echoPlax{poor}\draw[cicmblue,dashed,line width=1pt](-1.95,1.55)--(.5,1.88);\end{scope}
+\echoTitle{0,4.0}{Normal}\echoTitle{5.9,4.0}{Severely reduced}\echoNote{0,.5}{anterior leaflet crosses the midline}\echoNote{5.9,.5}{anterior leaflet does not open past it}\echoScan{-2.4}{-4.1}{echo-scan-plax-open.png}{4.8}{3.8}{\draw[cicmochre,dashed,line width=1pt](.22,.47)--(.66,.43);\node[sc]at(0.2,0.75){leaflet};\draw[->,white,line width=.7pt](.27,.71)--(.5,.56);}\echoScan{3.5}{-4.1}{echo-scan-epss-poor.png}{4.8}{3.8}{\draw[cicmochre,dashed,line width=1pt](.12,.43)--(.6,.41);\node[sc]at(0.3,0.9){leaflet};\draw[->,white,line width=.7pt](.33,.85)--(.46,.35);}
+\end{tikzpicture}
+\end{document}

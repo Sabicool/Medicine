@@ -1,0 +1,11 @@
+% Subxiphoid view. Scan: The POCUS Atlas, CC BY-NC 4.0
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{echo-shapes}
+\begin{document}
+\begin{tikzpicture}
+\begin{scope}[shift={(0,0)},scale=1]\clip(-2.15,1.25)rectangle(2.5,5.75);\echoChest \echoProbe{(0,1.95)}{0}\end{scope}
+\echoNote{0.1,1.1}{below the xiphoid, probe almost flat,\\marker toward the patient's left}\begin{scope}[shift={(5.0,1.2)},scale=0.88]\path[fill=cicmochre!35,draw=cicmochre,line width=.6pt](-1.95,4.0)..controls(-1.0,4.75)and(.8,4.85)..(1.75,4.3)..controls(1.5,3.6)and(.2,3.3)..(-1.75,2.95)--cycle;\begin{scope}[shift={(-2.0,1.55)},rotate=-72]\echoAfour{ed}\coordinate(sRV)at(-.75,2.4);\coordinate(sLV)at(.85,2.75);\coordinate(sRA)at(-.85,1.0);\coordinate(sLA)at(.85,1.0);\end{scope}\foreach \n in {RV,LV,RA,LA}{\node[ch]at(s\n){\n};}\node[ch]at(-.25,4.3){liver};\end{scope}
+\echoScan{7.45}{1.25}{echo-scan-sub.png}{5.6}{4.5}{\node[sc]at(0.47,0.9){liver};\node[sc]at(0.33,0.66){RA};\node[sc]at(0.6,0.76){RV};\node[sc]at(0.36,0.42){LA};\node[sc]at(0.66,0.52){LV};\node[sc]at(0.8,0.2){pericardium};\draw[->,white,line width=.7pt](.8,.25)--(.82,.44);}
+\end{tikzpicture}
+\end{document}

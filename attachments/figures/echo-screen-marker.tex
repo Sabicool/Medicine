@@ -1,0 +1,11 @@
+% Screen marker in cardiac and standard modes
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{echo-shapes}
+\begin{document}
+\begin{tikzpicture}
+\begin{scope}[shift={(0,0)},scale=1]\echoPlax{open}\node[ch]at(-.1,3.25){RV};\node[ch]at(-1.1,1.65){LV};\node[ch]at(1.45,1.55){LA};\node[ch,rotate=23]at(1.5,2.83){aorta};\echoSector{0,4.4}{4.6}\fill[cicmblue](0.55,4.25)circle[radius=.13];\end{scope}
+\echoTitle{0,4.85}{Cardiac mode}\echoNote{0,-.3}{marker on the right of the screen,\\LV on the left}\begin{scope}[shift={(6.6,0)},scale=1]\begin{scope}[xscale=-1]\echoPlax{open}\end{scope}\node[ch]at(1.1,1.65){LV};\node[ch]at(-1.45,1.55){LA};\node[ch]at(.1,3.25){RV};\echoSector{0,4.4}{4.6}\fill[cicmblue](-0.55,4.25)circle[radius=.13];\end{scope}
+\echoTitle{6.6,4.85}{Standard mode}\echoNote{6.6,-.3}{marker on the left of the screen,\\LV on the right}
+\end{tikzpicture}
+\end{document}

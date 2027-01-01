@@ -1,0 +1,13 @@
+% Parasternal short axis from base to papillary muscles. Scan: The POCUS Atlas, CC BY-NC 4.0
+\documentclass[11pt, border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{echo-shapes}
+\begin{document}
+\begin{tikzpicture}
+\begin{scope}[shift={(0,0)},scale=.86]\begin{scope}[yshift=0cm]\echoPlax{open}\end{scope}\foreach \x/\n/\a in {-1.05/3/-8,-.35/2/-10,.72/1/-20}{\draw[cicmblue,line width=1.2pt,rotate around={\a:(\x,2)}](\x,.35)--(\x,3.95)node[above,inner sep=1pt,font=\small\bfseries,cicmblue]{\n};}\end{scope}
+\echoNote{0,-.1}{1\enspace base: aortic valve\\2\enspace mitral valve\\3\enspace papillary muscles}\begin{scope}[shift={(4.4,0.75)},scale=0.87]\echoBase\node[ch]at(-1.0,1.75){RA};\node[ch]at(.0,2.85){RVOT};\node[ch]at(1.2,1.55){PA};\node[ch]at(0,.65){LA};\end{scope}
+\echoTitle{4.4,4.35}{1\enspace Aortic valve}\begin{scope}[shift={(8.0,0.75)},scale=0.87]\echoFish\node[ch]at(-1.15,2.25){RV};\end{scope}
+\echoTitle{8.0,4.35}{2\enspace Mitral valve}\begin{scope}[shift={(11.6,0.75)},scale=0.87]\echoPsax{1.25}{.85}\node[ch]at(-1.15,2.25){RV};\node[ch]at(.35,1.85){LV};\end{scope}
+\echoTitle{11.6,4.35}{3\enspace Papillary muscles}\echoScan{2.7}{-3.0}{echo-scan-psax-av.png}{3.4}{3.2}{\node[sc]at(0.3,0.42){RA};\node[sc]at(0.55,0.75){RVOT};\node[sc]at(0.6,0.3){LA};\node[sc]at(0.85,0.52){AV};\draw[->,white,line width=.7pt](.79,.52)--(.6,.52);}\echoScan{6.3}{-3.0}{echo-scan-psax-mv.png}{3.4}{3.2}{\node[sc]at(0.82,0.2){MV};\draw[->,white,line width=.7pt](.77,.24)--(.6,.36);}\echoScan{9.9}{-3.0}{echo-scan-psax-ed.png}{3.4}{3.2}{\node[sc]at(0.47,0.48){LV};}
+\end{tikzpicture}
+\end{document}
