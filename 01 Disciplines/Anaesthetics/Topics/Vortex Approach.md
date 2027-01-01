@@ -52,15 +52,17 @@ slides: true
 # Green Zone
 - Entered when alveolar oxygen delivery is confirmed by sustained ETCO₂; SpO₂ is a surrogate only when ETCO₂ can't be measured
 - Once there: optimise, strategise (keep the current airway, convert it, or replace it) and mobilise help
-- Options from the green zone include:
+- Strategies from the green zone include:
 	- Maintain the current airway and proceed using this airway or withdraw and wake the patient waiting for them to regain the ability to maintain their own airway[^1]
-	- Convert: An attempt can be made to convert the current airway to a more appropriate definitive airway (e.g. )
+	- Convert: An attempt can be made to convert the current airway to a more appropriate definitive airway (e.g. flexible bronchoscopic intubation through a supraglottic airway using an Aintree exchange catheter)
+	- Replace: Deliberately leave the green zone with the expectation that it can be restored by an alternative method (e.g. taking a supraglottic airway out and re-attempting intubation, this time perhaps with the [[Flexiscope-Assisted Rapid Sequence Intubation]] method)
 - Waking the patient is only an option from the green zone, not while in the funnel
 
 > [!card]- How is entry to the Vortex green zone confirmed?
 > Sustained ETCO₂ showing alveolar oxygen delivery; SpO₂ only as a surrogate when ETCO₂ can't be measured
 > %% anki: 1798543372839 %%
 
+![[Pasted image 20270101213929.png]]
 # Escalation
 - One lifeline failed: call for help and consider waking the patient
 - Two lifelines failed: brief the team and prepare for front of neck access
@@ -73,6 +75,10 @@ slides: true
 	- **GO** (three failed): extend the neck and start, while someone keeps trying to oxygenate from above
 - Go to READY early if single attempts at two different lifelines fail in a row
 - Can start at SET if the airway is predicted to be very difficult (double set-up)
+- Oxygen saturations are not considered because if:
+	- Oxygen saturations are high but all 3 lifelines have failed at a best effort, eventual desaturation is highly likely; high oxygen saturations is advantageous in this context as it provides time to perform this procedure
+	- Oxygen saturations are low but not all 3 lifelines have been attempted as a best effort; they should be attempted first because they are more likely to be successful than resorting to a unfamiliar and more traumatic technique
+- Oxygen saturations are a relevant consideration when determining how many attempts are reasonable before declaring a best effort at a particular lifeline
 
 > [!card]- What triggers front of neck access in a failed airway?
 > Failed best efforts at all three lifelines (facemask, SGA, ETT) without confirmed oxygen delivery, whatever the SpO₂; declare "CICO" aloud
@@ -84,7 +90,7 @@ slides: true
 
 # Front of Neck Access
 - The Vortex now calls this "Neck Rescue"
-- Scalpel–finger–bougie–tube through the cricothyroid membrane [as taught at the Alfred, Melbourne]:
+- Scalpel-finger-bougie-tube through the cricothyroid membrane (as taught at the Alfred, Melbourne):
 	1. Extend the neck, hold the larynx with the non-dominant hand and find the membrane with that index finger
 	2. Vertical midline skin incision, longer if unsure: 8 cm starting 3 cm above the suprasternal notch reliably includes the membrane in adults
 	3. Feel again inside the incision, since bleeding hides the view, then cut horizontally through the membrane
