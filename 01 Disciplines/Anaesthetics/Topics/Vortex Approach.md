@@ -3,7 +3,7 @@ Rotations:
   - "[[Intensive Care Unit]]"
   - "[[Anaesthetics]]"
   - "[[Emergency Medicine]]"
-date: 2026-12-31
+date: 2027-01-01
 anki-deck: ICU Clinical
 slides: true
 ---
@@ -52,6 +52,9 @@ slides: true
 # Green Zone
 - Entered when alveolar oxygen delivery is confirmed by sustained ETCO₂; SpO₂ is a surrogate only when ETCO₂ can't be measured
 - Once there: optimise, strategise (keep the current airway, convert it, or replace it) and mobilise help
+- Options from the green zone include:
+	- Maintain the current airway and proceed using this airway or withdraw and wake the patient waiting for them to regain the ability to maintain their own airway[^1]
+	- Convert: An attempt can be made to convert the current airway to a more appropriate definitive airway (e.g. )
 - Waking the patient is only an option from the green zone, not while in the funnel
 
 > [!card]- How is entry to the Vortex green zone confirmed?
@@ -131,3 +134,5 @@ slides: true
 - [Driver BE et al. Bougie vs ETT and stylet on first-attempt success among patients with difficult airways (BEAM). JAMA 2018](https://doi.org/10.1001/jama.2018.6496) Accessed 05/12/2026 Found via Heidi Evidence
 - [Driver BE et al. Bougie vs ETT with stylet among critically ill patients (BOUGIE). JAMA 2021](https://doi.org/10.1001/jama.2021.22002) Accessed 05/12/2026
 - [Prekker ME et al. Video versus Direct Laryngoscopy for Tracheal Intubation of Critically Ill Adults (DEVICE). NEJM 2023](https://doi.org/10.1056/NEJMoa2301601) Accessed 05/12/2026 Found via Heidi Evidence
+
+[^1]: Unfortunately outside of the context of the elective procedures of anaesthetists, intubation in the context of critical illness does not provide this luxury
