@@ -1,9 +1,11 @@
 ---
-date: 2026-12-28
+date: 2027-01-01
 Rotations:
   - "[[Emergency Medicine]]"
   - "[[Intensive Care Unit]]"
 ---
+![[Pasted image 20270101121233.png|Fluid responsiveness and tolerance. Nick Mark, ICU One Pager, CC BY-SA 3.0.]]
+
 - Most healthy individuals and stable hospitalized patients have native preload reserve and will show positive fluid responsiveness on a PLR or dynamic test
 - Being "responsive" does not automatically mean a patient _needs_ volume
 - **The Unified Framework**:
@@ -41,11 +43,14 @@ Rotations:
 - An A-line predominant lung US pattern suggests fluid tolerance (see [[Lung POCUS]])
 # Measures
 - There exists dynamic and static measures
-	- Dynamic measures rely on the respiratory cycle and how it effects changes with cardiac preload but generally require mechanical ventilation
+	- Dynamic measures rely on the respiratory cycle and how it affects cardiac preload but generally require mechanical ventilation
 		- Increasing intrathoracic pressure with positive pressure (mechanical ventilation) → ↓ venous return → ↑ RV afterload → ↓ LV filling
 	- Static measures do not require this
 - Generally dynamic predictors are better than static predictors (e.g. CVP, PCWP, RAP/LVEDP)
 - Some measures can predict fluid responsiveness in isolation but some need to be combined with a challenge; with the level of evidence varying for each combination (see ICU one pager in sources)
+
+![[fluid-test-choice.svg|Choosing a test of fluid responsiveness. The swing tests also need normal abdominal pressure and no RV dysfunction.]] ^fig-fluid-test-choice
+
 ## Pulse Pressure Variation
 - Swing of the A-line
 - Requirements
@@ -74,7 +79,7 @@ Rotations:
 
 
 ## Pulse Contour Cardiac Output
-- Computer does uses some proprietary formulas to analyse the waveform of the arterial line to estimate stroke volume variation or cardiac output (e.g. FloTrac, LiDCO, PiCCO)
+- Computer uses some proprietary formulas to analyse the waveform of the arterial line to estimate stroke volume variation or cardiac output (e.g. FloTrac, LiDCO, PiCCO)
 - **Stroke volume variation (SVV)** is the swing in stroke volume with each ventilator breath. It works the same way as PPV
 	- SVV > 13% suggests the patient is fluid responsive, although the threshold varies by device
 	- Needs the same conditions as PPV, so it's unreliable with spontaneous breaths, arrhythmias or an open chest
@@ -92,7 +97,7 @@ Rotations:
 	- Variation in injectate temperature
 	- Shunt
 	- Very low cardiac output
-	- Vavlulopathy
+	- Valvulopathy
 ## IVC Size & Distensibility Index
 - Positive intrathoracic pressure during inhalation (mechanical ventilation) causes IVC to become larger and on releasing, IVC returns to normal size
 - [LITFL](https://litfl.com/the-dark-art-of-ivc-ultrasound/) seems to suggest that this is not a great measure despite how commonly it may be used
@@ -103,8 +108,11 @@ Rotations:
 	- Synchronous with the ventilator
 	- Receiving 8mL/kg of tidal volume
 	- PEEP of 5-10 cm of $\ce{H2O}$
-- Use a curvilinear or phased arraw probe placed in the subxiphopid area measuring the IVC in long-axis view
+- Use a curvilinear or phased array probe placed in the subxiphoid area measuring the IVC in long-axis view
 - Use M-mode to track the size of the IVC over time at ~2cm caudal to the RA-IVC junction
+
+![[fluid-ivc.svg|IVC in the long axis, with the M-mode line about 2 cm from the right atrium. Scans by Lee and Chin, World J Crit Care Med 2026 (long axis) and Fu et al., BMJ Open 2025 (M-mode), CC BY-NC 4.0, cropped with labels added.]] ^fig-fluid-ivc
+
 - In spontaneously breathing patients using the collapsibility index
 	- Measured in the subxiphoid view 
 	- Collapsibility > 50% suggests fluid responsiveness
@@ -114,18 +122,16 @@ Rotations:
 $$
 \text{IVC collapsibility}=\frac{\text{IVC}_{\text{max}}-\text{IVC}_{\text{min}}}{\text{IVC}_{\text{max}}}\times 100\%
 $$
-- In mechanically ventilating patients use the distensibility index
+- In mechanically ventilated patients use the distensibility index
 	- Distensibility >18% predicts fluid responsiveness
 $$
 \text{IVC distensibility}=\frac{\text{IVC}_{\text{max}}-\text{IVC}_{\text{min}}}{\text{IVC}_{\text{min}}}\times 100\%
 $$
 
-![[Pasted image 20260612223237.png]]
 ## Sub-Aortic Peak Velocity
-- Obtain a apical 5 chamber view (4-chamber view tilted anteriorly to see the LVOT)
+- Obtain an apical 5 chamber view (4-chamber view tilted anteriorly to see the LVOT)
 
-![[apical+5+normal.gif]]
-
+![[apical+5+normal.gif|Normal apical five chamber view. The POCUS Atlas, CC BY-NC 4.0.]]
 
 - Requirements
 	- Sinus rhythm
@@ -135,11 +141,12 @@ $$
 	- Receiving 8mL/kg of tidal volume
 	- PEEP of 5-10 cm of $\ce{H2O}$
 - Place a pulse wave doppler in the LVOT
-![[Pasted image 20260612223630.png]]
+
+![[fluid-lvot-doppler.svg|Sample gate in the LVOT in the apical five chamber view. Scan from The POCUS Atlas, CC BY-NC 4.0, cropped with labels and an approximate Doppler line added.]] ^fig-fluid-lvot-doppler
 
 - Review peak velocity difference between highest and minimum
 
-![[Pasted image 20260612223720.png]]
+![[fluid-peak-velocity.svg|Peak velocity in the LVOT over a ventilator breath. Scan by Camargo et al., Physiological Reports 2026, CC BY 4.0, cropped.]] ^fig-fluid-peak-velocity
 
 $$
 \frac{\text{Maximum}-\text{Minimum}}{\text{Average}}>12 \%
@@ -151,43 +158,44 @@ $$
 	- The Left Ventricular Outflow Tract (LVOT) is modeled as a geometric cylinder
 	- The volume of blood propelled through this cylinder during a single systole represents one Stroke Volume (SV)
 		- To determine the volume of this cylinder, the clinician must solve for two metrics: the **width** (diameter) of the cylinder and the **height** (stroke distance) of the blood column
+
+![[fluid-lvot-vti.svg|Stroke volume from the LVOT diameter and VTI. Scans by Hannah Kopinski, Lindsay Davis and Matthew Riscinti, The POCUS Atlas, CC BY-NC 4.0 (diameter) and Çermikli et al., Life 2026, CC BY 4.0 (VTI), cropped with labels and an approximate diameter added.]] ^fig-fluid-lvot-vti
+
 1. Measure cylinder width (LVOT diameter)
 	- Freeze the ultrasound frame precisely at **mid-systole** when the aortic valve leaflets are completely open
-	- ![[Pasted image 20260612234119.png|645]]
 	- Zoom in specifically on the LVOT area to optimise spatial resolution
 	- Carefully measure the diameter of the LVOT from the white inner edge to the opposite white inner edge (inner-to-inner border), parallel to the aortic valve plane
-2. Measure cylinder height (stroke distance via VIT)
+2. Measure cylinder height (stroke distance via VTI)
 	- Obtain an apical 5 chamber view 
-	- Activate **Pulse Wave (PW) Doppler** and position the sample gate within the LVOT, just proximal to the aortic valve annulus
-		![[Pasted image 20260612234244.png]]
+	- Activate **Pulse Wave (PW) Doppler** and position the sample gate within the LVOT, just proximal to the aortic valve annulus ([[#^fig-fluid-lvot-doppler|Figure]])
 	- Obtain a clean spectral Doppler tracing
 		- This will display a series of inverted, envelope-like waveforms reflecting blood flowing away from the probe
-	- Caliper-trace the perimeter of these waveforms across a few cardiac cycles (not some machines can do auto VTI tracing and calculate the LVOT VTI for you); normal VTI measurement is 18-22 cm
+	- Caliper-trace the perimeter of these waveforms across a few cardiac cycles (note some machines can do auto VTI tracing and calculate the LVOT VTI for you); normal VTI measurement is 18-22 cm
 		- LVOT VTI < 18cm suggests reduced cardiac output shock (e.g. cardiogenic, obstructive, hypovolaemic)
 		- LVOT VTI ≥18cm suggests normal or increased cardiac output (e.g. early distributive or septic shock)
-		![[Pasted image 20260612234330.png]]
 	- The ultrasound machine automatically integrates the velocity over time to calculate the **Velocity Time Integral (VTI)**, which is displayed in centimetres
 		- This represents the total distance the red blood cells travel in one beat (cylinder height)
 3. Calculation and dynamic application
 	- Deriving stroke volume using the formula $\text{Stroke Volume}=\pi \times\left( \frac{\text{LVOT Diameter}}{2} \right)^2\times \text{LVOT VTI}$ 
 	- Assessing fluid responsiveness:
 		- Calculate the baseline SV and re-evaluate it during a dynamic manoeuvre like a passive leg raise or a mini fluid challenge
-		- A **≥ 12% increase in Stroke Volume** indicates a positive response, demonstrating that the patient has preload reserve and will tolerate/benefit from fluid resuscitation
+		- A **≥ 12% increase in Stroke Volume** indicates a positive response, demonstrating that the patient has preload reserve and is likely to respond to fluid
 		- If the increase is **< 12%**, the patient is on the flat portion of the Frank-Starling curve; withhold fluids and look toward vasopressors or inotropes instead
 ## Carotid VTI
 - Can use a linear probe
 - Find the common carotid artery in short axis view
 - Switch to the long axis view with the widening proximal to the common carotid bifurcation (carotid bulb) in view
 - Find a picture at systole (when the artery is at its widest diameter); freeze the view and scroll through the images
-- Measure the width of the carotid artery within 1cm proximal tot he carotid bulb
-![[Pasted image 20260613155441.png]]
+- Measure the width of the carotid artery within 1cm proximal to the carotid bulb
 - Where there is significant plaque, you can use colour doppler to tell the boundaries of the lumen
-	![[Pasted image 20260613164254.png]]
+
+![[carotid-diameter.svg|Carotid diameter, measured just proximal to the bulb. Scans by Abdelmageed et al., Frontiers in Neurology 2026 (left) and Nan et al., Frontiers in Endocrinology 2026 (right), CC BY 4.0, cropped with labels added.]] ^fig-carotid-diameter
+
 - Place the gate of the pulse wave doppler at the centre of the carotid artery
 - Adjust the correction angle so that it is parallel to the carotid artery, but the angle between the steering angle and the correction angle should be <60°
 	- If >60° should adjust the steering angle so the angle is <60°
-![[Pasted image 20260613163457.png]]
-![[Pasted image 20260613163945.png]]
+
+![[carotid-angle.svg|Doppler angle in the carotid artery. Scan by Srivastava et al., Journal of Clinical Medicine 2025, CC BY 4.0, cropped with labels added.]] ^fig-carotid-angle
 
 - Activate pulse wave doppler and determine VTI
 - Calculate carotid blood flow with the formula:
@@ -198,16 +206,17 @@ $$
 ## Carotid Flow Time
 - Obtain pulse wave doppler of the carotid artery (as above in carotid VTI)
 - Find the start of systole, start of the dicrotic notch and where the cycle ends
-![[Pasted image 20260613164756.png]]
-![[Pasted image 20260613164815.png]]
-![[Pasted image 20260613164824.png]]
+
+![[carotid-flow-time.svg|Systole time and cycle time on the carotid Doppler trace. Scans by Ma et al., Critical Ultrasound Journal 2017, CC BY 4.0, cropped.]] ^fig-carotid-flow-time
 
 - Calculate carotid flow time with the formula:
 $$
 \text{Carotid Flow Time}=\frac{\text{Systole Time}}{\sqrt{ \text{Cycle Time} }}
 $$
 ## Respiration Variation in Carotid Peak Systolic Velocity
-![[Pasted image 20260613165653.png]]
+
+![[Pasted image 20260613165653.png|Variation in carotid peak systolic velocity, 14% in this example. Ibarra-Estrada et al., Critical Ultrasound Journal 2015, CC BY 4.0, cropped.]]
+
 - Will need to change the sweep speed to capture more cycles with respiration and scale so that it is easier to measure the peak velocity
 - Given by equation:
 $$
@@ -215,7 +224,8 @@ $$
 $$
 - A cut-off of 14% is used to predict fluid responsiveness
 ## Change in CVP
-![[Pasted image 20260819190716.png|549]]
+
+![[cvp-fluid-challenge.svg|The same bolus raises CVP a little on the flat part of the curve and a lot on the steep part.]] ^fig-cvp-fluid-challenge
 
 - Measure the change in CVP before and 5 minutes after a bolus of fluid, a change of
 	- 0-3 mmHg suggests preload is low (i.e. underfilled, high compliance)
@@ -233,6 +243,9 @@ $$
 	- This transfers ~300 mL of venous blood from the lower limbs into the central circulation — an autologous, reversible fluid challenge
 	- Assess CO or a surrogate at baseline and at **60–90 seconds** after position change (effect is transient)
 	- Return patient to original position — the effect is fully reversible
+
+![[passive-leg-raise.svg|Passive leg raise, starting semi-recumbent so blood from the torso contributes as well as the legs]] ^fig-passive-leg-raise
+
 - Positive: ≥10% increase in cardiac output (e.g. measured with LVOT VTI, carotid VTI etc.)
 - Limitations
 	- Cannot be performed if: raised intracranial pressure, unstable pelvic/femoral fractures, intra-abdominal hypertension (may not transfer adequate volume)
@@ -269,3 +282,4 @@ $$
 - [Fluid Responsiveness - Crit IQ](https://www.youtube.com/watch?v=hPobftCnOBA&t=18s)
 - [Fluid resuscitation and assessment of fluid responsiveness](https://derangedphysiology.com/main/required-reading/intensive-care-procedures/Chapter-2411/fluid-resuscitation-and-assessment-fluid-responsiveness)
 - Singh, A., Srinivasan, S. (2024). Understanding Heart-Lung Interactions: Concepts of Fluid Responsiveness. In: Malbrain, M.L., Wong, A., Nasa, P., Ghosh, S. (eds) Rational Use of Intravenous Fluids in Critically Ill Patients. Springer, Cham. https://doi.org/10.1007/978-3-031-42205-8_5
+- [Fluid Responsiveness - could this hemodynamically unstable patient respond to IV fluids? — ICU One Pager](https://onepagericu.com/fluid-responsiveness)

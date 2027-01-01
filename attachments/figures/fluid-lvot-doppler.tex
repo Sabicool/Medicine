@@ -1,0 +1,18 @@
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}\usepackage{echo-shapes}
+\begin{document}\begin{tikzpicture}
+\begin{scope}[shift={(3.4,0)}]\draw[sector](.45,5.55)--++(-122:6.3)arc[start angle=-122,end angle=-58,radius=6.3]--cycle;
+\path[myo](-2.0,2.1)..controls(-2.0,3.2)and(-1.1,4.3)..(-.1,4.75)..controls(.4,5.0)and(1.0,4.95)..(1.4,4.5)..controls(2.05,3.8)and(2.35,2.9)..(2.2,2.0)..controls(2.4,1.3)and(2.2,.5)..(1.7,.3)..controls(1.3,.1)and(.7,.05)..(.22,.25)..controls(-.3,.0)and(-1.2,.05)..(-1.6,.35)..controls(-2.1,.7)and(-2.2,1.5)..(-2.0,2.1)--cycle;
+\path[cav](-1.82,2.08)..controls(-1.8,2.9)and(-1.15,3.75)..(-.45,4.2)..controls(-.25,4.1)and(-.3,3.0)..(-.42,2.08)--cycle;
+\path[cav](-1.82,1.94)..controls(-2.0,1.3)and(-1.85,.65)..(-1.45,.45)..controls(-.9,.22)and(-.2,.25)..(.08,.45)..controls(.16,.6)..(.1,.8)..controls(-.25,.85)and(-.5,1.1)..(-.5,1.94)--cycle;
+\path[cav](.95,1.82)..controls(.95,1.2)and(.75,.88)..(.34,.8)..controls(.28,.6)..(.36,.45)..controls(.7,.25)and(1.5,.3)..(1.85,.75)..controls(2.1,1.2)and(2.1,1.5)..(2.0,1.82)--cycle;
+\path[fill=cicmaccent!16,draw=cicmaccent,line width=.6pt](-.12,1.72)..controls(-.36,1.5)and(-.3,1.05)..(.24,1.0)..controls(.82,1.05)and(.88,1.5)..(.64,1.72);
+\path[fill=echolv](-.12,1.7)..controls(-.14,2.0)and(-.1,2.3)..(-.02,2.6)..controls(.08,3.3)and(.0,4.0)..(.4,4.5)..controls(.65,4.7)and(.95,4.6)..(1.2,4.2)..controls(1.75,3.5)and(2.0,2.7)..(1.98,1.95)--(.85,1.95)--(.64,1.7)--cycle;
+\draw[cicmaccent,line width=.6pt](-.12,1.72)..controls(-.14,2.0)and(-.1,2.3)..(-.02,2.6)..controls(.08,3.3)and(.0,4.0)..(.4,4.5)..controls(.65,4.7)and(.95,4.6)..(1.2,4.2)..controls(1.75,3.5)and(2.0,2.7)..(1.98,1.95);
+\draw[cicmaccent,line width=.6pt](.64,1.72)--(.85,1.92);
+\draw[valve](-.1,1.7)..controls(-.1,1.5)..(-.02,1.25);\draw[valve](.62,1.7)..controls(.62,1.5)..(.54,1.25);
+\draw[valve](.82,1.9)..controls(1.1,1.95)and(1.3,1.95)..(1.42,1.84);\draw[valve](1.98,1.9)..controls(1.75,1.97)and(1.55,1.95)..(1.42,1.84);
+\draw[valve](-1.82,2.02)..controls(-1.5,2.08)and(-1.25,2.05)..(-1.12,1.95);\draw[valve](-.46,2.02)..controls(-.75,2.08)and(-1.0,2.05)..(-1.12,1.95);
+\draw[cicmochre,line width=1.2pt](.45,5.55)--(.17,-.55);\draw[cicmochre,line width=1.8pt](.12,2.14)--(.5,2.12)(.11,1.98)--(.49,1.96);\node[ch]at(-1.0,2.75){RV};\node[ch]at(1.15,3.2){LV};\node[ch]at(-1.1,1.0){RA};\node[ch]at(1.45,.72){LA};\node[ch,anchor=west]at(3.55,4.6){Doppler line};\draw[->,thin,shorten >=2pt](3.5,4.6)--(.43,5.0);\node[ch,anchor=west]at(3.55,2.75){sample gate in the LVOT};\draw[->,thin,shorten >=2pt](3.5,2.75)--(.52,2.1);\node[ch,anchor=west]at(3.55,1.85){aortic valve};\draw[->,thin,shorten >=2pt](3.5,1.85)--(.64,1.55);\node[ch,anchor=west]at(3.55,1.0){aortic root};\draw[->,thin,shorten >=2pt](3.5,1.0)--(.5,1.17);\end{scope}\begin{scope}[shift={(10.3,-0.2)}]\node[inner sep=0,anchor=south west]at(0,0){\includegraphics[width=5.2cm,height=5.45cm]{fluid-scan-a5.png}};\begin{scope}[x=5.2cm,y=5.45cm]\draw[cicmochre,line width=1.2pt](.552,1)--(.473,0);\draw[cicmochre,line width=1.8pt](.47,.445)--(.55,.455)(.465,.415)--(.545,.425);\node[sc]at(0.22,0.55){RV};\node[sc]at(0.72,0.62){LV};\node[sc]at(0.32,0.28){RA};\node[sc]at(0.73,0.33){LA};\end{scope}\end{scope}
+
+\end{tikzpicture}\end{document}

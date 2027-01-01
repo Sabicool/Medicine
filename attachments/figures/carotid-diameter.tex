@@ -1,0 +1,7 @@
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}\usepackage{echo-shapes}
+\begin{document}\begin{tikzpicture}
+\begin{scope}[shift={(0,.6)}]\begin{scope}\clip(.03,0)rectangle(5.97,3.2);\path[fill=cicmaccent!16,draw=cicmaccent,line width=1.4pt](0,1.9)..controls(1.5,1.9)and(2.0,1.9)..(2.6,2.05)..controls(3.2,2.3)and(3.8,2.35)..(4.3,2.2)..controls(4.8,2.25)..(6,2.65)--(6,2.1)..controls(5.3,1.85)and(4.9,1.75)..(4.75,1.6)..controls(4.9,1.45)and(5.3,1.4)..(6,1.35)--(6,.65)..controls(5,.7)and(4.4,.7)..(3.9,.6)..controls(3.2,.5)and(2.9,.7)..(2.5,.85)..controls(1.9,.95)..(0,.95)--cycle;\end{scope}\node[ch]at(1.05,1.42){common carotid};\node[ch]at(3.6,1.42){bulb};\node[ch]at(5.45,2.12){};\node[ch,anchor=west]at(6.05,2.35){external carotid};\node[ch,anchor=west]at(6.05,1.0){internal carotid};\draw[cicmochre,line width=1.6pt,|-|](2.1,.98)--(2.1,1.88);\draw[measure](2.1,.35)--(2.8,.35);\node[ch,cicmblue]at(2.45,.05){within 1 cm};\node[ch,cicmochre]at(2.1,2.35){diameter};\end{scope}\begin{scope}[shift={(-0.6,-3.6)}]\node[inner sep=0,anchor=south west]at(0,0){\includegraphics[width=6.05cm,height=3.0cm]{fluid-scan-bulb.png}};\begin{scope}[x=6.05cm,y=3.0cm]\node[sc]at(0.3,0.68){common carotid};\node[sc]at(0.66,0.5){bulb};\end{scope}\end{scope}
+\begin{scope}[shift={(5.8,-3.6)}]\node[inner sep=0,anchor=south west]at(0,0){\includegraphics[width=3.73cm,height=3.0cm]{fluid-scan-colour.png}};\begin{scope}[x=3.73cm,y=3.0cm]\end{scope}\end{scope}
+\node[font=\footnotesize]at(7.65,-3.9){colour shows the lumen edge};
+\end{tikzpicture}\end{document}

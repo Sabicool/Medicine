@@ -1,0 +1,13 @@
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}
+\begin{document}\begin{tikzpicture}
+\node[font=\small\bfseries]at(0,3.3){1\enspace Semi-recumbent};\begin{scope}[shift={(0,0)}]
+\draw[cicmgrey!55,line width=5pt,line cap=round](0,-.34)--++({180-45}:2.75);\draw[cicmgrey!55,line width=5pt,line cap=round](0,-.34)--++(0:2.75);
+\draw[cicmaccent!38,line width=13pt,line cap=round](0,.05)--++({180-45}:1.55);\draw[cicmblue!50,line width=9pt,line cap=round](0,.02)--++(0:2.5);
+\fill[cicmaccent!38]({180-45}:2.25)++(0,.08)circle[radius=.3];
+\end{scope}\draw[thin,dashed](-2.6,-.34)--(0,-.34);\draw[cicmochre,line width=1pt](-1.5,-.34)arc[start angle=180,end angle=135,radius=1.5];\node[font=\footnotesize,cicmochre]at(-1.95,.25){45\textdegree};\node[font=\footnotesize,align=center]at(0,-1.1){measure cardiac output};\draw[->,line width=1.2pt](2.9,.6)--node[above,font=\footnotesize,align=center]{tilt the\\bed}(3.9,.6);\node[font=\small\bfseries]at(6.9,3.3){2\enspace Torso flat, legs up};\begin{scope}[shift={(6.9,0)}]
+\draw[cicmgrey!55,line width=5pt,line cap=round](0,-.34)--++({180-0}:2.75);\draw[cicmgrey!55,line width=5pt,line cap=round](0,-.34)--++(45:2.75);
+\draw[cicmaccent!38,line width=13pt,line cap=round](0,.05)--++({180-0}:1.55);\draw[cicmblue!50,line width=9pt,line cap=round](0,.02)--++(45:2.5);
+\fill[cicmaccent!38]({180-0}:2.25)++(0,.08)circle[radius=.3];
+\end{scope}\draw[thin,dashed](6.9,-.34)--(9.5,-.34);\draw[cicmochre,line width=1pt](8.4,-.34)arc[start angle=0,end angle=45,radius=1.5];\node[font=\footnotesize,cicmochre]at(8.85,.25){45\textdegree};\draw[->,cicmblue,line width=1.3pt](7.8,1.75)..controls(7.2,1.0)and(6.6,.75)..(5.7,.65);\node[font=\footnotesize,cicmblue,align=center]at(6.2,1.65){about 300 mL of\\venous blood};\node[font=\footnotesize,align=center]at(6.9,-1.1){measure again at 60 to 90 seconds};\node[draw=cicmsage,fill=cicmsage!15,rounded corners=.8mm,font=\footnotesize,align=center,inner sep=2mm]at(11.3,.6){Rise of $\geq$ 10\%\\= fluid responsive};
+\end{tikzpicture}\end{document}

@@ -1,0 +1,14 @@
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}\usepackage{echo-shapes}
+\begin{document}\begin{tikzpicture}
+\begin{axis}[cicm,width=105mm,height=70mm,xmin=0,xmax=10,ymin=0,ymax=10,xtick=\empty,ytick=\empty,xlabel={End diastolic volume},ylabel={End diastolic pressure (CVP)},clip=false,xlabel style={yshift=-4mm}]
+\addplot[cicmaccent,line width=1.3pt,domain=.5:9.15]{1+.018*(exp(.66*x)-1)};
+\addplot[cicmblue,line width=1.2pt,dashed,domain=.5:7.55]{2+.018*(exp(.8*x)-1)};
+\node[ch,cicmblue,anchor=east]at(axis cs:7.1,8.9){stiffer ventricle};
+\foreach \a/\b in{2/3.6,7.2/8.8}{\edef\t{\noexpand\draw[thin,dashed,cicmgrey](axis cs:\a,0)--(axis cs:\a,{1+.018*(exp(.66*\a)-1)})(axis cs:\b,0)--(axis cs:\b,{1+.018*(exp(.66*\b)-1)});\noexpand\draw[->,cicmochre,line width=1.4pt](axis cs:\a,.45)--(axis cs:\b,.45);}\t}
+\node[ch,cicmochre]at(axis cs:2.8,-.45){bolus};\node[ch,cicmochre]at(axis cs:8,-.45){same bolus};
+\draw[thin,dashed,cicmgrey](axis cs:7.2,3.07)--(axis cs:9.7,3.07)(axis cs:8.8,6.98)--(axis cs:9.7,6.98);
+\draw[cicmink,line width=1pt,|-|](axis cs:9.6,3.07)--(axis cs:9.6,6.98);\node[ch,anchor=west]at(axis cs:9.75,5){large CVP rise};
+\node[ch]at(axis cs:2.8,1.58){small CVP rise};
+\end{axis}
+\end{tikzpicture}\end{document}
