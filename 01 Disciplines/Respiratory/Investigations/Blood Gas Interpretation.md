@@ -8,15 +8,26 @@ aliases:
   - ABG Interpretation
 tags:
   - notes
+slides: true
 ---
-![Blood Gas Interpretation Acid Base LITFL Rogers 2024](https://litfl.com/wp-content/uploads/2019/01/Blood-Gas-Interpretation-Acid-Base-LITFL-Rogers-2024-1024x709.png)
-![[Pasted image 20251125193546.png]]
+![Acid-base summary. Rogers 2024, LITFL, CC BY-NC-SA 4.0](https://litfl.com/wp-content/uploads/2019/01/Blood-Gas-Interpretation-Acid-Base-LITFL-Rogers-2024-1024x709.png)
+
+![[abg-nomogram.svg|Acid-base nomogram. The red lines mark the normal limits.]] ^fig-abg-nomogram
+
 # Useful information
 - With respiratory problems, $p\ce{CO2}$ and pH change in different directions
 - With metabolic problems, $p\ce{CO2}$ and pH change in the same direction
 # Approach[^3]
-![[Pasted image 20260316142617.png]]
-![[Pasted image 20260709150515.png]]
+![[abg-summary.svg|Summary of the approach to a blood gas]] ^fig-abg-summary
+
+**Primary disorders and how long compensation takes**
+
+| Disorder | pH | Primary change | Compensation | Complete within |
+| --- | --- | --- | --- | --- |
+| Metabolic acidosis | <7.35 | $\ce{HCO3-}$ <22 mmol/L | $P_\text{a}\ce{CO2}$ falls | 12 to 24 hours |
+| Metabolic alkalosis | >7.45 | $\ce{HCO3-}$ >26 mmol/L | $P_\text{a}\ce{CO2}$ rises, limited by oxygenation | 24 to 36 hours |
+| Respiratory acidosis | <7.35 | $P_\text{a}\ce{CO2}$ >45 mmHg | $\ce{HCO3-}$ rises | 2 to 5 days |
+| Respiratory alkalosis | >7.45 | $P_\text{a}\ce{CO2}$ <35 mmHg | $\ce{HCO3-}$ falls | 2 to 5 days |
 
 > [!calculator|blood-gas] Blood gas
 > Works through oxygenation, pH, the primary disorder, compensation, anion gap and delta ratio in the order below. Interactive on the website.
@@ -38,7 +49,7 @@ tags:
 			$$
 			\text{Normal A-a gradient}\approx\frac{\text{Age}}{4}+4+50\times\left(F_\text{I}\ce{O2}-0.21\right)
 			$$
-		5. Compare the A-a gradient (<10 mmHg normal)
+		5. Compare the A-a gradient with the adjusted normal
 			- If normal, either due to hypoventilation (observe $P_\text{a}\ce{CO2}$) or low atmospheric pressure
 			- If elevated, observe for correction of $\ce{O2}$ sats with 100% $F_\text{I}\ce{O2}$
 				- If corrects, suggestive of V/Q mismatch and/or diffusion impairment
@@ -48,7 +59,7 @@ tags:
 		- 300-200 ⇒ mild ARDS with 27% mortality
 		- 200-100 ⇒ moderate ARDS with 32% mortality
 		- <100 ⇒ severe ARDS with 45% mortality
-		- Note that it can be corrected for PEEP with the following formula: $P_\ce{a}\ce{O2}/\left(F_\text{I}\ce{O2}\times\text{PEEP}\right)$
+		- Note that it can be corrected for PEEP with the following formula: $\left(P_\ce{a}\ce{O2}\times10\right)/\left(F_\text{I}\ce{O2}\times\text{PEEP}\right)$
 		- Note only use $P_\ce{a}\ce{O2}/F_\text{I}\ce{O2}$ when $P_\text{a}\ce{CO2}$ is normal and a shunt is not expected
 	- Check for dyshaemoglobinaemia from the co-oximetry
 2. Determine pH status (7.35-7.45)
@@ -68,20 +79,20 @@ tags:
 			- If pH <7.35: primary metabolic acidosis
 			- If pH >7.45: metabolic compensation for respiratory alkalosis
 		- $\ce{HCO3-}$ >26 ⇒ alkalotic change
-			- If pH >7.45: primary metabolic alkalaosis
+			- If pH >7.45: primary metabolic alkalosis
 			- If pH <7.35: metabolic compensation for respiratory acidosis
 	- If both $P_\text{a}\ce{CO2}$ and $\ce{HCO3}$ are causing the same disturbance (i.e. both acidotic or alkalotic changes) there is co-existing primary respiratory and metabolic disorders
 		- There is limited utility in calculating expected compensation
 4. Is the compensation adequate
 	- If the pH is normal, there is another primary acid/base disorder as compensation will _never_ bring the pH back to adequacy (e.g. if there is respiratory acidosis and the pH is normal, there must also be a primary metabolic alkalosis)
-	- Metabolic compensation takes 12 hours - 5 days to take peak effect (generally $\pm5$ for metabolic compensation formulas)
+	- In metabolic disorders, compensation is respiratory and takes 12 - 36 hours to take full effect (generally $\pm5$ for these formulas)
 		- Metabolic acidosis: $P_\text{a}\ce{CO2}=1.5\times\ce{HCO3}+8\pm2$ (Winter’s formula) or $P\rm{a}\ce{CO2}=\ce{HCO3}+15$
 		- Metabolic alkalosis: $P_\text{a}\ce{CO2}=0.7\times\ce{HCO3}+20\pm5$ or $P_\text{a}\ce{CO2}=40+0.7\times\left(\ce{[HCO_3^-]}-24\right)$
 			- Compensation for a metabolic alkalosis is relatively poor because hypoventilation as a compensation mechanism results in hypoxaemia 
 		- Easier rule for compensation in metabolic disorders: $P_\text{a}\ce{CO2}$ is approximately the same as the first two digits of the pH after the decimal point
 			- e.g ABG: pH 7.27 / $P_\text{a}\ce{CO2}$ 25 / $\ce{HCO_3^-}$ 11 ⇒ decimals of pH is 27 and $P_\text{a}\ce{CO2}$ is 25 so approximately equal, hence physiologic compensation is adequate
 			- If the $P_\text{a}\ce{CO2}$ is lower than expected then there is additional respiratory alkalosis and vice versa
-	- Respiratory compensation takes 1 - 24 hours to take peak effect (generally $\pm3$ for respiratory compensation formulas)
+	- In respiratory disorders, compensation is metabolic and takes 2 - 5 days to take full effect (generally $\pm3$ for these formulas)
 		- Respiratory acidosis
 			- Acute: $\Delta\ce{HCO3}=0.1\times\Delta P\rm{a}\ce{CO2}$ or $\ce{[HCO_3^-]}=24+\frac{P_\text{a}\ce{CO2}-40}{10}$
 			- Chronic: $\Delta\ce{HCO3}=0.4\times\Delta P\rm{a}\ce{CO2}$ or $\ce{[HCO_3^-]}=24+4\times\frac{P_\text{a}\ce{CO2}-40}{10}$
@@ -90,11 +101,11 @@ tags:
 			- Chronic: $\Delta\ce{HCO3}=0.5\times\Delta P\rm{a}\ce{CO2}$ or $\ce{[HCO_3^-]}=24-5\times\frac{40-P_\text{a}\ce{CO2}}{10}$
 5. Calculate the anion gap
 	- High anion gap acidosis ⇒ addition of anions (conjugate bases of acids added to serum e.g. ketones or lactate)
-		- Severe renal failure can lead HAGMA to excrete phosphate and sulphate in the urine resulting in their accumulation
+		- Severe renal failure can lead to HAGMA due to failure to excrete phosphate and sulphate in the urine, resulting in their accumulation
 		- Lactic acidosis, ketoacidosis (DKA, ETOH, starvation), methanol ingestion, ethylene glycol ingestion, toluene inhalation (glue sniffing)
 	- Normal anion gap acidosis ⇒ decreased renal $\ce{H+}$ excretion or loss of $\ce{HCO3}$ in urine or GI tract 
 		- Loss of $\ce{HCO3}$: diarrhoea/GI drainage, Type 2 [[Renal Tubular Acidosis]], [[Diuretics#Acetazolamide|Acetazolamide]]
-		- Decreased $\ce{H+}$ excretion: renal failure, Type 1 [[Renal Tubular Acidosis]], Type 4 [[Renal Tubular Acidosis]]/[[Conn syndrome]]
+		- Decreased $\ce{H+}$ excretion: renal failure, Type 1 [[Renal Tubular Acidosis]], Type 4 [[Renal Tubular Acidosis]]/hypoaldosteronism
 		- Results in decrease in $\ce{HCO3}$ with an increase in $\ce{Cl-}$ a roughly 1:1 ratio (hence NAGMA sometimes called hyperchloraemic acidosis)
 		- Potassium is not included because it tends to influence the result little[^5] however if one insisted, the normal value would be around 16
 		$$
@@ -110,7 +121,7 @@ tags:
 6. Delta ratio which should be calculated whenever the anion gap is elevated
 	- During a HAGMA there should be a 1:1 gap between the ↑ anion gap and ↓ $\ce{HCO3}$
 	- Check delta ratio in the presence of a high anion gap metabolic acidosis to determine if it is a pure HAGMA or if there is co-existent normal anion gap metabolic acidosis or metabolic alkalosis
-	- The expected delta radio differs by aetiology of HAGMA:
+	- The expected delta ratio differs by aetiology of HAGMA:
 		- Lactic acidosis: 1.6 (1.0 - 2.0) with it initially starting at 1.0 and increasing with time
 		- Ketoacidosis: 1.0 (0.8 - 1.2) unless ↓ GFR in which case the ratio may be higher
 		- Kidney disease: variable depending on the extent of tubular damage relative to ↓ GFR
@@ -137,8 +148,9 @@ tags:
 		$$
 7. Apply corrections to certain measured values
 
-![[Pasted image 20250125184001.png]]
-- As an extra step you can determine the consistency of the values from the machine and confirm that the derrived $[\ce{HCO3}]$ is correct using:
+![[abg-analysis-sheet.svg|Blood gas reference ranges, formulas and expected compensation]] ^fig-abg-analysis-sheet
+
+- As an extra step you can determine the consistency of the values from the machine and confirm that the derived $[\ce{HCO3}]$ is correct using:
 $$
 p\ce{H}=-\log_{10}\left(24\times\frac{Pa\ce{CO2}}{[\ce{HCO3}]}\times10^{-9}\right)
 $$
@@ -160,16 +172,15 @@ $$
 		- Increased production of lactate:
 			- Problem with $\ce{O2}$ delivery (e.g. shock, bowel infarction, hypoxaemia)
 			- Problem with $\ce{O2}$ utilisation (e.g. genetic enzymatic defects, mitochondrial toxins, thiamine deficiency)
-			- Primary production from tumours (e.g. lymphone, leukaemia and multiple myeloma)
+			- Primary production from tumours (e.g. lymphoma, leukaemia and multiple myeloma)
 			- Increased motor activity (e.g. seizures, vigorous exercise)
 		- Decreased clearance (e.g. liver failure or renal failure although noting that renal failure alone is unlikely to cause lactic acidosis)
 		- GI absorption of D-Lactate (usually in patients who have undergone either jejunoileal bypass or extensive resection of small bowel)
 			- Typically presents as elevated anion gap acidosis that appears after eating and resolves with fasting (clinical appearance of altered mental status)
 			- Measured lactate levels are normal unless specifically testing for D-lactate
-		- Medications (e.g. paracetamol, anti-retrovirals, beta agonists, 5-flurouracil, halothane, iron, isoniazid, linezolid, nitroprusside, propofol, salicylates, sorbitol, sulfasalazine, valproic acid)
+		- Medications (e.g. paracetamol, anti-retrovirals, beta agonists, 5-fluorouracil, halothane, iron, isoniazid, linezolid, nitroprusside, propofol, salicylates, sorbitol, sulfasalazine, valproic acid)
 			- There remains disagreement about metformin causing lactic acidosis
-		- Toxins (e.g. carbon monoxide, cocaine, cyanide, diethyl ether, ethanol, toxic acidosis)
-		- ![[Pasted image 20260321174441.png|597]]
+		- Toxins (e.g. carbon monoxide, cocaine, cyanide, diethyl ether, ethanol, toxic alcohols)
 	- Toxins
 		- Methanol
 			- Found in windshield wiper fluid, antifreeze, paint remover
@@ -180,7 +191,7 @@ $$
 				- Confusion at <12 hours 
 				- Heart failure, myocarditis and pulmonary oedema at 24 hours
 				- Acute kidney injury at 24-72 hours
-			- Also occurs lactic acidosis as glycolate impairs cellular respiration causing lactic acidosis
+			- Lactic acidosis also occurs as glycolate impairs cellular respiration
 			- Can be diagnosed via calcium oxalate crystals in the urine (can be quicker to obtain than ethylene glycol level)
 		- Ethanol
 		- Propylene glycol
@@ -190,13 +201,12 @@ $$
 		- Toluene
 			- Found in glues/adhesives and paint thinner
 			- Acutely presents with euphoria, loss of inhibition, amnesia, slurred speech and ataxia
-			- Chronically it can cause cerebellar dysfunction, dementia, rental tubular acidosis, hypokalaemia and renal failure
+			- Chronically it can cause cerebellar dysfunction, dementia, renal tubular acidosis, hypokalaemia and renal failure
 		- Salicylic acid (aspirin)
 		- 5-oxoproline
 			- Associated with chronic paracetamol use with additional risk factors including advanced age, malnutrition, chronic illness and alcoholism
 			- Symptoms are non-specific
 - Approach
-	- ![[Pasted image 20260207202853.png]]
 	- Check anion gap and adjust for hypoalbuminaemia
 	- Check ABG to ensure acidosis is present (i.e. low bicarb); if no acidosis review causes of ↑ AG w/o acidosis (e.g. hyperphosphataemia, anionic paraprotein)
 	- Check lactate and ketones
@@ -204,11 +214,11 @@ $$
 			- If systemic hypoperfusion it suggests [[Shock]]
 			- If regional hypoperfusion, probably related to that (e.g. bowel infarct)
 			- If nil hypoperfusion consider medical side effect, toxic ingestion or lactate producing malignancy
-				- Any altered mental status or Hx of toxic ingestion check: paracetamol level, osmolality + osmololal gap, urine toxicology screen, aspirin level
+				- Any altered mental status or Hx of toxic ingestion check: paracetamol level, osmolality + osmolal gap, urine toxicology screen, aspirin level
 					$$
 					\begin{align*}
 					\text{Calculated Osmolality}&=2\times\ce{[Na+]}+\ce{[Glucose]}+\ce{[Urea]}\\
-					\text{Osmolal Gap}&=\text{Measured Osmolality}-\text{Calcualted Osmolality}<10\;\text{mOsm/kg}
+					\text{Osmolal Gap}&=\text{Measured Osmolality}-\text{Calculated Osmolality}<10\;\text{mOsm/kg}
 					\end{align*}
 					$$
 				- Causes of increased osmolal gap include ethanol, methanol, ethylene glycol and isopropanol ingestion
@@ -219,14 +229,42 @@ $$
 		- If GFR < 40 and AG ≤ 20 ⇒ renal failure alone is likely cause, otherwise check osmolal gap
 	- Check rare aetiologies such as D-lactic acidosis and late presentation of methanol toxicity
 - General indications for calculating the osmolal gap are:
-	- Suspected posining with unknown toxin
+	- Suspected poisoning with unknown toxin
 	- Elevated anion gap in the presence of normal lactate, ketones and renal function
-	- Unexmplained altered mental status (particularly in an alcoholic or child)
+	- Unexplained altered mental status (particularly in an alcoholic or child)
 	- Periodic monitoring for patients on high doses of IV lorazepam
 
-![[Pasted image 20260709153014.png]]
+![[abg-hagma-approach.svg|Approach to a high anion gap metabolic acidosis]] ^fig-abg-hagma-approach
 
-![[Pasted image 20260709153041.png]]
+**Types of lactic acidosis**
+
+| Type | Mechanism | Causes |
+| --- | --- | --- |
+| A | Impaired tissue oxygenation | Shock<br>Regional ischaemia<br>Severe hypoxia<br>Severe anaemia<br>Carbon monoxide |
+| B1 | Underlying disease | Malignancy<br>Thiamine deficiency<br>Ketoacidosis or HHS<br>Septic shock<br>Impaired liver or renal clearance |
+| B2 | Drugs and toxins | Beta-2 agonists<br>Metformin<br>Isoniazid<br>Cyanide, including from nitroprusside<br>Xylitol, sorbitol, fructose<br>Propofol<br>Toxic alcohols<br>Paracetamol<br>Salicylates<br>NRTIs |
+| B3 | Inborn errors of metabolism | Pyruvate dehydrogenase deficiency<br>Electron transport chain defects<br>Glucose-6-phosphatase deficiency |
+
+**Causes of a high anion gap**
+
+| Cause | Examples |
+| --- | --- |
+| Metabolic acidosis | HAGMA |
+| More unmeasured anions | Penicillin, carbenicillin, lactate, acetate, citrate |
+| Fewer unmeasured cations | Low magnesium, potassium or calcium |
+| Alkalaemia |  |
+
+**Causes of a low anion gap**
+
+| Cause | Notes |
+| --- | --- |
+| Laboratory error | Most common cause of a low or negative gap |
+| Hypoalbuminaemia | Second most common |
+| Sodium underestimated | Severe hypernatraemia (flame photometry only)<br>Hypertriglyceridaemia (indirect ion-selective electrodes) |
+| Chloride overestimated | Bromide or iodide, rare with ion-selective electrodes<br>Hypertriglyceridaemia (indirect ion-selective electrodes) |
+| Bicarbonate overestimated | Cells left in the sample keep producing $\ce{CO2}$ |
+| More unmeasured cations | Monoclonal gammopathy, IVIG, lithium, hypermagnesaemia |
+| Negative gap | Bromide or iodide toxicity, severe lithium toxicity, laboratory error |
 
 ### Normal Anion Gap Metabolic Acidosis
 
@@ -235,13 +273,15 @@ $$
 | Gain of $\ce{H+}$ or failure to excrete $\ce{H+}$ | Hyperalimentation (e.g. too fast TPN)                                                                  | Types 1 and 4 RTA<br>Renal failure<br>Hyperkalaemia |
 | Loss of $\ce{HCO_3^-}$                            | Diarrhoea<br>External pancreatic drainage<br>Ureteral diversion<br>Oral $\ce{CaCl2}$<br>Cholestyramine | Type 2 RTA                                          |
 - Other causes: Infusion of normal saline or $\ce{NH4Cl}$
-![[Pasted image 20260124212356.png]]
+
+![[abg-nagma-approach.svg|Approach to a normal anion gap metabolic acidosis]] ^fig-abg-nagma-approach
+
 ### Metabolic Alkalosis
 
 | Primary Issue          | GI Problem                                              | Renal Problem                                                                                                  |
 | ---------------------- | ------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
 | Loss of $\ce{H+}$      | Vomiting<br>NG suction<br>Congenital chloride diarrhoea | Loop/Thiazide [[Diuretics]]<br>Mineralocorticoid Excess<br>Contraction Alkalosis<br>Bartter/Gitelman Syndromes |
-| Gain of $\ce{HCO_3^-}$ | Milk-alkali syndrome<br>Ingestion of $\ce{NaHCO3^-}$    | Contraction Alkalosis                                                                                          |
+| Gain of $\ce{HCO_3^-}$ | Milk-alkali syndrome<br>Ingestion of $\ce{NaHCO3}$    | Contraction Alkalosis                                                                                          |
 - Contraction alkalosis
 	- When intravascular volume depletion occurs → low renal volume perfusion → ↑ aldosterone and angiotensin II → ↑ $\ce{Na}$ reabsorption ↑ $\ce{HCO3^-}$ reabsorption, ↑ $\ce{K+}$ excretion, ↑ $\ce{H+}$ excretion → metabolic alkalosis
 - Diuretics
@@ -251,8 +291,8 @@ $$
 - Vomiting/NG suction
 	- Volume depletion causing a secondary contraction alkalosis
 	- Direct loss of $\ce{H+}$ in gastric fluids
-- Mineralocorticoid excess (suggested by hypertension, hypokaelamia, metabolic alkalosis)
-	- Hyperaldosternism (e.g. from primary hyperaldoserism as in Conn’s syndrome or from secondary hyperaldosterism due to elevated from renin as in renal artery stenosis)
+- Mineralocorticoid excess (suggested by hypertension, hypokalaemia, metabolic alkalosis)
+	- Hyperaldosteronism (e.g. from primary hyperaldosteronism as in [[Conn syndrome]] or from secondary hyperaldosteronism due to elevated renin as in renal artery stenosis)
 	- Cushing’s syndrome (e.g. CRH producing tumour as in bronchial carcinoid tumours, elevated ACTH as in pituitary adenoma termed Cushing’s disease or elevated cortisol in an adrenal adenoma or exogenous use)
 - Hypokalaemia
 	- Leads to a shift of $\ce{K+}$ from intracellular to extracellular space in exchange for a shift of $\ce{H+}$ from extracellular to intracellular space
@@ -260,11 +300,16 @@ $$
 - Milk-Alkali syndrome (characterised by hypercalcaemia, metabolic alkalosis and renal insufficiency)
 	- Occurs when large amount of calcium and absorbable alkali consumed
 	- Common in women taking calcium supplements
-- Bartter & Gitelman sydrome (shared features: metabolic alkalosis, hypokalaemia, high renin and aldosterone and lack of hypertension)
-	- ![[Pasted image 20260125160213.png]]
-![[Pasted image 20260125160357.png]]
+- Bartter & Gitelman syndrome (shared features: metabolic alkalosis, hypokalaemia, high renin and aldosterone and lack of hypertension)
+
+![[abg-bartter-gitelman.svg|Sites of the defect in Bartter and Gitelman syndromes. Nephron adapted from Servier Medical Art, CC BY 4.0]] ^fig-abg-bartter-gitelman
+
+![[abg-metabolic-alkalosis.svg|Approach to a metabolic alkalosis]] ^fig-abg-metabolic-alkalosis
+
 ### Respiratory Acidosis
-![[Pasted image 20260207195320.png]]
+
+![[abg-ventilatory-drive.svg|Control of ventilation. Brainstem adapted from Servier Medical Art, CC BY 4.0]] ^fig-abg-ventilatory-drive
+
 - Alveolar ventilation equation:
 $$
 \begin{align*}
@@ -279,12 +324,42 @@ $$
 	- $V_\text{T}$ is the tidal volume
 	- $V_\text{D}$ is the dead space
 - It therefore follows that the causes of ↑ $P_\text{a}\ce{CO2}$ can be due to low respiratory rate, low tidal volume, high dead space or high rate of $\ce{CO2}$ production
-![[Pasted image 20260207200458.png]]
+
+**Causes of respiratory acidosis**
+
+| Mechanism | Site | Causes |
+| --- | --- | --- |
+| Obstructive lung disease | Airways | COPD, asthma |
+| Central hypoventilation | Drugs | Alcohol, opioids, benzodiazepines, Z-drugs, antihistamines, gabapentin, some antidepressants and antipsychotics |
+|  | Brain | Brainstem lesions, obesity hypoventilation syndrome, central hypoventilation syndrome |
+| Neuromuscular disease | Spinal cord | Trauma, infarction, transverse myelitis, multiple sclerosis |
+|  | Nerves | Guillain-Barré syndrome, polio, diaphragmatic paralysis |
+|  | Neuromuscular junction | Myasthenia gravis, paralytics, organophosphates, hypermagnesaemia, botulism |
+|  | Muscle | Polymyositis, dermatomyositis, muscular dystrophy, critical illness myopathy, hypokalaemia, hypophosphataemia, hypothyroidism, malnutrition |
+| Poor compliance | Lung | Interstitial lung disease, ARDS, pulmonary oedema |
+|  | Chest wall | Kyphoscoliosis |
+| More $\ce{CO2}$ produced | Metabolism | Extreme fever, prolonged seizures, overfeeding |
+
 ### Respiratory Alkalosis
-![[Pasted image 20260207202443.png]]
-![[Pasted image 20260207211939.png]]
+
+**Causes of respiratory alkalosis**
+
+| Common | Uncommon |
+| --- | --- |
+| Hypoxaemia<br>Pulmonary embolism, even without hypoxaemia | Pain or anxiety<br>Pulmonary oedema, even without hypoxaemia<br>Inhaled irritants<br>High progesterone, with or without oestradiol (pregnancy, cirrhosis)<br>CNS lesions<br>Drugs (aspirin, theophylline, nicotine, doxapram) |
+
+![[abg-respiratory-alkalosis.svg|Approach to a respiratory alkalosis]] ^fig-abg-respiratory-alkalosis
+
 ## Patterns of Mixed Disorders with Normal pH
-![[Pasted image 20260207211732.png]]
+
+| $P_\text{a}\ce{CO2}$ | $\ce{HCO3-}$ | Anion gap | Disorders |
+| --- | --- | --- | --- |
+| High | High | Normal | Respiratory acidosis + metabolic alkalosis |
+| High | High | High | Respiratory acidosis + metabolic alkalosis + HAGMA |
+| Low | Low | Normal | Respiratory alkalosis + NAGMA |
+| Low | Low | High | Respiratory alkalosis + HAGMA, with or without another metabolic disorder |
+| Normal | Normal | High | HAGMA + metabolic alkalosis |
+
 ## Drug Overdose Changes
 - Respiratory alkalosis in the setting of drug overdose can be due to:
 	- Aspiration on vomit causing hypoxia induced hyperventilation
@@ -302,7 +377,7 @@ $$
 
 $$\text{A-a gradient} = \underset{\substack{\text{Estimated from the}\\\text{alveolar gas equation}}} {P_{\text{A}}\ce{O2}} - \underset{\substack{\text{Measured directly}\\\text{via ABG}}} {P_{\text{a}}\ce{O2}}$$
 
-![[Pasted image 20260116200257.png|400]]
+![[abg-aa-gradient.svg|The A-a gradient, with illustrative values on room air]] ^fig-abg-aa-gradient
 
 $$ P_{\text{A}}\ce{O2} = \left( \underset{\substack{\text{Fractional concentration}\\\text{of inspired } \ce{O2}}} {F_{\text{I}}\ce{O2}} \; \times \left( \underset{\substack{\text{Total pressure}\\\text{of inspired air}}} {P_{\text{I}}} - \underset{\substack{\text{Partial pressure}\\\text{of water vapour}}} {P_{\ce{H2O}}} \right) \right) - \left( \underset{\substack{\text{Arterial } \ce{CO2}\\\text{tension}}} {P_{\text{a}}\ce{CO2}} \Big/ \underset{\substack{\text{Respiratory}\\\text{Quotient}}} {\text{RQ}} \right) $$
 - At sea level $F_\text{i}\ce{O2}=21\%$ (when not on oxygen), $P_\text{I}=760\;\text{mm}\ce{Hg}$, $P_\ce{H2O}=47\;\text{mm}\ce{Hg}$ and for most patients $\text{RQ}=0.8$[^1]so the above equation simplifies to: $P_{\text{A}}\ce{O2}=150-\frac{P_{\text{a}}\ce{CO2}}{0.8}$
@@ -316,17 +391,19 @@ $$ P_{\text{A}}\ce{O2} = \left( \underset{\substack{\text{Fractional concentrati
 | Non-rebreather         | 0.80-0.90                               |
 | Mechanical ventilation | >0.90                                   |
 - Variation of $F_\text{I}\ce{O2}$ with flow rate and respiratory rate for nasal prongs:
-	- ![[Pasted image 20260116205713.png]]
 	- Can be estimated with the following formula (use 0.03 for patients with increased respiratory rate and 0.05 for patients with normal respiratory rate):
 	- $$F_\text{I}\ce{O2}\approx 0.21 + (0.03 \to 0.05) \times \underset{(\text{L}/\text{min})}{\text{Flow rate}}$$
 - Variation of $F_\text{I}\ce{O2}$ with respiratory rate
 	- High flow systems are able to meet the patient’s full inspiratory flow requirement (i.e. $F_\text{I}\ce{O2}$ is independent of respiratory rate) (e.g. venturi mask, HFNP, mechanical ventilation)
-	- Low flow systems are not able to meet the full inspiratory flow requirement (i.e. $F_\text{I}\ce{O2}$ varies with respiratory rate) 
+	- Low flow systems are not able to meet the full inspiratory flow requirement (i.e. $F_\text{I}\ce{O2}$ varies with respiratory rate)
+
+![[abg-fio2-nasal-prongs.svg|Oxygen delivered by nasal prongs falls as respiratory rate rises]] ^fig-abg-fio2-nasal-prongs
+
 - The normal A-a gradient increases with age[^2] and can be calculated by the following equation when there is no supplemental oxygen:
 $$\text{Normal A-a gradient}=\left(\frac{\text{Age}}{4}\right)+4$$
-- Due to physiological shunting caused by supplemental oxygen, the adjust A-a gradient can be approximated by:
+- Due to physiological shunting caused by supplemental oxygen, the adjusted A-a gradient can be approximated by:
 $$
-\text{Adjust Normal A-a gradient}\approx\left(\frac{Age}{4}+4\right)+50\times\left(F_\text{I}\ce{O2}-0.21\right)
+\text{Adjusted Normal A-a gradient}\approx\left(\frac{Age}{4}+4\right)+50\times\left(F_\text{I}\ce{O2}-0.21\right)
 $$
 > [!NOTE] 
 > If a patient has both a low $P_\text{a}\ce{CO2}$ and a low $P_\text{a}\ce{O2}$, then the A-a gradient must be elevated
@@ -370,8 +447,8 @@ $$
 > 2. Estimate adjusted normal A-a gradient
 > $$
 > \begin{align*}
-> \text{Normal A-a gradient}&\approx\left(\text(Age)/4\right)+4+50\left(F_\text{I}\ce{O2}-0.21\right)\\
-> &\approx\left(80/4\right)+4+50\times(0.30-0.21)\approx0.29\ \text{mmHg}
+> \text{Normal A-a gradient}&\approx\left(\text{Age}/4\right)+4+50\left(F_\text{I}\ce{O2}-0.21\right)\\
+> &\approx\left(80/4\right)+4+50\times(0.30-0.21)\approx29\ \text{mmHg}
 > \end{align*}
 > $$
 > 3. Pretty much normal A-a gradient with high $P_\text{a}\ce{CO2}$ indicates an acute COPD exacerbation
@@ -400,12 +477,43 @@ $$
 
 
 > [!Example] Harder Example
-> ![[Pasted image 20260116233216.png]]
-> - Increase in A-a gradient with increase $F_\text{I}\ce{O2}$ suggests right to left shunting
-> - Patient appears to be due to intrapulmonary right to left shunting in a patient with septic shock (most likely severe sepsis and acute lung injury/ARDS secondary to endocarditis)
+> **Question:** A 44 y/o man with a history of IV drug use is found confused outside his house and brought to ED by friends. He is short of breath, looks acutely unwell and is in severe respiratory distress. Vitals: T=39.2°C, HR=125, BP=84/45, RR=44, O2 saturation=75% on room air. He has diffuse bilateral crackles, a 3/6 systolic murmur throughout the precordium and a flat JVP.
+>
+> ABG on room air: pH 7.39 / $P_\text{a}\ce{CO2}$ 26 / $P_\text{a}\ce{O2}$ 48
+>
+> ABG on 15 L/min via non-rebreather: pH 7.37 / $P_\text{a}\ce{CO2}$ 27 / $P_\text{a}\ce{O2}$ 230
+>
+> **Answer:**
+> 1. Check A-a gradient on room air
+> $$
+> \begin{align*}
+> P_{\text{A}}\ce{O2} &= \left[ F_{\text{I}}\ce{O2} \left( P_{\text{I}} - P_{\ce{H2O}} \right) \right] - \left( \frac{P_{\text{a}}\ce{CO2}}{\text{RQ}} \right)\\
+> &= 150 - \left( \frac{26}{0.8} \right) = 118 \ \text{mmHg} \\
+> \text{A-a gradient} &= 118 - 48 = 70 \ \text{mmHg}
+> \end{align*}
+> $$
+> 2. Estimate normal A-a gradient $(\text{Age}/4)+4=(44/4)+4=15 \ \text{mmHg}$
+> 3. Check A-a gradient on the non-rebreather, taking $F_\text{I}\ce{O2}$ as 0.85
+> $$
+> \begin{align*}
+> P_{\text{A}}\ce{O2} &= \left[0.85\times(760-47)\right]-\left(\frac{27}{0.8}\right)=572\ \text{mmHg}\\
+> \text{A-a gradient}&=572-230=342\ \text{mmHg}
+> \end{align*}
+> $$
+> 4. Estimate adjusted normal A-a gradient
+> $$
+> \begin{align*}
+> \text{Normal A-a gradient}&\approx\left(\text{Age}/4\right)+4+50\left(F_\text{I}\ce{O2}-0.21\right)\\
+> &\approx\left(44/4\right)+4+50\times(0.85-0.21)=47\ \text{mmHg}
+> \end{align*}
+> $$
+>
+> - An increase in A-a gradient with increased $F_\text{I}\ce{O2}$ suggests right to left shunting
+> - This appears to be due to intrapulmonary right to left shunting in a patient with septic shock (most likely severe sepsis and acute lung injury/ARDS secondary to endocarditis)
 
-![[Pasted image 20260116235924.png]]
-![[Pasted image 20260118001321.png]]
+![[abg-hypoxaemia-mechanisms.svg|Causes of hypoxaemia by mechanism]] ^fig-abg-hypoxaemia-mechanisms
+
+![[abg-hypoxaemia-approach.svg|Approach to hypoxaemia]] ^fig-abg-hypoxaemia-approach
 
 ### Other Measures of Oxygenation
 - $P_\text{a}\ce{O2}/F_\text{I}\ce{O2}$ Ratio
@@ -417,7 +525,9 @@ $$
 ### Effect of Altitude
 - Higher altitudes will only decrease $P_\text{I}$ in the alveolar gas equation (no effect on $F_\text{I}\ce{O2}$ or $P_\ce{H2O}$)
 - $P_\text{a}\ce{CO2}$ usually decreases at high altitudes due to hypoxia-driven hyperventilation
-![[Pasted image 20260118201043.png]]
+
+![[abg-altitude-pressure.svg|Barometric pressure and inspired oxygen with altitude]] ^fig-abg-altitude-pressure
+
 ## VBG Vs ABG
 $$
 \begin{align*}
@@ -429,19 +539,28 @@ $$
 	- Treger, R., Pirouz, S., Kamangar, N., Corry, D., 2010. Agreement between Central Venous and Arterial Blood Gas Measurements in the Intensive Care Unit. Clin J Am Soc Nephrol 5, 390–394. [https://doi.org/10.2215/CJN.00330109](https://doi.org/10.2215/CJN.00330109)
 - In patients who are critically unwell, VBG does not appear to reliably predict arterial lactate, pH or $P_\text{a}\ce{CO2}$
 
-![[Pasted image 20260709144521.png]]
-![[Pasted image 20260709144752.png]]
+**Venous minus arterial, mean difference (95% limits of agreement)**
+
+|  | ED studies pooled (Bloom 2014) | 50 intubated ED patients (Schütz 2019) |
+| --- | --- | --- |
+| pH | -0.03 (narrow) | -0.02 (-0.09 to 0.05) |
+| $P\ce{CO2}$ (mmHg) | 4.4 (-20.4 to 25.8) | 3.6 (-8.1 to 15) |
+| $\ce{HCO3-}$ (mmol/L) | 1.0 (-7.1 to 10.0) | -0.3 (-2.9 to 2.3) |
+| Lactate | 0.25 (-2.0 to 2.3) | 0.1 (-2.0 to 2.3) |
+
+- Lactate is in mmol/L for Bloom. Schütz reports it in mg/dL, although the values look more like mmol/L
+- Bloom, B.M., Grundlingh, J., Bestwick, J.P., Harris, T., 2014. The role of venous blood gas in the emergency department: a systematic review and meta-analysis. Eur J Emerg Med 21, 81–88. [https://doi.org/10.1097/mej.0b013e32836437cf](https://doi.org/10.1097/mej.0b013e32836437cf)
+- Schütz, N., Roth, D., Schwameis, M., Röggla, M., Domanovits, H., 2019. Can Venous Blood Gas Be Used as an Alternative to Arterial Blood Gas in Intubated Patients at Admission to the Emergency Department? A Retrospective Study. Open Access Emerg Med 11, 305–312. [https://doi.org/10.2147/oaem.s228420](https://doi.org/10.2147/oaem.s228420)
 ## Effect of Temperature on ABG
-- Higher temperature → more gas dissolved in blood
+- Lower temperature → more gas dissolved in blood, so its partial pressure falls
 ## 12345 Rule
 - Respiratory acidosis: For every 10 mmHg rise in PaCO2, there should be 1 increase in $\ce{HCO3-}$ for acute and 4 increase in chronic
-- Respiratory alkalosis: For every 10mmHg rise in PaCO2, there should be 2 decrease in $\ce{HCO3-}$ for acute and 5 decrease in chronic
-![[2024-04-24_09-21-18_screenshot.png]]
+- Respiratory alkalosis: For every 10 mmHg fall in PaCO2, there should be 2 decrease in $\ce{HCO3-}$ for acute and 5 decrease in chronic
 
-|                       | Acute                   | Chronic                 |
-| --------------------- | ----------------------- | ----------------------- |
-| Respiratory Acidosis  | ↑ $\ce{[HCO_3^-]}$      | ↑ by 4 $\ce{[HCO_3^-]}$ |
-| Respiratory Alkalosis | ↓ by 2 $\ce{[HCO_3^-]}$ | ↓ by 5 $\ce{[HCO_3^-]}$ |
+|  | Acute | Chronic |
+| --- | --- | --- |
+| Respiratory acidosis | $\ce{HCO3-}$ ↑ by 1 | $\ce{HCO3-}$ ↑ by 4 |
+| Respiratory alkalosis | $\ce{HCO3-}$ ↓ by 2 | $\ce{HCO3-}$ ↓ by 5 |
 
 ## Anion Gap
 - Given by the formula:
@@ -454,10 +573,14 @@ $$
 $$
 \rm{Corrected\;Anion\;Gap}=\rm{Measured\;Anion\;Gap}+\frac{40-\rm{Albumin}}{4}
 $$
-- Additionally, you can correct for phosphate as well because hypophosphateaemia also lowers the expected anion gap
+- Additionally, phosphate can be accounted for as well by calculating the expected anion gap, because hypophosphataemia also lowers the expected anion gap
 $$
-\rm{Corrected\;Anion\;Gap}=0.25\times\rm{Albumin}+1.5\times\ce{PO4^{3-}}
+\rm{Expected\;Anion\;Gap}=0.25\times\rm{Albumin}+1.5\times\ce{PO4^{3-}}
 $$
+- The measured anion gap is then compared with this expected value
+
+![[abg-anion-gap-bars.svg|Anion gap and delta ratio in different acid-base disorders (illustrative values)]] ^fig-abg-anion-gap-bars
+
 - High anion gap metabolic acidosis :: Accumulation of organic acids or impaired $\ce{H+}$ excretion
 - Normal anion gap metabolic acidosis :: Loss of $\ce{HCO3-}$ from ECF
 See: https://litfl.com/anion-gap/
@@ -486,7 +609,7 @@ See: https://litfl.com/anion-gap/
 	- The corrected serum sodium can be calculated, which represents what the serum sodium concentration would be if the glucose level was reduced back to normal
 	- If the corrected sodium is in a normal range – the patient does not have a concurrent hypotonic hyponatraemia
 $$
-\rm{Corrected}\;\ce{Na+}=\ce{Na+}+1.5\times\frac{glucose-5.5}{5.5}\approx\ce{Na+}+\frac{\rm{glcuose}-5}{3}
+\rm{Corrected}\;\ce{Na+}=\ce{Na+}+1.5\times\frac{glucose-5.5}{5.5}\approx\ce{Na+}+\frac{\rm{glucose}-5}{3}
 $$
 - $\ce{K+}$ for pH (acidaemia causes hyperkalaemia)
 	- For each 0.1 pH drop below 7.4, $\ce{K+}$ rises by 0.6 mmol/L
@@ -496,12 +619,12 @@ $$
 $$
 \rm{Corrected}\;\ce{K+}=\ce{K+}-0.6\times\frac{7.4-pH}{0.1}
 $$
-- Correcting $\ce{Ca+}$ for albumin, however evidence demonstrates that formulas actually perform worse than uncorrected calcium levels
+- Correcting $\ce{Ca^{2+}}$ for albumin, however evidence demonstrates that formulas actually perform worse than uncorrected calcium levels
 $$
 \rm{Corrected\;Calcium}=0.02\times(40-\rm{Albumin})+\ce{Ca^{2+}}\quad(\text{mmol/L, albumin in g/L})
 $$
 ## Easily Figuring Out Direction of Compensation
-- One must just look at the Henderson-Hasselbach equation to determine that for the pH to remain the same, the $\ce{HCO_3^-}$ must move in the same direction as $P_\text{a}\ce{CO2}$ and vice versa
+- One must just look at the Henderson-Hasselbalch equation to determine that for the pH to remain the same, the $\ce{HCO_3^-}$ must move in the same direction as $P_\text{a}\ce{CO2}$ and vice versa
 $$
 \ce{pH}=6.1+\log\left(\frac{\ce{[HCO_3^-]}}{0.03\times P_\text{a}\ce{CO2}}\right)
 $$
@@ -510,7 +633,7 @@ $$
 	- https://litfl.com/acid-base-disorders/
 	- [PaO2/FiO2 Ratio (P/F Ratio) • LITFL • CCC Ventilation](https://litfl.com/pao2-fio2-ratio/)
 - [The A-a Gradient (ABG Interpretation - Lesson 16) - YouTube](https://www.youtube.com/watch?v=pEsOv_pdOUQ)
-- Derranged physiology
+- Deranged physiology
 	- [Summary of equations used for blood gas interpretation](https://derangedphysiology.com/main/cicm-primary-exam/acid-base-physiology/Chapter-703/summary-equations-used-blood-gas-interpretation)
 	- [Delta gap and delta ratio](https://derangedphysiology.com/main/cicm-primary-exam/acid-base-physiology/Chapter-705/delta-gap-and-delta-ratio)
 - [Horowitz Index for Lung Function (P/F Ratio)](https://www.mdcalc.com/calc/4062/horowitz-index-lung-function-p-f-ratio#evidence)

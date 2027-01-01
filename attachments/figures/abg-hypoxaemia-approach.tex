@@ -1,0 +1,21 @@
+% working through hypoxaemia with the A-a gradient
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}
+\tikzset{q/.style={box,minimum width=0mm,minimum height=0mm,inner sep=1.9mm,align=center},
+d/.style={q,draw=cicmaccent,fill=cicmaccenttint},n/.style={q,draw=cicmgrey,fill=white},
+t/.style={font=\footnotesize,align=center,inner sep=.8mm},e/.style={->,shorten >=.7mm,shorten <=.5mm},f/.style={->,shorten >=.7mm}}
+\begin{document}
+\begin{tikzpicture}
+
+\node[q](a)at(5.6,0){A-a gradient, adjusted\\for age and $F_\mathrm{I}\mathrm{O_2}$};
+\node[d](n)at(1.9,-2.5){Hypoventilation or low\\atmospheric pressure};
+\node[q](c)at(9.3,-2.5){Saturation fully corrects\\on 100\% oxygen?};
+\node[d](s)at(6.6,-4.9){Shunt};\node[d](v)at(12.0,-4.9){V/Q mismatch and/or\\impaired diffusion};
+\node[q](r)at(9.3,-7.1){History, examination\\and chest X-ray};
+\node[n](b)at(3.3,-7.1){Consider a bubble study\\on echocardiogram};
+\draw[e](a.west)-|node[pos=.3,above,t]{normal}(n);\draw[e](a.east)-|node[pos=.3,above,t]{raised}(c);
+\coordinate(j)at($(c.south)+(0,-.45)$);\draw(c.south)--(j);\draw[f](j)-|node[pos=.3,above,t]{no}(s);\draw[f](j)-|node[pos=.3,above,t]{yes}(v);
+\coordinate(k)at($(r.north)+(0,.45)$);\draw(s.south)|-(k);\draw(v.south)|-(k);\draw[f](k)--(r);
+\draw[e](s.west)-|(b);
+\end{tikzpicture}
+\end{document}

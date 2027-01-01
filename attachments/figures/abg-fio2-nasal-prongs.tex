@@ -1,0 +1,13 @@
+% delivered oxygen falls with respiratory rate on nasal prongs
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}
+\tikzset{q/.style={box,minimum width=0mm,minimum height=0mm,inner sep=1.9mm,align=center},
+d/.style={q,draw=cicmaccent,fill=cicmaccenttint},n/.style={q,draw=cicmgrey,fill=white},
+t/.style={font=\footnotesize,align=center,inner sep=.8mm},e/.style={->,shorten >=.7mm,shorten <=.5mm},f/.style={->,shorten >=.7mm}}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[cicm,scale only axis,width=112mm,height=66mm,xmin=0,xmax=44,ymin=.15,ymax=.64,xtick={10,20,30,40},ytick={.21,.3,.4,.5,.6},yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=2,/pgf/number format/fixed zerofill},xlabel={Respiratory rate (breaths/min)},ylabel={$F_\mathrm{I}\mathrm{O_2}$},clip=false]
+\draw[line width=.8pt,cicmgrey,dashed](axis cs:14,.15)--(axis cs:14,.57)node[t,above]{normal rate};
+\addplot[cicmaccent,line width=1.3pt,smooth,tension=.5]coordinates{(2,0.516) (7,0.514) (11,0.5) (14,0.471) (17,0.43) (20,0.372) (23,0.344) (27,0.33) (34,0.318) (42,0.308)};\node[t,anchor=west,cicmaccent!85!black]at(axis cs:42.3,0.308){6 L/min};\addplot[cicmochre,line width=1.3pt,smooth,tension=.5]coordinates{(2,0.411) (7,0.41) (11,0.4) (14,0.381) (17,0.352) (20,0.317) (23,0.298) (27,0.287) (34,0.278) (42,0.27)};\node[t,anchor=west,cicmochre!85!black]at(axis cs:42.3,0.27){4 L/min};\addplot[cicmblue,line width=1.3pt,smooth,tension=.5]coordinates{(2,0.306) (7,0.305) (11,0.3) (14,0.29) (17,0.275) (20,0.259) (23,0.25) (27,0.245) (34,0.24) (42,0.237)};\node[t,anchor=west,cicmblue!85!black]at(axis cs:42.3,0.237){2 L/min};\addplot[cicmgrey,line width=1.3pt,smooth,tension=.5]coordinates{(2,0.21) (42,0.21)};\node[t,anchor=west,cicmgrey!85!black]at(axis cs:42.3,0.21){room air};\end{axis}
+\end{tikzpicture}
+\end{document}

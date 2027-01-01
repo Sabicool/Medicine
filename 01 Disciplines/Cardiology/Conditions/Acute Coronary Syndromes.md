@@ -7,6 +7,7 @@ aliases:
 date: 2026-12-31
 tags:
   - notes
+slides: true
 ---
 # Risk factors
 - Increased risk of ACS with central obesity, autoimmune conditions, chronic renal disease, diabetes and HIV

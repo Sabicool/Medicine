@@ -1,0 +1,26 @@
+% working through a metabolic alkalosis
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}
+\tikzset{q/.style={box,minimum width=0mm,minimum height=0mm,inner sep=1.9mm,align=center},
+d/.style={q,draw=cicmaccent,fill=cicmaccenttint},n/.style={q,draw=cicmgrey,fill=white},
+t/.style={font=\footnotesize,align=center,inner sep=.8mm},e/.style={->,shorten >=.7mm,shorten <=.5mm},f/.style={->,shorten >=.7mm}}
+\begin{document}
+\begin{tikzpicture}
+
+\node[q](v)at(6.3,0){Volume status};
+\node[q](h)at(2,-1.9){History};\node[q](b)at(9.3,-1.9){Blood pressure and potassium};
+\node[d,text width=36mm](l)at(2,-4.35){Contraction alkalosis\\Diuretics\\Vomiting\\NG suction\\Bartter or Gitelman};
+\node[d](m)at(6.0,-4.7){Mineralocorticoid\\excess};\node[d](k)at(9.7,-4.7){Hypokalaemia};\node[d](x)at(13.3,-4.7){Exogenous alkali,\\milk-alkali};
+\node[q](r)at(6.0,-8.2){Renin and\\aldosterone};
+\node[d,text width=42mm](p1)at(13.4,-6.7){Primary hyperaldosteronism};\node[d,text width=42mm](p2)at(13.4,-7.7){Secondary hyperaldosteronism};
+\node[d,text width=42mm](p3)at(13.4,-8.7){Cushing’s syndrome};\node[d,text width=42mm](p4)at(13.4,-10.0){Exogenous steroids, liquorice,\\Liddle syndrome};
+\draw[e](v.west)-|node[pos=.3,above,t]{low}(h);\draw[e](v.east)-|node[pos=.3,above,t]{normal or high}(b);
+\draw[e](h)--(l);
+\coordinate(j)at($(b.south)+(0,-.4)$);\draw(b.south)--(j);
+\draw[f](j)-|(m);\draw[f](j)-|(k);\draw[f](j)-|(x);
+\node[t,anchor=west]at(6.05,-3.45){BP high};\node[t,anchor=west]at(9.75,-3.45){BP normal,\\K$^+$ low};\node[t,anchor=east]at(13.25,-3.45){both\\normal};
+\draw[e](m)--(r);
+\coordinate(f)at($(r.east)+(.35,0)$);\draw(r.east)--(f);
+\foreach \p/\t in {p1/{aldosterone $\uparrow$, renin $\downarrow$},p2/{aldosterone $\uparrow$, renin $\uparrow$},p3/{both normal},p4/{aldosterone $\downarrow$, renin $\downarrow$}}{\draw[f](f)|-(\p.west);\node[t,anchor=south west]at($(f|-\p.west)+(.02,-.02)$){\t};}
+\end{tikzpicture}
+\end{document}

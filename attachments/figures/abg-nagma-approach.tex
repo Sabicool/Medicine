@@ -1,0 +1,17 @@
+% working through a normal anion gap metabolic acidosis
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}
+\tikzset{q/.style={box,minimum width=0mm,minimum height=0mm,inner sep=1.9mm,align=center},
+d/.style={q,draw=cicmaccent,fill=cicmaccenttint},n/.style={q,draw=cicmgrey,fill=white},
+t/.style={font=\footnotesize,align=center,inner sep=.8mm},e/.style={->,shorten >=.7mm,shorten <=.5mm},f/.style={->,shorten >=.7mm}}
+\begin{document}
+\begin{tikzpicture}
+
+\node[q](a)at(5.2,0){On a saline infusion? Stop it\\or switch to Hartmann's};
+\node[q](b)at(5.2,-1.9){Acidosis resolved?};\node[d](nacl)at(11.4,-1.9){Excess sodium chloride};
+\node[q](c)at(5.2,-3.6){Creatinine clearance\\below 40 mL/min?};\node[d](rf)at(11.4,-3.6){Renal failure};
+\node[q](k)at(5.2,-5.6){Serum potassium, urine pH\\and urine anion gap};
+\draw[e](a)--(b);\draw[e](b)--node[above,t]{yes}(nacl);\draw[e](b)--node[left,t]{no}(c);\draw[e](c)--node[above,t]{yes}(rf);\draw[e](c)--node[left,t]{no}(k);
+\node[t,anchor=east,font=\footnotesize\bfseries]at(1.85,-7.45){Potassium};\node[t,anchor=east,font=\footnotesize\bfseries]at(1.85,-8.3){Urine pH};\node[t,anchor=east,font=\footnotesize\bfseries]at(1.85,-9.25){Urine anion gap};\draw[e](k)--(5.2,-6.85);\draw[thin,cicmgrey](-.6,-7.02)--(15.0,-7.02)(-.6,-7.87)--(15.0,-7.87)(-.6,-8.72)--(15.0,-8.72)(-.6,-9.8)--(15.0,-9.8);\node[t]at(3.45,-7.45){normal or low};\node[t]at(3.45,-8.3){$<5.3$};\node[t]at(3.45,-9.25){low or\\negative};\node[d,text width=26mm,inner sep=1.2mm,minimum height=11mm](z)at(3.45,-10.85){Gastrointestinal\\loss};\draw[e](3.45,-9.85)--(3.45,-10.25);\node[t,anchor=north]at(3.45,-11.5){diarrhoea, laxatives,\\ureteral diversion,\\pancreatic drainage};\node[t]at(6.3,-7.45){normal or low};\node[t]at(6.3,-8.3){$>5.3$};\node[t]at(6.3,-9.25){high};\node[d,text width=19mm,inner sep=1.2mm,minimum height=11mm](z)at(6.3,-10.85){Type 1 RTA};\draw[e](6.3,-9.85)--(6.3,-10.25);\node[t]at(8.75,-7.45){normal or low};\node[t]at(8.75,-8.3){variable};\node[t]at(8.75,-9.25){low or\\negative};\node[d,text width=19mm,inner sep=1.2mm,minimum height=11mm](z)at(8.75,-10.85){Type 2 RTA};\draw[e](8.75,-9.85)--(8.75,-10.25);\node[t]at(11.2,-7.45){high};\node[t]at(11.2,-8.3){$<5.3$};\node[t]at(11.2,-9.25){high};\node[d,text width=19mm,inner sep=1.2mm,minimum height=11mm](z)at(11.2,-10.85){Type 4 RTA};\draw[e](11.2,-9.85)--(11.2,-10.25);\node[t]at(13.75,-7.45){very high};\node[t]at(13.75,-8.3){$<5.3$};\node[t]at(13.75,-9.25){variable};\node[d,text width=21mm,inner sep=1.2mm,minimum height=11mm](z)at(13.75,-10.85){Hyperkalaemia};\draw[e](13.75,-9.85)--(13.75,-10.25);
+\end{tikzpicture}
+\end{document}

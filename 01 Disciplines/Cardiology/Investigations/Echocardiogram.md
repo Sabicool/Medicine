@@ -6,6 +6,7 @@ Rotations:
 date: 2026-06-20
 tags:
   - notes
+slides: true
 ---
 # Setup
 - Ensure probe marker is on the right of the image to indicate that the echocardiogram is in ‘cardiac mode’ and not ‘standard mode’ ([[#^fig-echo-screen-marker|Figure]])

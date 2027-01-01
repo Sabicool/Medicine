@@ -3,6 +3,7 @@ date: 2027-01-01
 Rotations:
   - "[[Emergency Medicine]]"
   - "[[Intensive Care Unit]]"
+slides: true
 ---
 ![[Pasted image 20270101121233.png|Fluid responsiveness and tolerance. Nick Mark, ICU One Pager, CC BY-SA 3.0.]]
 

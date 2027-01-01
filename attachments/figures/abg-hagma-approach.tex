@@ -1,0 +1,39 @@
+% working through a high anion gap metabolic acidosis
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}
+\tikzset{q/.style={box,minimum width=0mm,minimum height=0mm,inner sep=1.9mm,align=center},
+d/.style={q,draw=cicmaccent,fill=cicmaccenttint},n/.style={q,draw=cicmgrey,fill=white},
+t/.style={font=\footnotesize,align=center,inner sep=.8mm},e/.style={->,shorten >=.7mm,shorten <=.5mm},f/.style={->,shorten >=.7mm}}
+\begin{document}
+\begin{tikzpicture}
+
+\node[q](a)at(2.1,0){Raised anion gap,\\adjusted for albumin};
+\node[q](b)at(2.1,-1.9){Acidosis on the gas?};
+\node[q](c)at(2.1,-5.25){Lactate and ketones};
+\node[q](r)at(2.1,-8.5){Renal function};
+\node[q](o)at(2.1,-10.4){Osmolal gap};
+\node[d](x)at(2.1,-12.5){Rare causes: 5-oxoproline,\\D-lactic acidosis,\\late methanol toxicity};
+\node[n](na)at(7.9,-1.9){Causes without acidosis};
+\node[q](h)at(7.9,-4.1){Hypoperfusion?};
+\node[q](g)at(7.6,-6.75){Glucose (mmol/L) and\\alcohol history};
+\node[d,text width=36mm](s)at(13.2,-2.9){Shock};
+\node[d,text width=36mm](bi)at(13.2,-4.1){Bowel infarction\\or limb ischaemia};
+\node[d,text width=36mm](m)at(13.2,-5.5){Drug side effect,\\toxin or malignancy};
+\node[d,text width=36mm](dk)at(13.2,-6.75){Diabetic ketoacidosis};
+\node[d,text width=36mm](ak)at(13.2,-7.65){Alcoholic ketoacidosis};
+\node[d,text width=36mm](rf)at(13.2,-8.5){Renal failure};
+\node[d,text width=36mm](ta)at(13.2,-10.4){Toxic alcohol};
+\draw[e](a)--(b);\draw[e](b)--node[left,t]{yes}(c);\draw[e](c)--node[left,t]{both normal}(r);
+\draw[e](r)--node[left,t]{otherwise}(o);\draw[e](o)--node[left,t]{$<20$}(x);
+\draw[e](b)--node[above,t]{no}(na);
+\draw[e](c.east)--++(.5,0)|-node[pos=.75,above,t]{lactate high}(h.west);
+\draw[e](c.east)--++(.5,0)|-node[pos=.75,above,t]{ketones high}(g.west);
+\draw[e](h.east)--++(.45,0)|-node[pos=.72,above,t]{systemic}(s.west);
+\draw[e](h)--node[pos=.58,above,t]{regional}(bi);
+\draw[e](h.east)--++(.45,0)|-node[pos=.72,above,t]{none}(m.west);
+\draw[e](g)--node[pos=.55,above,t]{$\geq13.9$}(dk);
+\draw[e](g.east)--++(.35,0)|-node[pos=.72,below,t]{alcohol}(ak.west);
+\draw[e](r.east)--node[above,t]{GFR below 40 and anion gap 20 or less}(rf.west);
+\draw[e](o)--node[above,t]{20 mOsm/kg or more}(ta);
+\end{tikzpicture}
+\end{document}

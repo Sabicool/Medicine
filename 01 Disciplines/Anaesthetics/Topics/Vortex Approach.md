@@ -5,6 +5,7 @@ Rotations:
   - "[[Emergency Medicine]]"
 date: 2026-12-31
 anki-deck: ICU Clinical
+slides: true
 ---
 # Overview
 - Cognitive aid for any emergency airway, by Nicholas Chrimes and Peter Fritz; ANZCA lists it as an educational resource for its CICO module

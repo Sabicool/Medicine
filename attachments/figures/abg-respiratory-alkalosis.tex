@@ -1,0 +1,23 @@
+% working through a respiratory alkalosis
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}
+\tikzset{q/.style={box,minimum width=0mm,minimum height=0mm,inner sep=1.9mm,align=center},
+d/.style={q,draw=cicmaccent,fill=cicmaccenttint},n/.style={q,draw=cicmgrey,fill=white},
+t/.style={font=\footnotesize,align=center,inner sep=.8mm},e/.style={->,shorten >=.7mm,shorten <=.5mm},f/.style={->,shorten >=.7mm}}
+\begin{document}
+\begin{tikzpicture}
+
+\node[q](a)at(6.2,0){Oxygenation};
+\node[d](h)at(1.9,-2){Hypoxaemia:\\look for its cause};
+\node[q](p)at(8.4,-2){Significant pain or anxiety?};
+\node[q](t)at(5.6,-4.3){Treat it and\\reassess};
+\node[q](e)at(12.4,-4.3){Evaluate for pulmonary\\embolism};
+\node[n](r)at(5.6,-6.6){Resolved};
+\node[d](x)at(10.3,-6.6){Rarer causes: progesterone\\excess, CNS lesions};
+\node[d](pe)at(14.3,-6.6){Pulmonary\\embolism};
+\draw[e](a.west)-|node[pos=.3,above,t]{low}(h);\draw[e](a.east)-|node[pos=.3,above,t]{normal}(p);
+\coordinate(j)at($(p.south)+(0,-.45)$);\draw(p.south)--(j);\draw[f](j)-|node[pos=.3,above,t]{yes}(t);\draw[f](j)-|node[pos=.3,above,t]{no}(e);
+\draw[e](t)--node[above,t]{alkalosis}node[below,t]{persists}(e);\draw[e](t)--node[left,t]{alkalosis gone}(r);
+\coordinate(k)at($(e.south)+(0,-.4)$);\draw(e.south)--(k);\draw[f](k)-|node[pos=.3,above,t]{absent}(x);\draw[f](k)-|node[pos=.3,above,t]{present}(pe);
+\end{tikzpicture}
+\end{document}

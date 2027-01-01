@@ -3,7 +3,8 @@ Rotations:
   - "[[Intensive Care Unit]]"
   - "[[Anaesthetics]]"
   - "[[Emergency Medicine]]"
-date: 2026-12-29
+date: 2027-01-01
+slides: true
 ---
 - Also see [[Airway Assessment]]
 # Indications

@@ -1,0 +1,17 @@
+% what drives the medullary respiratory centre. Brainstem: Servier Medical Art, CC BY 4.0
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}
+\tikzset{q/.style={box,minimum width=0mm,minimum height=0mm,inner sep=1.9mm,align=center},
+d/.style={q,draw=cicmaccent,fill=cicmaccenttint},n/.style={q,draw=cicmgrey,fill=white},
+t/.style={font=\footnotesize,align=center,inner sep=.8mm},e/.style={->,shorten >=.7mm,shorten <=.5mm},f/.style={->,shorten >=.7mm}}
+\begin{document}
+\begin{tikzpicture}
+\node[anchor=north,inner sep=0]at(7.6,0){\includegraphics[height=75mm]{servier-brainstem.pdf}};
+\path[fill=cicmaccent,fill opacity=.22,draw=cicmaccent,line width=.9pt](7.6,-5.5)ellipse(.82 and 1.35);
+\node[q,text width=44mm,align=left](u)at(2.0,-3.9){\textbf{Drive rises with}\\high $P\mathrm{CO_2}$ or low pH\\low $P\mathrm{O_2}$\\pain or anxiety\\pulmonary oedema\\histamine or inhaled irritants\\high progesterone};
+\node[d,text width=32mm,align=left](l)at(12.9,-3.9){\textbf{Drive falls with}\\low $P\mathrm{CO_2}$ or high pH};
+\draw[->,cicmblue,line width=1.6pt,shorten <=1mm](u.east|-0,-5.2)--node[above,font=\bfseries]{+}(6.65,-5.2);
+\draw[->,cicmaccent,line width=1.6pt,shorten <=1mm](l.south)|-node[pos=.75,above,font=\bfseries]{$-$}(8.55,-5.5);
+\node[t,anchor=north]at(7.6,-7.6){\textbf{Respiratory centre in the medulla}};
+\end{tikzpicture}
+\end{document}
