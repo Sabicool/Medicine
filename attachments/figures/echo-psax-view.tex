@@ -1,10 +1,11 @@
+% Ribcage adapted from Servier Medical Art (smart.servier.com), CC BY 4.0
 % Parasternal short axis view, papillary muscle level. Scan: The POCUS Atlas, CC BY-NC 4.0
 \documentclass[11pt, border=2mm]{standalone}
 \usepackage{cicm-figure}
 \usepackage{echo-shapes}
 \begin{document}
 \begin{tikzpicture}
-\begin{scope}[shift={(0,0)},scale=1]\clip(-2.15,1.25)rectangle(2.5,5.75);\echoChest \echoProbe{(.66,3.95)}{30}\end{scope}
+\begin{scope}[shift={(0,0)},scale=1]\clip(-2.5,1.2)rectangle(2.62,5.95);\echoChest \echoProbe{(.66,3.76)}{30}\end{scope}
 \echoNote{0.1,1.1}{same space as the long axis,\\marker toward 2 o'clock}\begin{scope}[shift={(5.0,1.3)},scale=0.88]\echoPsax{1.25}{.85}\node[ch]at(-1.15,2.25){RV};\node[ch]at(.35,1.85){LV};\node[ch,align=center]at(.35,.1){papillary muscles};\draw[->,thin,shorten >=2pt](.0,.28)--(-.2,1.15);\draw[->,thin,shorten >=2pt](.7,.28)--(.98,1.25);\echoSector{0,4.4}{4.6}\end{scope}
 \echoScan{7.9}{1.25}{echo-scan-psax-ed.png}{3.8}{4.5}{\node[sc]at(0.47,0.48){LV};\node[sc]at(0.44,0.1){papillary muscles};\draw[->,white,line width=.7pt](.36,.15)--(.33,.28);\draw[->,white,line width=.7pt](.52,.15)--(.62,.28);}
 \end{tikzpicture}

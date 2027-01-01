@@ -21,7 +21,7 @@ slides: true
 3. Apical 4 chamber
 4. Sub-xiphoid
 
-![[echo-windows.svg|The four windows, with the view each one gives. The arrow on each probe shows where the orientation marker points. Windows 1 and 2 share a position, and the probe is drawn with the long axis marker direction. Colourised scans by Lindsay Davis, Hannah Kopinski, Michael Amador and Matthew Riscinti, The POCUS Atlas, CC BY-NC 4.0, cropped with labels added.]] ^fig-echo-windows
+![[echo-windows.svg|The four windows, with the view each one gives. The arrow on each probe shows where the orientation marker points. Windows 1 and 2 share a position, and the probe is drawn with the long axis marker direction. Colourised scans by Lindsay Davis, Hannah Kopinski, Michael Amador and Matthew Riscinti, The POCUS Atlas, CC BY-NC 4.0, cropped with labels added. Ribcage adapted from Servier Medical Art, CC BY 4.0.]] ^fig-echo-windows
 
 # Focused Cardiac Echocardiography
 - If possible place the patient in the left lateral decubitus position before beginning
@@ -36,7 +36,7 @@ slides: true
 	- When you get to the apex, fan up towards the patient’s head
 - Keep the probe at 60 degrees relative to the chest wall with the orientation marker pointing towards the 3 o’clock position
 
-![[echo-apical-view.svg|Apical four chamber view. Scan by Justin Bowra et al., The POCUS Atlas, CC BY-NC 4.0, cropped with labels added.]] ^fig-echo-apical-view
+![[echo-apical-view.svg|Apical four chamber view. Scan by Justin Bowra et al., The POCUS Atlas, CC BY-NC 4.0, cropped with labels added. Ribcage adapted from Servier Medical Art, CC BY 4.0.]] ^fig-echo-apical-view
 
 - Identify the structures of interest:
 	- Lateral and septal mitral annulae
@@ -54,7 +54,7 @@ slides: true
 - Place the probe at the left third or fourth intercostal space
 - Point the orientation marker toward the 10 o’clock position (right shoulder) with the probe perpendicular to the chest wall
 
-![[echo-plax-view.svg|Parasternal long axis view. Scan by Hannah Kopinski, Lindsay Davis and Matthew Riscinti, The POCUS Atlas, CC BY-NC 4.0, cropped with labels added.]] ^fig-echo-plax-view
+![[echo-plax-view.svg|Parasternal long axis view. Scan by Hannah Kopinski, Lindsay Davis and Matthew Riscinti, The POCUS Atlas, CC BY-NC 4.0, cropped with labels added. Ribcage adapted from Servier Medical Art, CC BY 4.0.]] ^fig-echo-plax-view
 
 ![[parasternal+long+axis+normal.gif|Normal parasternal long axis view. Hannah Kopinski, Lindsay Davis and Matthew Riscinti, The POCUS Atlas, CC BY-NC 4.0.]]
 
@@ -93,7 +93,7 @@ slides: true
 ## Parasternal Short Axis
 - First obtain the long axis view (above), then point the orientation marker toward the 2 o’clock position (left shoulder), fan towards the apex and base and decrease the field of depth to 10-14 cm
 
-![[echo-psax-view.svg|Parasternal short axis view at the papillary muscles. Scan by Felipe Urriola, The POCUS Atlas, CC BY-NC 4.0, cropped with labels added.]] ^fig-echo-psax-view
+![[echo-psax-view.svg|Parasternal short axis view at the papillary muscles. Scan by Felipe Urriola, The POCUS Atlas, CC BY-NC 4.0, cropped with labels added. Ribcage adapted from Servier Medical Art, CC BY 4.0.]] ^fig-echo-psax-view
 
 - Identify the structures of interest:
 	- Endocardial and epicardial borders
@@ -115,7 +115,7 @@ slides: true
 - Use an overhand grip on the probe to obtain a lower angle (probe is almost parallel to the skin)
 - Start on the patient’s right, identify the liver and sweep to the left using the liver as an acoustic window
 
-![[echo-subxiphoid-view.svg|Subxiphoid view. Scan by Hannah Kopinski, Lindsay Davis and Matthew Riscinti, The POCUS Atlas, CC BY-NC 4.0, cropped with labels added.]] ^fig-echo-subxiphoid-view
+![[echo-subxiphoid-view.svg|Subxiphoid view. Scan by Hannah Kopinski, Lindsay Davis and Matthew Riscinti, The POCUS Atlas, CC BY-NC 4.0, cropped with labels added. Ribcage adapted from Servier Medical Art, CC BY 4.0.]] ^fig-echo-subxiphoid-view
 
 # Echocardiographic Measures of Left Ventricular Systolic Function
 - If all 4 measures (below) are normal, it is reasonable to grade the estimated left ventricular systolic function as normal (with LVEF > 55%)

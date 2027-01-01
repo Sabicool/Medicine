@@ -97,7 +97,7 @@ Also see: [[Shock]] for the management of undifferentiated shock
 - If no further fluid resuscitation can be provided and haemodynamics still suboptimal start pressors
 - Noradrenaline remains first choice
 - Vasopressin would be second line because it acts through the same Gq linked pathway as noradrenaline but uses a different receptor
-![[vasoactive-signalling.svg|How the vasoactive drugs signal in vascular smooth muscle and the cardiomyocyte]]
+![[vasoactive-signalling.svg|How the vasoactive drugs signal in vascular smooth muscle and the cardiomyocyte. Membrane and receptors adapted from Servier Medical Art, CC BY 4.0]]
 
 - Start vasopressors peripherally (e.g. with metaraminol) to avoid delaying initiation of vasopressors until central venous access is secured
 ## Assess Adequacy of Cardiac Output

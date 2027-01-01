@@ -1,0 +1,21 @@
+% Hypothalamic-pituitary-adrenal axis; skull and brain: Patrick J. Lynch, CC BY 2.5
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{endocrine-shapes}
+\begin{document}
+\begin{tikzpicture}
+\node at(1.9,7.3){\includegraphics[width=44mm]{lynch-skull-brain-sagittal.pdf}};\draw[cicmaccent,line width=.9pt](1.58,7.33)circle(.27);
+\draw[ld](1.66,7.59)--(5.15,8.3)(1.66,7.07)--(5.45,5.1);
+\hypopit{7.0,6.3}{1.0}
+\node[it,anchor=west]at(8.95,8.75){hypothalamus};\node[it,anchor=west]at(7.6,6.85){pituitary stalk};\node[it,anchor=west]at(8.3,5.6){posterior pituitary};\node[it,anchor=east,align=right]at(5.35,6.5){anterior\\pituitary};
+\node[hor](c)at(7.0,8.15){\textbf{CRH}};\node[hor](a)at(6.2,5.4){\textbf{ACTH}};
+\draw[st](c.south)..controls(6.98,7.2)and(6.95,6.5)..(a.north east);
+\node[it,anchor=east,align=right]at(5.95,7.2){portal veins};\draw[ld](5.95,7.15)--(6.88,6.95);
+\node[eff](s)at(7.0,10.0){Physiological or\\emotional stress};\draw[st](s)--(c);
+\node at(6.2,1.4){\servier{21mm}{adrenal-section}};\node[big]at(6.2,.1){Adrenal (zona fasciculata)};
+\node[hor](p)at(2.6,2.6){Steroid precursors};\node[hor](k)at(10.2,2.6){\textbf{Cortisol}};\draw[cv](p)--(k);\draw[st](a)--(6.2,2.65);
+\draw[inh](k.north)--(10.2,4.2)-|(6.75,5.1);
+\draw[inh](k.east)--(12.1,2.6)|-(c.east);
+\node[t,text=cicmaccent,anchor=west]at(12.2,5.4){negative\\feedback};
+\end{tikzpicture}
+\end{document}

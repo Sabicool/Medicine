@@ -14,7 +14,7 @@ tags:
 ## Invasive
 - A column of saline connects the blood in the artery to a transducer, which turns the pressure into an electrical signal ([[#^fig-arterial-line-system|Figure]])
 
-![[arterial-line-system.svg|The arterial line system, from catheter to monitor. Artery from Servier Medical Art, CC BY 4.0]] ^fig-arterial-line-system
+![[arterial-line-system.svg|The arterial line system, from catheter to monitor. Artery, fluid bag and monitor adapted from Servier Medical Art, CC BY 4.0]] ^fig-arterial-line-system
 
 - **Catheter:** usually 20G in the radial artery; axillary and femoral lines are longer (15 cm or more)
 - **Tubing:** short, stiff and filled with saline, so that little energy is lost between the artery and the transducer

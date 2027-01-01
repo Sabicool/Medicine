@@ -1,9 +1,10 @@
+% Membrane and receptors adapted from Servier Medical Art (smart.servier.com), CC BY 4.0
 % How the vasoactive drugs signal in vascular smooth muscle and the cardiomyocyte
 \documentclass[11pt, border=2mm]{standalone}
 \usepackage{cicm-figure}
 \begin{document}
 \begin{tikzpicture}[
-    rec/.style = {rounded corners=1mm, draw=cicmaccent, fill=cicmaccent, text=white, font=\small, minimum width=10mm, minimum height=7mm},
+    rec/.style = {yshift=0mm, rounded corners=1mm, draw=cicmaccent, fill=cicmaccent, text=white, font=\small, minimum width=9mm, minimum height=5mm},
     inh/.style = {rec, draw=cicmblue, fill=cicmblue},
     drug/.style = {font=\footnotesize, align=center},
     msg/.style = {font=\small, align=center, inner sep=1.5pt},
@@ -13,10 +14,11 @@
   \draw[fill=cicmbluetint, rounded corners=3mm] (7.6,-6.2) rectangle (14.8,0);
   \node[label, font=\small\itshape, anchor=south west] at (-0.1,-6.1) {vascular smooth muscle};
   \node[label, font=\small\itshape, anchor=south west] at (7.7,-6.1) {cardiomyocyte};
-  % smooth muscle
-  \node[rec] (a1) at (1.1,0) {$\alpha_1$};
-  \node[rec] (v1) at (3.0,0) {$V_1$};
-  \node[inh] (b2) at (5.45,0) {$\beta_2$};
+  \foreach \a/\b in {-.2/7.1,7.6/14.8}{\begin{scope}\clip(\a,-.34)rectangle(\b,.34);\fill[white](\a,-.34)rectangle(\b,.34);\fill[orange!22](\a,-.22)rectangle(\b,.22);\node[inner sep=0,anchor=west]at(\a,0){\includegraphics[width=75mm,height=6mm]{servier-bilayer.pdf}};\end{scope}}
+  \node at(1.1,0){{\includegraphics[height=17mm]{servier-gpcr.pdf}}};\node at(3.0,0){{\includegraphics[height=17mm]{servier-gpcr.pdf}}};\node at(5.45,0){{\includegraphics[height=17mm]{servier-gpcr.pdf}}};\node at(9.4,0){{\includegraphics[height=17mm]{servier-gpcr.pdf}}};
+  \node[rec] (a1) at (1.1,1.15) {$\alpha_1$};
+  \node[rec] (v1) at (3.0,1.15) {$V_1$};
+  \node[inh] (b2) at (5.45,1.15) {$\beta_2$};
   \node[drug, above=1.5mm of a1] {noradrenaline\\phenylephrine\\metaraminol};
   \node[drug, above=1.5mm of v1] {vasopressin\\terlipressin};
   \node[drug, above=1.5mm of b2] {adrenaline (low)\\dobutamine};
@@ -24,24 +26,24 @@
   \node[msg] (ip3) at (2.05,-2.6) {$\uparrow$ IP$_3$, DAG};
   \node[msg] (ca) at (2.05,-3.8) {$\uparrow$ Ca$^{2+}$};
   \node[result, text=cicmaccent] (con) at (2.05,-5.1) {Vasoconstriction};
-  \draw[->, cicmaccent] (a1.south) -- (gq); \draw[->, cicmaccent] (v1.south) -- (gq);
+  \draw[->, cicmaccent] (1.1,-.85) -- (gq); \draw[->, cicmaccent] (3.0,-.85) -- (gq);
   \draw[->] (gq)--(ip3); \draw[->] (ip3)--(ca); \draw[->] (ca)--(con);
   \node[msg] (gs) at (5.45,-1.4) {$G_s$};
   \node[msg] (camp) at (5.45,-2.6) {$\uparrow$ cAMP};
   \node[msg] (mlck) at (5.45,-3.8) {$\downarrow$ MLCK activity};
   \node[result, text=cicmblue] (dil) at (5.45,-5.1) {Vasodilation};
-  \draw[->, cicmblue] (b2)--(gs); \draw[->] (gs)--(camp); \draw[->] (camp)--(mlck); \draw[->] (mlck)--(dil);
+  \draw[->, cicmblue] (5.45,-.85)--(gs); \draw[->] (gs)--(camp); \draw[->] (camp)--(mlck); \draw[->] (mlck)--(dil);
   % heart
-  \node[rec] (b1) at (9.4,0) {$\beta_1$};
+  \node[rec] (b1) at (9.4,1.15) {$\beta_1$};
   \node[drug, above=1.5mm of b1] {noradrenaline, adrenaline\\dobutamine};
   \node[msg] (gs2) at (9.4,-1.4) {$G_s$};
   \node[msg] (camp2) at (9.4,-2.6) {$\uparrow$ cAMP};
   \node[msg] (pka) at (9.4,-3.8) {PKA: $\uparrow$ Ca$^{2+}$ entry};
   \node[result, text=cicmaccent] (ino) at (9.4,-5.1) {$\uparrow$ Inotropy, HR};
-  \draw[->, cicmaccent] (b1)--(gs2); \draw[->] (gs2)--(camp2); \draw[->] (camp2)--(pka); \draw[->] (pka)--(ino);
+  \draw[->, cicmaccent] (9.4,-.85)--(gs2); \draw[->] (gs2)--(camp2); \draw[->] (camp2)--(pka); \draw[->] (pka)--(ino);
   \node[msg] (amp) at (13.3,-2.6) {5$'$-AMP};
   \draw[->, cicmgrey] (camp2) -- node[above, font=\footnotesize, text=cicmink] (pde) {PDE3} (amp);
-  \node[drug] (mil) at (13.0,0.55) {milrinone};
+  \node[drug] (mil) at (13.0,0.75) {milrinone};
   \draw[-{Bar[width=3mm]}, cicmblue, thick] (mil.south) to[out=-90, in=90] (pde.north);
   \node[font=\footnotesize, align=center, text=cicmgrey!60!cicmink] at (12.7,-4.2) {PDE3 is in vessels too,\\so milrinone also dilates};
 \end{tikzpicture}

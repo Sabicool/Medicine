@@ -1,0 +1,30 @@
+% Hormonal regulation of intravascular volume and blood pressure; organs: Servier Medical Art (smart.servier.com), CC BY 4.0
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{endocrine-shapes}
+\begin{document}
+\begin{tikzpicture}
+\node[eff](lb)at(3.7,10.0){\dn \textbf{blood pressure}\\(low renal perfusion)};\node[eff,minimum width=56mm,minimum height=8mm](hb)at(9.2,10.0){\up \textbf{blood pressure}};
+\node[hor](o)at(1.1,8.0){Angiotensinogen};\node[hor](a1)at(1.1,5.4){Angiotensin I};\node[hor](a2)at(1.1,1.6){\textbf{Angiotensin II}};
+\node[enz](r)at(3.7,6.7){\textit{Renin}};\node[enz](ace)at(3.1,3.5){\textit{ACE}};
+\node at(.9,9.2){\servier{13mm}{liver}};\node at(3.1,4.7){\servier{14mm}{lungs}};
+\draw[cv](o)--(a1);\draw[cv](a1)--(a2);\draw[st](r)--(1.1,6.7);\draw[st](ace)--(1.1,3.5);\draw[st](lb)--(r);
+\node[eff,minimum width=26mm](v)at(7.3,6.7){Vasoconstriction};\node[eff,minimum width=26mm](w)at(10.9,6.7){\up \HtwoO\ reabsorption};
+\node[eff,align=left](t)at(8.9,4.0){\up \Na\ reabsorption (both)\\\up \bic\ reabsorption (angiotensin II)\\\up \K\ and \Hp\ secretion (aldosterone)\\\textit{so} \dn \textit{serum} \K\ \textit{and metabolic alkalosis}};
+\node[hor](al)at(7.0,1.6){\textbf{Aldosterone}};\node[hor](c)at(10.4,1.6){Cortisol};\node[hor](ac)at(15.0,1.6){ACTH};\node[hor](cr)at(15.0,3.1){CRH};\node[eff](s)at(15.0,4.45){Stress};
+\node[hor](ad)at(15.0,6.7){\textbf{ADH}};\node[eff](os)at(14.9,8.6){\up serum\\osmolality};\node[hor](an)at(12.9,4.0){ANP,\\BNP};
+\draw[st](a2)--(al);\draw[st](4.9,1.58)--(4.9,6.7)--(v.west);\draw[st](4.9,4.0)--(t.west);
+\draw[st](al)--(al|-t.south);\draw[st,dashed](c)--(c|-t.south);\draw[st](w|-t.north)--(w);
+\draw[st](v)--(v|-hb.south);\draw[st](w)--(w|-hb.south);
+\draw[st](ad)--(w);
+\draw[gap](10.5,7.7)--(13.0,7.7);\draw[st]($(ad.north west)+(.15,0)$)|-(8.0,7.7)--(8.0,7.0);
+\draw[st](os.south)--(os.south|-ad.north);\draw[st](lb.north)--++(0,.4)-|(16.1,6.7)--(ad.east);
+\draw[inh](hb.west)++(0,-.15)-|(5.4,7.1)--(4.75,7.1)|-(r.east);
+\draw[gap](12.9,9)--(12.9,5.2);\draw[st](hb.east)-|(12.9,4.5);\node[t,anchor=west,fill=white]at(12.15,10.25){cardiac stretch};
+\draw[inh](an)--(t);\draw[gap](10.3,5.65)--(11.5,5.65);\draw[inh](an.north west)++(.1,0)|-(7.3,5.65)--(v.south);
+\draw[st](s)--(cr);\draw[st](cr)--(ac);\draw[st](ac)--(c);\draw[st,dashed](ac.south)--++(0,-.65)-|(al.south);
+\draw[inh]($(c.north east)+(-.15,0)$)--($(c.north east)+(-.15,.38)$)-|(13.9,3.1)--(cr.west);\draw[inh]($(c.north east)+(-.15,.38)$)-|($(ac.north west)+(.15,0)$);
+\node at(12.9,3.02){\servier{9mm}{heart}};
+\node at(4.4,8.15){\servier{15mm}{kidney-adrenal}};\node at(8.7,1.82){\servier{12mm}{adrenal-section}};\node[it]at(8.75,2.6){adrenal};\node at(15.0,5.63){\servier{11mm}{brain}};
+\end{tikzpicture}
+\end{document}

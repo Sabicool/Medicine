@@ -1,0 +1,27 @@
+% Where each hormone acts on sodium, potassium and water; organs: Servier Medical Art (smart.servier.com), CC BY 4.0
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{endocrine-shapes}
+\begin{document}
+\begin{tikzpicture}
+\fill[cicmaccenttint,draw=cicmaccent,rounded corners=.8mm](3.8,7.6)rectangle(11.4,8.7);\node[big]at(7.55,8.15){Blood};
+\fill[tub!70,draw=tubd,rounded corners=.8mm](3.8,2.5)rectangle(11.4,3.5);\node[big]at(7.55,3.0){Renal tubule};
+\node at(1.2,8.15){\servier{23mm}{small-intestine}};\node[big]at(1.2,6.65){Gut};
+\draw[cv](2.45,8.0)--node[above,t]{\Na, \K,\\\HtwoO}(3.8,8.0);
+\node at(1.35,3.6){\servier{28mm}{kidney}};\node[big]at(1.35,1.85){Kidney};
+\draw[ld](1.9,3.6)--(3.75,3.45)(1.9,3.0)--(3.75,2.55);
+\draw[cv](4.2,7.6)--(4.2,3.5);\node[t,anchor=east]at(4.1,5.6){filtration\\\Na, \K,\\\HtwoO};
+\draw[cv](6.65,3.5)--(6.65,7.6);\draw[cv](9.75,7.6)--(9.75,3.5);\draw[cv](11.0,3.5)--(11.0,7.6);
+\node[big,fill=white]at(6.65,4.5){\Na};\node[big,fill=white]at(9.75,4.5){\K};\node[big,fill=white]at(11.0,4.5){\HtwoO};
+\node[hor](an)at(5.4,6.0){ANP,\\BNP};\node[hor,minimum width=19mm](a2)at(8.2,6.85){Angiotensin II};\node[hor,minimum width=19mm](al)at(8.2,5.65){Aldosterone\\(and cortisol)};\node[hor](ad)at(12.3,6.25){ADH};
+\draw[inh](an)--(6.65,6.0);\draw[st](a2)--(6.65,6.85);\draw[st](al)--(6.65,5.65);\draw[st](al)--(9.75,5.65);\draw[st](ad)--(11.0,6.25);
+\node[it,anchor=east]at(6.55,3.85){reabsorbed};\node[it,anchor=east]at(9.65,3.85){secreted};\node[it,anchor=west]at(11.1,3.85){reabsorbed, following \Na};
+\draw[cv](11.4,3.0)--(12.9,3.0)node[right,t]{urine};
+\begin{scope}[shift={(14.3,8.15)}]\node[inner sep=0]at(0,0){\servier{24mm}{cell-cuboidal}};\node[inner sep=0]at(.2,-.3){\servier{10mm}{nucleus}};\node[t]at(-.05,.72){high \K};\end{scope}
+\node[big]at(14.3,6.4){Intracellular\\space};
+\draw[cv](11.4,8.45)--(13.15,8.45);\draw[cv](13.15,7.8)--(11.4,7.8);\node[t]at(12.27,8.12){\K};
+\node[hor](ins)at(12.2,9.8){Insulin,\\catecholamines};\draw[st](ins)--(12.2,8.5);
+\foreach\x/\h/\b in{2.5/Angiotensin II/{\up volume, \up BP},7.75/Aldosterone/{\up volume, \up BP, \dn serum \K},13.0/ADH/{\up volume, \up BP, \dn serum \Na}}\node[eff,minimum width=46mm]at(\x,.75){\textbf{\h}\\\b};
+\draw[st](1.2,10.0)--(2.1,10.0)node[right,t]{stimulates};\draw[inh](4.4,10.0)--(5.3,10.0)node[right,t]{inhibits};
+\end{tikzpicture}
+\end{document}

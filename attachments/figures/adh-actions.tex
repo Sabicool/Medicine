@@ -1,0 +1,19 @@
+% Antidiuretic hormone: triggers, release and effects; skull and brain: Patrick J. Lynch, CC BY 2.5; organs: Servier Medical Art (smart.servier.com), CC BY 4.0
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{endocrine-shapes}
+\begin{document}
+\begin{tikzpicture}
+\hypopit{7.3,6.1}{1.0}
+\node at(2.1,7.1){\includegraphics[width=44mm]{lynch-skull-brain-sagittal.pdf}};\draw[cicmaccent,line width=.9pt](1.78,7.13)circle(.27);\draw[ld](1.86,7.39)--(5.45,8.1)(1.86,6.87)--(5.75,4.9);
+\foreach\x/\y/\e in{6.1/7.85/7.6,6.6/8.15/7.85,7.1/7.95/8.05}{\draw[cicmblue,line width=.8pt](\x,\y)..controls(\x,7.3)and(7.4,7.2)..(7.44,6.45)..controls(7.46,5.9)..(\e,5.2);\fill[cicmblue](\x,\y)circle(.1);\fill[cicmblue](\e,5.2)circle(.07);}
+\node[hor](m)at(8.2,8.0){\textbf{ADH} made};\node[it]at(7.3,9.15){hypothalamus};
+\node[it,anchor=west]at(8.4,5.85){posterior\\pituitary};\node[it,text=cicmink]at(6.55,5.3){anterior\\pituitary};
+\node[hor](r)at(7.8,3.9){\textbf{ADH} released};\draw[cv](7.8,4.72)--(r);
+\node[eff,minimum width=34mm](o)at(13.7,9.0){\up serum osmolality};\node[eff,minimum width=34mm](b)at(13.7,8.0){\dn blood pressure};\node[hor,minimum width=34mm](a)at(13.7,7.0){Angiotensin II};
+\draw[draw=cicmblue,line width=.9pt](o.west)--(11.4,9.0)--(11.4,7.0)--(a.west)(b.west)--(11.4,8.0);\draw[st](11.45,8.0)--(m.east);
+\node at(3.1,1.35){\servier{28mm}{kidney}};\node at(11.4,1.45){\servier{25mm}{artery}};
+\node[eff](k)at(6.1,1.1){\up \HtwoO\ reabsorption\\in late distal tubule\\and collecting duct};\node[eff](v)at(14.2,1.1){Systemic\\vasoconstriction};
+\draw[st](r.west)-|node[pos=.75,left,t]{V2 receptors}(3.0,2.85);\draw[st](r.east)-|node[pos=.75,right,t]{V1 receptors}(11.0,2.75);
+\end{tikzpicture}
+\end{document}

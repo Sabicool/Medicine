@@ -1,10 +1,11 @@
+% Ribcage adapted from Servier Medical Art (smart.servier.com), CC BY 4.0
 % Apical four chamber view. Scan: The POCUS Atlas, CC BY-NC 4.0
 \documentclass[11pt, border=2mm]{standalone}
 \usepackage{cicm-figure}
 \usepackage{echo-shapes}
 \begin{document}
 \begin{tikzpicture}
-\begin{scope}[shift={(0,0)},scale=1]\clip(-2.15,1.25)rectangle(2.5,5.75);\echoChest \echoProbe{(1.55,2.85)}{0}\end{scope}
+\begin{scope}[shift={(0,0)},scale=1]\clip(-2.5,1.2)rectangle(2.62,5.95);\echoChest \echoProbe{(1.52,3.42)}{0}\end{scope}
 \echoNote{0.1,1.1}{point of maximal impulse,\\marker toward 3 o'clock}\begin{scope}[shift={(4.8,1.15)},scale=0.9]\echoAfour{ed}\node[ch]at(-.75,2.4){RV};\node[ch]at(.85,2.75){LV};\node[ch]at(-.85,1.0){RA};\node[ch]at(.85,1.0){LA};\echoSector{.35,4.7}{4.7}\end{scope}
 \echoScan{7.9}{1.25}{echo-scan-a4c-ed.png}{4.3}{4.5}{\node[sc]at(0.36,0.6){RV};\node[sc]at(0.62,0.6){LV};\node[sc]at(0.38,0.29){RA};\node[sc]at(0.64,0.27){LA};\node[sc]at(0.24,0.8){septum};\draw[->,white,line width=.7pt](.34,.78)--(.46,.7);\node[sc]at(0.86,0.38){mitral};\draw[->,white,line width=.7pt](.79,.38)--(.68,.4);}
 \end{tikzpicture}

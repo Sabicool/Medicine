@@ -1,10 +1,11 @@
+% Ribcage adapted from Servier Medical Art (smart.servier.com), CC BY 4.0
 % The four focused cardiac windows. Colourised scans: The POCUS Atlas, CC BY-NC 4.0
 \documentclass[11pt, border=2mm]{standalone}
 \usepackage{cicm-figure}
 \usepackage{echo-shapes}
 \begin{document}
 \begin{tikzpicture}
-\begin{scope}[shift={(7.4,.4)}]\echoChest\echoProbe{(.66,3.95)}{150}\echoProbe{(1.55,2.85)}{0}\echoProbe{(0,1.95)}{0}\node[circle,fill=cicmink,text=white,font=\scriptsize\bfseries,inner sep=1.4pt]at(1.25,4.05){1, 2};\node[circle,fill=cicmink,text=white,font=\scriptsize\bfseries,inner sep=1.4pt]at(1.5,2.42){3};\node[circle,fill=cicmink,text=white,font=\scriptsize\bfseries,inner sep=1.4pt]at(-0.62,1.95){4};\end{scope}
+\begin{scope}[shift={(7.4,.4)}]\echoChest\echoProbe{(.66,3.76)}{150}\echoProbe{(1.6,3.42)}{0}\echoProbe{(0,1.95)}{0}\node[circle,fill=cicmink,text=white,font=\scriptsize\bfseries,inner sep=1.4pt]at(1.27,3.98){1, 2};\node[circle,fill=cicmink,text=white,font=\scriptsize\bfseries,inner sep=1.4pt]at(1.62,2.98){3};\node[circle,fill=cicmink,text=white,font=\scriptsize\bfseries,inner sep=1.4pt]at(-0.62,1.95){4};\end{scope}
 \node[font=\footnotesize]at(1.85,-.15){\tikz[baseline=-.6ex]\node[circle,fill=cicmink,text=white,font=\scriptsize\bfseries,inner sep=1.4pt]{1};\enspace Parasternal long axis};\begin{scope}[shift={(1.85,-3.3)},scale=.64]\echoPlax{open}\node[ch]at(-.1,3.25){RV};\node[ch]at(-1.1,1.65){LV};\node[ch]at(1.45,1.55){LA};\node[ch,rotate=23]at(1.5,2.83){aorta};\end{scope}\echoScan{0.0}{-6.7}{echo-scan-col-plax.png}{3.7}{2.95}{\node[sc]at(0.55,0.8){RV};\node[sc]at(0.33,0.5){LV};\node[sc]at(0.72,0.4){LA};}
 \node[font=\footnotesize]at(5.7,-.15){\tikz[baseline=-.6ex]\node[circle,fill=cicmink,text=white,font=\scriptsize\bfseries,inner sep=1.4pt]{2};\enspace Parasternal short axis};\begin{scope}[shift={(5.95,-3.3)},scale=.64]\echoPsax{1.25}{.85}\node[ch]at(-1.15,2.25){RV};\node[ch]at(.35,1.85){LV};\end{scope}\echoScan{3.85}{-6.7}{echo-scan-col-psax.png}{3.7}{2.95}{\node[sc]at(0.5,0.57){LV};}
 \node[font=\footnotesize]at(9.55,-.15){\tikz[baseline=-.6ex]\node[circle,fill=cicmink,text=white,font=\scriptsize\bfseries,inner sep=1.4pt]{3};\enspace Apical four chamber};\begin{scope}[shift={(9.55,-3.5)},scale=.64]\echoAfour{ed}\node[ch]at(-.75,2.4){RV};\node[ch]at(.85,2.75){LV};\node[ch]at(-.85,1.0){RA};\node[ch]at(.85,1.0){LA};\end{scope}\echoScan{7.700000000000001}{-6.7}{echo-scan-col-a4c.png}{3.7}{2.95}{\node[sc]at(0.28,0.6){RV};\node[sc]at(0.61,0.62){LV};\node[sc]at(0.35,0.3){RA};\node[sc]at(0.63,0.33){LA};}

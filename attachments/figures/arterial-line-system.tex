@@ -1,12 +1,13 @@
+% Artery, fluid bag and monitor adapted from Servier Medical Art (smart.servier.com), CC BY 4.0
 % The arterial line measuring system, from catheter to monitor
 \documentclass[11pt, border=2mm]{standalone}
 \usepackage{cicm-figure}
 \begin{document}
 \begin{tikzpicture}[tube/.style={line width=2pt, cicmgrey}, stiff/.style={line width=2.4pt, cicmaccent}, tag/.style={font=\footnotesize, align=center}]
-  \draw[fill=cicmbluetint, rounded corners=2mm] (0,3.2) rectangle (1.8,5.8);
-  \node[label, align=center] at (0.9,4.6) {0.9\%\\saline};
+  \node[inner sep=0,rotate=-17] at (.75,4.65) {\includegraphics[height=31mm]{servier-fluid-bag.pdf}};
+  \node[font=\footnotesize\bfseries, align=center] at (0.7,4.75) {0.9\%\\saline};
   \node[tag, anchor=west] at (2.0,5.1) {pressure bag at 300 mmHg\\slow continuous flush};
-  \draw[tube] (0.9,3.2) -- (0.9,1.2) -- (3.1,1.2);
+  \draw[tube] (0.97,3.1) -- (0.97,1.2) -- (3.1,1.2);
   \node[accent box, minimum width=31mm, minimum height=17mm] (tr) at (4.65,1.2) {\textbf{Transducer}\\{\footnotesize diaphragm and strain}\\{\footnotesize gauge (Wheatstone)}};
   \node[tag] (ff) at (3.4,3.0) {fast flush valve};
   \draw[thin,->] (ff.south) -- (3.75,2.12);
@@ -20,10 +21,10 @@
   \draw[thin, dashed, cicmblue] (3.0,-0.35) -- (6.4,-0.35);
   \draw[thin,->,cicmblue] (4.65,-0.3) -- (4.65,0.3);
   \node[tag, text=cicmblue, anchor=north] at (4.65,-0.45) {level at the phlebostatic axis\\(4th ICS, mid-axillary line)};
-  \draw[rounded corners=1mm, fill=cicmpaper] (8.2,3.6) rectangle (12.2,5.8);
-  \draw[thick, cicmaccent] plot[smooth, tension=0.5] coordinates {(8.4,4.1)(8.5,4.7)(8.65,5.3)(8.85,4.8)(8.95,4.75)(9.3,4.25)(9.6,4.1)(9.7,4.7)(9.85,5.3)(10.05,4.8)(10.15,4.75)(10.5,4.25)(10.8,4.1)(10.9,4.7)(11.05,5.3)(11.25,4.8)(11.35,4.75)(11.7,4.25)(12.0,4.1)};
-  \node[tag] at (10.2,6.05) {monitor: amplifies, filters, displays};
-  \draw[cicmink] (4.65,2.05) -- (4.65,3.9) -- (8.2,3.9);
+  \node[inner sep=0] at (10.2,5.05) {\includegraphics[width=34mm,trim=30 166 216 8,clip]{servier-pressure-monitor.pdf}};\fill[cicmink!92!black,rounded corners=.6mm](8.95,4.46)rectangle(11.37,6.7);
+  \draw[thick, cicmaccent!60!white, shift={(3.926,.55)},xscale=.61,yscale=1.1] plot[smooth, tension=0.5] coordinates {(8.4,4.1)(8.5,4.7)(8.65,5.3)(8.85,4.8)(8.95,4.75)(9.3,4.25)(9.6,4.1)(9.7,4.7)(9.85,5.3)(10.05,4.8)(10.15,4.75)(10.5,4.25)(10.8,4.1)(10.9,4.7)(11.05,5.3)(11.25,4.8)(11.35,4.75)(11.7,4.25)(12.0,4.1)};
+  \node[tag] at (10.2,7.5) {monitor: amplifies, filters, displays};
+  \draw[cicmink] (4.65,2.05) -- (4.65,3.9) -- (8.4,3.9);
   \node[tag, anchor=south] at (6.4,3.9) {electrical signal};
 \end{tikzpicture}
 \end{document}

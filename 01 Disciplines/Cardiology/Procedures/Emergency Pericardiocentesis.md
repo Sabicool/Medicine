@@ -61,7 +61,7 @@ date: 2026-07-10
 3. Drape the area
 4. Use local anaesthetic if time permits
 
-![[pericardiocentesis-approaches.svg|Subxiphoid and parasternal approaches, each with its ultrasound view. Scans from Blanco et al., Ultrasound Journal 2022, CC BY 4.0, cropped.]] ^fig-pericardiocentesis-approaches
+![[pericardiocentesis-approaches.svg|Subxiphoid and parasternal approaches, each with its ultrasound view. Scans from Blanco et al., Ultrasound Journal 2022, CC BY 4.0, cropped. Ribcage adapted from Servier Medical Art, CC BY 4.0.]] ^fig-pericardiocentesis-approaches
 
 ## Sub-Xiphoid Approach
 1. Consider raising the head by 30-45 degrees

@@ -39,7 +39,7 @@ aliases:
 - $\beta_1$ and $\beta_2$ are both $G_s$-coupled and raise cAMP. In the heart that means more $\ce{Ca^2+}$ entry and more contractility, but in vascular smooth muscle it means relaxation
 - Milrinone raises cAMP without a receptor, by blocking its breakdown by PDE3. Hence it still works when $\beta$ receptors are downregulated, and it dilates as well
 
-![[vasoactive-signalling.svg|How the vasoactive drugs signal in vascular smooth muscle and the cardiomyocyte]] ^fig-vasoactive-signalling
+![[vasoactive-signalling.svg|How the vasoactive drugs signal in vascular smooth muscle and the cardiomyocyte. Membrane and receptors adapted from Servier Medical Art, CC BY 4.0]] ^fig-vasoactive-signalling
 
 > [!card]- Why does a rise in cAMP increase contractility in the heart but relax vascular smooth muscle?
 > In the cardiomyocyte PKA increases $\ce{Ca^2+}$ entry. In vascular smooth muscle it reduces myosin light chain kinase activity, so the muscle relaxes.
@@ -68,7 +68,7 @@ aliases:
 - **Direct-acting (noradrenaline, adrenaline, phenylephrine):** can be used, but the response can be exaggerated from receptor hypersensitivity, so start low and titrate
 - Linezolid also inhibits MAO
 
-![[maoi-sympathomimetics.svg|Indirect sympathomimetics with and without an MAO inhibitor]] ^fig-maoi-sympathomimetics
+![[maoi-sympathomimetics.svg|Indirect sympathomimetics with and without an MAO inhibitor. Nerve terminal, vesicle and receptor adapted from Servier Medical Art, CC BY 4.0]] ^fig-maoi-sympathomimetics
 
 > [!card]- Why can metaraminol cause a hypertensive crisis in a patient on an MAO inhibitor, and what do you use instead?
 > Noradrenaline builds up in the nerve terminal when MAO is blocked, and metaraminol displaces it. Use a direct-acting drug such as noradrenaline, starting low and titrating.

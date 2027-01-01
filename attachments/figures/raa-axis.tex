@@ -1,0 +1,22 @@
+% Renin-angiotensin-aldosterone axis; organs: Servier Medical Art (smart.servier.com), CC BY 4.0
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{endocrine-shapes}
+\begin{document}
+\begin{tikzpicture}
+\node at(1.7,6.15){\servier{24mm}{liver}};\node[big]at(1.7,7.7){Liver};
+\node at(5.1,8.1){\servier{30mm}{kidney}};\node[big]at(6.5,9.3){Kidney};
+\node at(10.45,8.1){\servier{29mm}{lungs}};\node[big]at(12.6,9.3){Lungs};
+\node[eff](p)at(1.7,9.3){\dn renal perfusion\\pressure};
+\node[hor,minimum width=25mm](o)at(1.7,4.2){Angiotensinogen};\node[hor,minimum width=22mm](a1)at(7.75,4.2){Angiotensin I};\node[hor,minimum width=23mm](a2)at(13.6,4.2){\textbf{Angiotensin II}};
+\draw[ld](1.7,5.1)--(o);
+\node[enz](r)at(4.8,5.75){\textit{Renin}};\node[enz](ace)at(10.45,5.75){\textit{Angiotensin converting}\\\textit{enzyme (ACE)}};
+\draw[st](p.east)--(4.45,9.3);
+\draw[ld](4.8,6.7)--(r);\draw[ld](10.45,6.62)--(ace);
+\draw[cv](o)--(a1);\draw[cv](a1)--(a2);\draw[st](r)--(4.8,4.25);\draw[st](ace)--(10.45,4.25);
+\node at(10.55,1.0){\servier{21mm}{adrenal-section}};\node[big]at(10.55,-.25){Adrenal (zona glomerulosa)};
+\node[hor,minimum width=25mm](s)at(7.6,2.2){Steroid precursors};\node[hor,minimum width=23mm](al)at(13.6,2.2){\textbf{Aldosterone}};
+\draw[cv](s)--(al);\draw[st](a2.south west)to[out=-130,in=90](10.55,2.25);
+\foreach\y/\k/\l in{1.9/eff/trigger,1.1/enz/{\itshape enzyme},.3/hor/hormone or precursor}\node[\k,minimum width=36mm]at(1.9,\y){\l};
+\end{tikzpicture}
+\end{document}

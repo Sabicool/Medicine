@@ -5,7 +5,7 @@ date: 2025-05-28
 - **Penetrating** abdominal trauma: begin with a cardiac view
 - **Respiratory** **distress**: begin with a thoracic view
 
-![[efast-views.svg|The eFAST views, and where to start. The arrow shows the direction of the probe marker.]] ^fig-efast-views
+![[efast-views.svg|The eFAST views, and where to start. The arrow shows the direction of the probe marker. Ribcage adapted from Servier Medical Art, CC BY 4.0.]] ^fig-efast-views
 
 # RUQ View
 - Orientate probe indicator towards the patient's head

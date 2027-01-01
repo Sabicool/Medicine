@@ -1,0 +1,58 @@
+% Actions of the renin-angiotensin-aldosterone axis along the nephron; nephron, renal corpuscle, cells, membrane and transporter: Servier Medical Art (smart.servier.com), CC BY 4.0
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{endocrine-shapes}
+\begin{document}
+\begin{tikzpicture}
+\tikzset{ion/.style={cv,line width=.9pt},pan/.style={draw=cicmink!45,line width=.6pt,rounded corners=2.5mm},zl/.style={draw=cicmink!50,line width=.5pt}}
+\node[inner sep=0,anchor=north west]at(2.3,14.2){\servier{86mm}{nephron}};\fill[white](4.01,12.85)circle(.1);
+% glomerulus close-up
+\draw[zl](2.45,12.75)--(.6,11.75)(3.45,12.5)--(3.7,11.75);
+\draw[pan,fill=white](-.3,7.15)rectangle(4.85,11.75);
+\node[inner sep=0]at(2.35,9.55){\reflectbox{\servier{36mm}{renal-corpuscle}}};
+\foreach\x/\y in{.72/9.42,1.0/9.56,1.27/9.72}{\draw[cicmblue,fill=cicmbluetint,rounded corners=.4mm,line width=.6pt](\x-.14,\y-.13)rectangle(\x+.14,\y+.13);\fill[cicmblue](\x,\y)circle(.05);}
+\node[it,anchor=west]at(1.45,11.3){efferent arteriole};\node[it,anchor=west]at(-.25,10.45){afferent};
+\node[it,anchor=north west]at(-.25,9.2){granular\\cells};
+\node[enz,inner sep=1mm](re)at(.55,7.6){\textit{Renin}};\draw[st](.95,9.35)--(.95,7.95);
+\node[eff](tr)at(1.5,6.1){\dn perfusion pressure\\\up $\beta_1$ stimulation};\draw[st](tr.north-|re)--(re);
+\node[it]at(3.1,14.45){glomerulus};
+% proximal tubule
+\node[hor](a2)at(5.15,15.3){Angiotensin II};\draw[st](a2)--(5.15,13.65);\node[it,anchor=west]at(5.3,14.2){proximal tubule};
+\draw[ion](5.42,12.55)--(4.75,12.55)node[left,t,inner sep=.3mm]{\Na};\draw[ion](5.42,12.15)--(4.75,12.15)node[left,t,inner sep=.3mm]{\bic};
+% distal convoluted tubule
+\draw[ion](7.3,13.0)--(8.0,13.0)node[right,t]{\Na};\draw[ion](7.3,12.6)--(8.0,12.6)node[right,t]{Cl$^-$};
+\node[it,anchor=west,align=left]at(7.35,13.75){distal convoluted tubule};
+\node[it]at(4.5,5.9){loop of Henle};
+\draw[cv,draw=cicmink!70](7.95,5.75)--(7.95,5.0)node[below,t]{to the ureter};
+% thick ascending limb close-up
+\draw[zl](6.02,9.5)circle(.2);\draw[zl](6.12,9.32)..controls(6.7,8.3)and(6.9,6.5)..(6.45,4.75);
+\draw[pan,fill=tub!35](-.3,1.45)rectangle(6.9,4.75);\begin{scope}\clip[rounded corners=2.5mm](-.3,1.45)rectangle(6.9,4.75);\fill[cicmbluetint!70](-.3,1.45)rectangle(6.9,2.9);\fill[orange!22](-.3,2.68)rectangle(6.9,3.12);
+\node[inner sep=0]at(.9,2.9){\includegraphics[width=52mm]{servier-bilayer.pdf}};\node[inner sep=0]at(6.05,2.9){\includegraphics[width=52mm]{servier-bilayer.pdf}};\end{scope}
+\draw[pan](-.3,1.45)rectangle(6.9,4.75);
+\node[inner sep=0]at(3.3,2.9){\servier{13mm}{cotransporter}};
+\foreach\x/\c/\l in{2.1/cNa/\Na,2.9/cCl/Cl$^-$,3.7/cCl/Cl$^-$,4.5/cK/\K}{\ion{\x,3.95}{\c}\node[t,anchor=south,inner sep=.4mm]at(\x,4.08){\l};}
+\draw[ion](3.3,3.75)--(3.3,1.95);\foreach\x/\c in{2.85/cNa,3.15/cCl,3.45/cCl,3.75/cK}{\ion{\x,1.75}{\c}}
+\node[it,anchor=west]at(-.2,4.4){lumen};\node[it,anchor=west]at(-.2,1.8){tubular cell};\node[it,anchor=west,align=left]at(4.75,2.15){Na$^+$/K$^+$/2Cl$^-$\\cotransporter};
+\node[it,anchor=north]at(3.3,1.4){thick ascending limb};
+% collecting duct cells
+\draw[zl](8.4,9.6)--(9.5,12.6)(8.35,7.6)--(9.5,5.6);
+\begin{scope}\clip[rounded corners=2.5mm](9.5,5.3)rectangle(16,12.9);\fill[tub!60](9.5,5.3)rectangle(10.75,12.9);\fill[white](10.75,5.3)rectangle(13.4,12.9);\fill[cicmaccenttint!75](13.4,5.3)rectangle(16,12.9);\end{scope}
+\draw[pan](9.5,5.3)rectangle(16,12.9);\node[it]at(10.1,12.55){lumen};\node[it]at(14.9,12.55){blood};
+\node[inner sep=0]at(12.05,10.6){\rotatebox{90}{\resizebox{23mm}{27mm}{\servier{20mm}{cell-cuboidal}}}};
+\node[inner sep=0]at(11.95,7.75){\rotatebox{90}{\resizebox{21mm}{29.5mm}{\servier{20mm}{cell-microvilli}}}};
+\node[t,font=\footnotesize\bfseries]at(12.05,12.05){principal cell};\node[t,font=\footnotesize\bfseries]at(12.05,9.1){intercalated cell};
+\node[inner sep=0]at(11.75,10.6){\servier{8mm}{nucleus}};\node[inner sep=0]at(11.75,7.75){\servier{7mm}{nucleus}};
+\foreach\x/\y/\r in{12.75/8.15/15,12.75/7.3/-15,11.1/7.72/80}\node[inner sep=0,rotate=\r]at(\x,\y){\servier{3mm}{mitochondrion}};
+\draw[ion](10.25,11.35)node[left,t,inner sep=.3mm]{\Na}--(14.2,11.35);\draw[ion](14.2,9.85)node[right,t]{\K}--(10.1,9.85);
+\draw[ion](14.2,8.5)node[right,t]{\Hp}--(10.1,8.5);\draw[ion](10.25,7.0)node[left,t,inner sep=.3mm]{\K}--(14.2,7.0);
+\node[hor,inner sep=1.1mm](al)at(14.9,10.6){Aldosterone};\draw[st](al)--(12.2,10.6);
+\node[hor,inner sep=1.1mm](al2)at(14.9,7.75){Aldosterone};\draw[st](al2)--(12.15,7.75);
+\node[eff,inner sep=1.1mm](hk)at(14.75,5.9){\dn serum \K};\draw[st](hk.west)-|(12.05,6.7);
+\node[it]at(12.75,13.2){late distal tubule and collecting duct};
+% summary
+\begin{scope}[yshift=-2mm]
+\node[eff](f1)at(1.1,0){Low renal\\perfusion pressure};\node[enz](f2)at(4.2,0){\up \textit{renin}};\node[hor](f3)at(7.15,0){\up angiotensin II\\and aldosterone};\node[eff](f4)at(10.35,0){\up \Na\ and \HtwoO\\reabsorption};\node[eff](f5)at(14.0,0){\up blood pressure};\node[eff](f6)at(14.0,-1.25){\up serum pH, \dn serum \K};
+\draw[cv](f1)--(f2);\draw[cv](f2)--(f3);\draw[cv](f3)--(f4);\draw[cv](f4)--(f5);\draw[cv](f3.south)|-(f6.west);
+\end{scope}
+\end{tikzpicture}
+\end{document}

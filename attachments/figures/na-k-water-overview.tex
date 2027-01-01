@@ -1,0 +1,31 @@
+% How the gut, kidneys, cells and hormones set sodium, potassium and water; organs: Servier Medical Art (smart.servier.com), CC BY 4.0
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{endocrine-shapes}
+\begin{document}
+\begin{tikzpicture}
+\fill[cicmaccenttint!60,rounded corners=3mm](0,2.9)rectangle(4.7,7.5);
+\fill[cicmbluetint!80,rounded corners=3mm](10.8,2.9)rectangle(15.5,7.5);
+\fill[cicmpaper!80,rounded corners=3mm](4.6,-1.7)rectangle(10.9,2.3);
+\fill[sagetint,rounded corners=3mm](5.0,8.2)rectangle(10.5,10.0);
+\draw[cicmink!60,rounded corners=2mm,fill=white](6.1,2.95)rectangle(9.4,7.45);
+\node[it]at(7.75,7.1){blood and ECF};
+\node[bx,minimum width=25mm,minimum height=9mm,fill=cicmochre!25,draw=cicmochre,font=\small]at(7.75,6.15){Sodium};
+\node[bx,minimum width=25mm,minimum height=9mm,fill=cicmsage!25,draw=cicmsage,font=\small]at(7.75,4.95){Potassium};
+\node[bx,minimum width=25mm,minimum height=9mm,fill=cicmblue!25,draw=cicmblue,font=\small]at(7.75,3.75){Water};
+\node at(2,5.0){\servier{23mm}{small-intestine}};\node[big]at(.8,7.05){Gut};
+\draw[cv](2,8.2)node[above,t]{food and drink}--(2,6.25);\draw[cv](2,3.75)--(2,2.3)node[below,t]{faeces};
+\draw[cv](3.35,5.35)--node[above,t,pos=.45]{absorption}(6.1,5.35);\draw[cv](6.1,4.65)--node[below,t,pos=.55]{secretion}(3.35,4.65);
+\begin{scope}[shift={(13.75,5.0)}]\node[inner sep=0]at(0,0){\servier{24mm}{cell-cuboidal}};\node[inner sep=0]at(.2,-.3){\servier{10mm}{nucleus}};\node[t]at(-.05,.72){high \K};\end{scope}
+\node[big]at(13.15,7.05){Intracellular space};
+\draw[cv](9.4,5.35)--node[above,t]{\K\ and \HtwoO}(12.55,5.35);\draw[cv](12.55,4.65)--node[below,t]{shifts}(9.4,4.65);
+\node at(7.75,-.3){\servier{24mm}{kidney}};\node[big]at(5.6,-1.25){Kidneys};
+\draw[cv](6.9,2.95)--(6.9,1.05);\node[t,anchor=east]at(6.8,1.7){filtration};
+\draw[cv](7.75,1.05)--(7.75,2.95);\node[t,anchor=west]at(7.8,1.25){reabsorption};
+\draw[cv](8.85,2.95)--(8.85,1.6);\node[t,anchor=west]at(8.95,1.9){\K\ secretion};
+\draw[cv](8.3,-1.35)--(11.6,-1.35)node[right,t]{urine};
+\node at(6.45,9.1){\servier{15mm}{adrenal-section}};\node[t,anchor=west]at(7.55,9.1){{\small\bfseries Hormones}\\set how much moves};
+\draw[st](5.0,9.1)-|(4.35,5.8);\draw[st](10.5,9.1)-|(10.98,5.85);
+\draw[st](5.45,8.2)--(5.45,2.3);
+\end{tikzpicture}
+\end{document}

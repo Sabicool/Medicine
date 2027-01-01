@@ -22,7 +22,7 @@ tags:
 
 ![[rush-flowchart.svg|Working through undifferentiated shock with the RUSH exam.]] ^fig-rush-flowchart
 
-![[rush-scan-sites.svg|Where to place the probe for the RUSH exam. The arrow shows the direction of the probe marker.]] ^fig-rush-scan-sites
+![[rush-scan-sites.svg|Where to place the probe for the RUSH exam. The arrow shows the direction of the probe marker. Ribcage adapted from Servier Medical Art, CC BY 4.0.]] ^fig-rush-scan-sites
 
 | | Cardiogenic | Hypovolaemic | Distributive | Obstructive |
 | --- | --- | --- | --- | --- |
