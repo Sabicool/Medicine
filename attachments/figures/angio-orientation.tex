@@ -1,0 +1,9 @@
+% LAO and RAO compared. Scans adapted from Karlsson 2026, CC BY
+\documentclass[11pt,border=2mm]{standalone}
+\usepackage{cicm-figure}
+\usepackage{angio-shapes}
+\begin{document}
+\begin{tikzpicture}
+\node[font=\small\bfseries,anchor=base]at(2.700,8.490){RAO: camera to the right};\begin{scope}[shift={(2.70,6.59)},scale=.78]\carmEnd{-30}\node[font=\footnotesize]at(-1.45,-1.6){R};\node[font=\footnotesize]at(1.45,-1.6){L};\end{scope}\node[inner sep=0,anchor=south west]at(0.00,0){\includegraphics[width=5.400cm,height=4.49cm,trim=0 0 0 0,clip]{angio-scan-I.jpg}};\fill[cicmochre,opacity=.28](0.000,0)rectangle(1.107,4.490);\node[font=\footnotesize\bfseries,fill=white,fill opacity=.85,text opacity=1,inner sep=1.5pt,rounded corners=.5mm]at(0.553,.35){spine};\node[font=\small,align=center,anchor=north]at(2.70,-.1){spine on the \textbf{left} of the image\\heart looks oblong};\node[font=\small\bfseries,anchor=base]at(10.300,8.490){LAO: camera to the left};\begin{scope}[shift={(10.30,6.59)},scale=.78]\carmEnd{45}\node[font=\footnotesize]at(-1.45,-1.6){R};\node[font=\footnotesize]at(1.45,-1.6){L};\end{scope}\node[inner sep=0,anchor=south west]at(7.60,0){\includegraphics[width=5.400cm,height=4.49cm,trim=0 0 0 0,clip]{angio-scan-G.jpg}};\fill[cicmochre,opacity=.28](10.165,0)rectangle(12.082,4.490);\node[font=\footnotesize\bfseries,fill=white,fill opacity=.85,text opacity=1,inner sep=1.5pt,rounded corners=.5mm]at(11.123,.35){spine};\node[font=\small,align=center,anchor=north]at(10.30,-.1){spine on the \textbf{right} of the image\\heart looks like a ball};
+\end{tikzpicture}
+\end{document}

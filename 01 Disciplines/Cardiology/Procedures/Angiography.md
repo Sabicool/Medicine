@@ -3,47 +3,66 @@ date: 2025-11-03
 tags:
   - cards
 ---
-![[Pasted image 20251028191824.png]]
+![[coronary-arteries.svg|Coronary arteries from the front. Heart adapted from Servier Medical Art, CC BY 4.0]] ^fig-coronary-arteries
+
 # Angiogram Views
 - Angiogram views can be split into LAO, AP or RAO and then cranial or caudal
-	- LAO or RAO refers to rotation around the vertical access
-		- LAO refers camera positioned to the patient's left (i.e. vertebral bodies will appear to the left of the image and the angiogram catheter will also be on the left side)
+	- LAO or RAO refers to rotation around the vertical axis
+		- LAO refers to the camera positioned to the patient's left (i.e. vertebral bodies will appear to the right of the image and the angiogram catheter will also be on the right side)
+		- RAO is the opposite, so the vertebral bodies and catheter will be on the left side of the image
 		- Oblong shape = RAO, ball shape = LAO
-	- Cranial or caudal refers to rotation around the horizontal access
+	- Cranial or caudal refers to rotation around the horizontal axis
 		- Cranial refers to looking down at the heart from the head end
-## RAO Caudal
-![[Pasted image 20251028194425.png]]
-![[Angiography 2025-10-28 19.26.58.excalidraw.png]]
-%%[[Angiography 2025-10-28 19.26.58.excalidraw.md|🖋 Edit in Excalidraw]]%%
-![[Pasted image 20251028194440.png]]
-## LAO Caudal (Spider 🕷️)
-![[Pasted image 20251028194042.png]]
-![[Pasted image 20251028194100.png]]
-![[Pasted image 20251028193014.png]]
-## AP Caudal
-![[Pasted image 20251028194237.png]]
-![[Pasted image 20251028194343.png]]
-## RAO Cranial
-![[Pasted image 20251028194558.png]]
-![[Pasted image 20251028194627.png]]
-## LAO Cranial
-![[Pasted image 20251028194847.png]]
-![[Pasted image 20251028193620.png]]
-![[Pasted image 20251028194900.png]]
+- In general, caudal views are better for the circumflex and proximal arteries, and cranial views are better for the LAD and its diagonals
+- The camera angles in the figures are typical ones and not the exact angles used for each scan
 
-When engaging right main:
-![[Pasted image 20251028195319.png]]
+![[angio-orientation.svg|RAO and LAO compared using the right coronary artery. Scans adapted from Karlsson et al. 2026, CC BY 4.0]] ^fig-angio-orientation
+
+![[angio-summary.svg|Summary of the views with the arteries traced. Scans adapted from Karlsson et al. 2026, CC BY 4.0]] ^fig-angio-summary
+
+*LM: left main, LAD: left anterior descending, LCx: left circumflex, OM: obtuse marginal, RCA: right coronary artery, RV: right ventricular branch, PDA: posterior descending artery, PL: posterolateral branch*
+
+# Left Coronary Artery
+## RAO Caudal
+![[angio-rao-caudal.svg|RAO caudal view of the left coronary artery. Scan adapted from Karlsson et al. 2026, CC BY 4.0]] ^fig-angio-rao-caudal
+
+## LAO Caudal (Spider 🕷️)
+![[angio-lao-caudal.svg|LAO caudal (spider) view of the left coronary artery. Scan adapted from Karlsson et al. 2026, CC BY 4.0]] ^fig-angio-lao-caudal
+
+## AP Caudal
+![[angio-ap-caudal.svg|AP caudal view of the left coronary artery. Scan adapted from Karlsson et al. 2026, CC BY 4.0]] ^fig-angio-ap-caudal
+
+## RAO Cranial
+![[angio-rao-cranial.svg|RAO cranial view of the left coronary artery. Scan adapted from Karlsson et al. 2026, CC BY 4.0]] ^fig-angio-rao-cranial
+
+## LAO Cranial
+![[angio-lao-cranial.svg|LAO cranial view of the left coronary artery. Scan adapted from Karlsson et al. 2026, CC BY 4.0]] ^fig-angio-lao-cranial
+
 ## AP Cranial
-![[Pasted image 20251028194713.png]]
-![[Pasted image 20251028194820.png]]
+![[angio-ap-cranial.svg|AP cranial view of the left coronary artery. Scan adapted from Karlsson et al. 2026, CC BY 4.0]] ^fig-angio-ap-cranial
+
 ## Lateral
-![[Pasted image 20251028194935.png]]
-- Engaging the left main:
-	![[Pasted image 20251028194947.png]]
-- Engaging the right main:
-	![[Pasted image 20251028195151.png]]
+![[angio-lateral-left.svg|Drawing of the lateral view of the left coronary artery]] ^fig-angio-lateral-left
+
+# Right Coronary Artery
 ## LAO
-![[Pasted image 20251028195037.png]]
-![[Pasted image 20251028195101.png]]
+- Best for the ostium and proximal RCA
+
+![[angio-rca-lao.svg|LAO view of the right coronary artery. Scan adapted from Karlsson et al. 2026, CC BY 4.0]] ^fig-angio-rca-lao
+
 ## AP Cranial
-![[Pasted image 20251028195229.png]]
+- Best for where the distal RCA divides into the PDA and posterolateral branches
+
+![[angio-rca-ap-cranial.svg|AP cranial view of the right coronary artery. Scan adapted from Karlsson et al. 2026, CC BY 4.0]] ^fig-angio-rca-ap-cranial
+
+## RAO
+- Best for the mid RCA
+
+![[angio-rca-rao.svg|RAO view of the right coronary artery. Scan adapted from Karlsson et al. 2026, CC BY 4.0]] ^fig-angio-rca-rao
+
+## Lateral
+![[angio-lateral-right.svg|Drawing of the lateral view of the right coronary artery]] ^fig-angio-lateral-right
+
+# Sources
+- Scans: [Karlsson et al., JACC: Case Reports 2026](https://doi.org/10.1016/j.jaccas.2026.107931), which has a small dissection in the first septal branch but no other disease in the left coronary and no obstructive disease in the RCA
+- Views: [WikiDoc, coronary angiography standard views](https://www.wikidoc.org/index.php/Coronary_angiography_standard_views)
