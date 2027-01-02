@@ -3,7 +3,7 @@ Rotations:
   - "[[Intensive Care Unit]]"
   - "[[Anaesthetics]]"
   - "[[Emergency Medicine]]"
-date: 2027-01-01
+date: 2027-01-02
 slides: true
 ---
 - Also see [[Airway Assessment]]
@@ -100,6 +100,10 @@ $$
 	- The same set-up in a breathing patient works as a makeshift CPAP, since prong flow keeps the mask pressurised between breaths
 
 ![[bvm-peep-valve-prongs.svg|Sealed bag-valve mask with a PEEP valve. The valve only caps pressure: a breathing patient gets PEEP on expiration but loses it on each inhalation, an apnoeic patient gets none, and nasal prongs under the mask supply the flow that generates CPAP, a makeshift CPAP in a breathing patient (traces qualitative). Bag-valve assembly, PEEP valve and patient adapted from Open Critical Care and WHO, CC BY 4.0]] ^fig-bvm-peep-valve-prongs
+# Apnoeic Oxygenation
+- Continue nasal prongs for delivery of oxygen during intubation - the aptly named NO DESAT (nasal oxygen during efforts securing a tube) protocol
+- Transnasal humidified rapid insufflation ventilatory exchange (THRIVE)
+	- Very high flow (up to 70 L/min) humidified nasal oxygen ``
 # Induction
 - Typically in rapid sequence intubation, rocuronium and ketamine are used
 	- Either can go first if given back to back; agree on the order at the checklist
