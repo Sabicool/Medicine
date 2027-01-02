@@ -1,8 +1,9 @@
 ---
 tags:
   - cards
-date: 2026-12-12
+date: 2027-01-02
 ---
+
 # Definition
 - The purpose of an airway assessment is to predict and plan for a difficult airway
 - The definition of a difficult airway[^1] is: “the clinical situation in which a conventionally trained Anaesthesiologist experiences difficulty with facemask ventilation, difficulty in supraglottic device ventilation, difficulty in tracheal intubation or all three” where:
@@ -60,6 +61,9 @@ The ANZCA document outlines the essential components of the routine airway asses
 8. Thyro-mental distance
 9. Jaw protrusion
 10. Cervical spine movemen
+
+The VORTEX approach outlines a shortened approach 
+![[Pasted image 20270102150202.png]]
 ## History
 - General history elements:
 	- Reason for airway protection/management
@@ -152,7 +156,7 @@ The ANZCA document outlines the essential components of the routine airway asses
 	- Radiation distortion or other deformity
 	- Tumor
 # Other Notes
-The ANZCA document outlining airway assessment describes it being mandatory to provide written information to the patient and their medical practitioner when a difficult airway is encountered as well as advice for them to get a medical alert bracelet.
+- The ANZCA document outlining airway assessment describes it being mandatory to provide written information to the patient and their medical practitioner when a difficult airway is encountered as well as advice for them to get a medical alert bracelet.
 # Determining an Airway Management Plan
 There are nine core airway management considerations:
 1. Is there information about any previous airway difficulties?

@@ -162,5 +162,6 @@ $$
 - [Driver BE et al. Drug Order in Rapid Sequence Intubation. Acad Emerg Med 2019](https://doi.org/10.1111/acem.13723) Accessed 12/12/2026
 - [Catoire P et al. Effect of administration sequence of induction agents on first-attempt failure during emergency intubation. Acad Emerg Med 2025](https://doi.org/10.1111/acem.15031) Accessed 12/12/2026
 - Kabrhel, C., Thomsen, T.W., Setnik, G.S., Walls, R.M., 2007. Orotracheal Intubation. New England Journal of Medicine 356, e15. [https://doi.org/10.1056/NEJMvcm063574](https://doi.org/10.1056/NEJMvcm063574)
+- [Safe Apnoea Time — The Vortex Approach](https://www.vortexapproach.org/safeapnoeatime#apox)
 
 [^1]: Bolusing calcium can sometimes elicit emesis, so be cautious with calcium boluses before intubation

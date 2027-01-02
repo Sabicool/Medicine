@@ -3,11 +3,13 @@ Rotations:
   - "[[Intensive Care Unit]]"
   - "[[Anaesthetics]]"
   - "[[Emergency Medicine]]"
-date: 2027-01-01
+date: 2027-01-02
 anki-deck: ICU Clinical
 slides: true
 ---
 # Overview
+![[Pasted image 20270102150040.png]]
+
 - Cognitive aid for any emergency airway, by Nicholas Chrimes and Peter Fritz; ANZCA lists it as an educational resource for its CICO module
 - Three upper airway lifelines, attempted in any order:
 	- Facemask ventilation
@@ -36,6 +38,13 @@ slides: true
 	- **Size/type:** different mask, SGA, blade or tube
 	- **Suction/O₂ flow**
 	- **Muscle tone:** anaesthesia and paralysis
+- The **STOPME** mnemonic can be used to address 6 categories of change to optimise upper airway rescue (“Lifelines”):
+	- Suction/increased flow
+	- Tone (neuromuscular blockade)
+	- Operator (ensure most expert operator available)
+	- Positioning and adjuncts
+	- Manipulations/ maneuvers 
+	- Equipment: Size/type of device
 - PG61 failure criteria for each pathway:
 	- Facemask: failed despite two-handed two-person technique, OPA and/or NPA, and inspecting the oropharynx for foreign bodies
 	- SGA: two attempts with different sizes or types (the Vortex allows up to three)
@@ -64,6 +73,8 @@ slides: true
 
 ![[Pasted image 20270101213929.png]]
 # Escalation
+![[Pasted image 20270102150101.png]]
+
 - One lifeline failed: call for help and consider waking the patient
 - Two lifelines failed: brief the team and prepare for front of neck access
 - Three lifelines failed: declare "CICO" aloud and start front of neck access
