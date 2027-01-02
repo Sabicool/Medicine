@@ -3,7 +3,7 @@ Rotations:
   - "[[Intensive Care Unit]]"
   - "[[Anaesthetics]]"
   - "[[Emergency Medicine]]"
-date: 2026-12-30
+date: 2027-01-02
 anki-deck: ICU Clinical
 ---
 - Bedside version: [[Post-Intubation Checklist]]
@@ -86,8 +86,34 @@ anki-deck: ICU Clinical
 - Hypotension plan should have been prepared for prior to intubation; consider if fluids or vasopressors are required
 - Low PEEP at first and gentle bagging, since high intrathoracic pressure drops the BP
 
+## If the BP Drops After Intubation
+- Go to the bedside, and support the BP while looking for the cause
+- Most often the induction agent and positive pressure on top of low preload, but don't settle on that until the first four rows are excluded
+- If hypoxic or hard to ventilate, run [[Ventilator Troubleshooting and Alarms#DOPES Mnemonic|DOPES]] first
+
+| Cause | Clue | First action |
+| --- | --- | --- |
+| Misplaced tube | No sustained ETCO₂, or falling SpO₂ | See [[#Confirm Placement]] |
+| Gas trapping | Asthma, COPD or over-bagging; expiratory flow not back to zero | Disconnect from the ventilator and let them exhale, then lower the rate |
+| Tension pneumothorax | High airway pressures, unilateral breath sounds | Ultrasound if time allows, then decompress: see [[Pneumothorax]] |
+| Anaphylaxis | Recent rocuronium or suxamethonium; bronchospasm or rash | Adrenaline: see [[Anaphylaxis]] |
+| Induction or sedative drugs | Soon after a dose | Vasopressor, reduce the sedation |
+| Low preload | Bleeding, sepsis, dehydration | Fluid or blood, lower PEEP |
+| Worsening acidosis | Severe metabolic acidosis before intubation | Raise minute ventilation towards what they were doing before, early blood gas |
+| RV failure or pulmonary hypertension | Known disease, PE, dilated RV on echo | Noradrenaline, correct hypoxia and hypercapnia; fluid is unlikely to help |
+| Tamponade | Trauma, anticoagulation, end-stage renal disease | Echo and urgent drainage |
+| Hyperkalaemia | Suxamethonium, rhythm change | Calcium, check potassium: see [[Hyperkalaemia]] |
+
+> [!card]- BP drops just after intubation. Which four causes need excluding before blaming the induction agent?
+> Misplaced tube, gas trapping, tension pneumothorax, anaphylaxis
+> %% anki: 1798865656758 %%
+
+> [!card]- What is the first action for hypotension after intubation in asthma or COPD?
+> Disconnect from the ventilator and let them exhale, in case of gas trapping. If the BP doesn't recover, look for a tension pneumothorax
+> %% anki: 1798865656864 %%
+
 > [!card]- How is hypotension around intubation planned for?
-> Noradrenaline running or in the room, PEEP 5 at first, gentle bagging, and fluid only if truly hypovolaemic
+> Consider vasopressors, Use low PEEP at first with gentle bagging, and fluid only if truly hypovolaemic
 > %% anki: 1798543372226 %%
 
 # Ongoing Care
@@ -119,3 +145,7 @@ anki-deck: ICU Clinical
 - [Chrimes N et al. Preventing unrecognised oesophageal intubation. Anaesthesia 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9804892/) Accessed 29/12/2026
 - [Kumar CM et al. Measuring endotracheal tube intracuff pressure. J Clin Monit Comput 2020](https://doi.org/10.1007/s10877-020-00501-2) Accessed 29/12/2026
 - [Kilickaya O, Gajic O. Initial ventilator settings for critically ill patients. Crit Care 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3672640/) Accessed 29/12/2026
+- [LITFL: Intubation, hypotension and shock](https://litfl.com/intubation-hypotension-and-shock/) Accessed 02/01/2027
+- [REBEL EM: Post intubation hypotension](https://rebelem.com/post-intubation-hypotension-the-ah-shite-mnemonic/) Accessed 02/01/2027
+- [EMRA: Post-intubation hemodynamic collapse](https://www.emra.org/emresident/article/post-intubation-hemodynamic-collapse-in-the-critically-ill-patient) Accessed 02/01/2027
+- [Althunayyan SM. Shock index as a predictor of post-intubation hypotension and cardiac arrest. Bull Emerg Trauma 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6360014/) Accessed 02/01/2027
