@@ -24,6 +24,10 @@ date: 2027-01-02
 - Osmolality of 130 mOsm/kg and is hypotonic; it is hyperoncotic and hypo-osmotic compared to serum
 - Good solubility with a pKa of 6.75
 - Effectively confined to the circulating volume ($V_{\text{D}}$ of 0.07 L/kg)
+# Use in Critically Ill
+- Albumin is equivalent to saline in terms of mortality effects
+- 4% albumin does not decrease fluid requirements very much 
+- 20% albumin may achieve haemodynamic goals sooner, but this does not influence the mortality data
 # Sources
 - Deranged Physiology Articles:
 	- [Physiology and pharmacology of albumin \| Deranged Physiology](https://derangedphysiology.com/main/cicm-primary-exam/haematological-system/Chapter-337/physiology-and-pharmacology-albumin)
