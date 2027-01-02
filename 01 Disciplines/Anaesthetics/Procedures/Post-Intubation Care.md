@@ -88,21 +88,21 @@ anki-deck: ICU Clinical
 
 ## If the BP Drops After Intubation
 - Go to the bedside, and support the BP while looking for the cause
-- Most often the induction agent and positive pressure on top of low preload, but don't settle on that until the first four rows are excluded
+- Most often the induction agent and positive pressure on top of low preload, but requires exclusion of other causes first
 - If hypoxic or hard to ventilate, run [[Ventilator Troubleshooting and Alarms#DOPES Mnemonic|DOPES]] first
 
-| Cause | Clue | First action |
-| --- | --- | --- |
-| Misplaced tube | No sustained ETCO₂, or falling SpO₂ | See [[#Confirm Placement]] |
-| Gas trapping | Asthma, COPD or over-bagging; expiratory flow not back to zero | Disconnect from the ventilator and let them exhale, then lower the rate |
-| Tension pneumothorax | High airway pressures, unilateral breath sounds | Ultrasound if time allows, then decompress: see [[Pneumothorax]] |
-| Anaphylaxis | Recent rocuronium or suxamethonium; bronchospasm or rash | Adrenaline: see [[Anaphylaxis]] |
-| Induction or sedative drugs | Soon after a dose | Vasopressor, reduce the sedation |
-| Low preload | Bleeding, sepsis, dehydration | Fluid or blood, lower PEEP |
-| Worsening acidosis | Severe metabolic acidosis before intubation | Raise minute ventilation towards what they were doing before, early blood gas |
-| RV failure or pulmonary hypertension | Known disease, PE, dilated RV on echo | Noradrenaline, correct hypoxia and hypercapnia; fluid is unlikely to help |
-| Tamponade | Trauma, anticoagulation, end-stage renal disease | Echo and urgent drainage |
-| Hyperkalaemia | Suxamethonium, rhythm change | Calcium, check potassium: see [[Hyperkalaemia]] |
+| Cause                                | Clue                                                           | First action                                                                  |
+| ------------------------------------ | -------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| Misplaced tube                       | No sustained ETCO₂, or falling SpO₂                            | See [[#Confirm Placement]]                                                    |
+| Gas trapping                         | Asthma, COPD or over-bagging; expiratory flow not back to zero | Disconnect from the ventilator and let them exhale, then lower the rate       |
+| Tension pneumothorax                 | High airway pressures, unilateral breath sounds                | Ultrasound if time allows, then decompress: see [[Pneumothorax]]              |
+| Anaphylaxis                          | Recent rocuronium or suxamethonium; bronchospasm or rash       | Adrenaline: see [[Anaphylaxis]]                                               |
+| Induction or sedative drugs          | Soon after a dose                                              | Vasopressor, reduce the sedation                                              |
+| Low preload                          | Bleeding, sepsis, dehydration                                  | Fluid or blood, lower PEEP                                                    |
+| Worsening acidosis                   | Severe metabolic acidosis before intubation                    | Raise minute ventilation towards what they were doing before, early blood gas |
+| RV failure or pulmonary hypertension | Known disease, PE, dilated RV on echo                          | Noradrenaline, correct hypoxia and hypercapnia; fluid is unlikely to help     |
+| Tamponade                            | Trauma, anticoagulation, end-stage renal disease               | Echo and urgent drainage                                                      |
+| Hyperkalaemia                        | Suxamethonium, rhythm change                                   | Calcium, check potassium: see [[Hyperkalaemia]]                               |
 
 > [!card]- BP drops just after intubation. Which four causes need excluding before blaming the induction agent?
 > Misplaced tube, gas trapping, tension pneumothorax, anaphylaxis
