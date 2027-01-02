@@ -27,7 +27,7 @@ Rotations:
 | --------- | ------------------------ | ---------------- | ------------------- |
 | **Mode**  | AC or SIMV               | SIMV             | AC or SIMV          |
 | **FiO₂**  | Start 100%, wean to ≤60% | Start 100%, wean | Start 100%, wean    |
-| **VT**    | 10 mL/kg IBW             | 8 mL/kg IBW      | 6 mL/kg IBW         |
+| **VT**    | 6–8 mL/kg PBW            | 8 mL/kg IBW      | 6 mL/kg IBW         |
 | **RR**    | 10–20                    | Avoid ↑ RR       | 10–20               |
 | **PEEP**  | 5–8 cm $\ce{H2O}$        | Low/ZEEP         | ≥8–12 cm $\ce{H2O}$ |
 | **PS**    | 5–20 cm $\ce{H2O}$       | —                | —                   |
