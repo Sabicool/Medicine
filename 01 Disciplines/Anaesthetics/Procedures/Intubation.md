@@ -103,7 +103,7 @@ $$
 # Apnoeic Oxygenation
 - Continue nasal prongs for delivery of oxygen during intubation - the aptly named NO DESAT (nasal oxygen during efforts securing a tube) protocol
 - Transnasal humidified rapid insufflation ventilatory exchange (THRIVE)
-	- Very high flow (up to 70 L/min) humidified nasal oxygen ``
+	- Very high flow (up to 70 L/min) humidified nasal oxygen
 # Induction
 - Typically in rapid sequence intubation, rocuronium and ketamine are used
 	- Either can go first if given back to back; agree on the order at the checklist
