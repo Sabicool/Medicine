@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2027-01-02
 aliases:
   - CVP
   - CVP Waveform
@@ -64,6 +64,7 @@ tags:
 > ![[cvp-waveform.svg|The central venous pressure waveform]]
 > %% anki: 1798460770179 %%
 
+![[Pasted image 20270102141622.png]]
 ## Abnormal
 
 ![[cvp-waveform-patterns.svg|Abnormal central venous pressure waveforms]] ^fig-cvp-waveform-patterns
@@ -99,3 +100,4 @@ tags:
 - [Abnormal Central Venous Pressure Waveform Patterns - Deranged Physiology](https://derangedphysiology.com/main/topics-critical-care-medicine-and-applied-physiology/cardiovascular-system/Chapter-784/abnormal-central-venous-pressure-waveform-patterns)
 - [Central Venous Pressure Measurement - Deranged Physiology](https://derangedphysiology.com/main/cicm-primary-exam/cardiovascular-system/Chapter-781/central-venous-pressure-measurement)
 - [Invasive Monitoring | Hemodynamics (Part 5) - YouTube](https://www.youtube.com/watch?v=58bZlwG1h3Q)
+- [Central Venous Pressure (CVP) Monitoring — ICU One Pager](https://onepagericu.com/cvp)
