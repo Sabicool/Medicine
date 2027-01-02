@@ -113,7 +113,7 @@ anki-deck: ICU Clinical
 > %% anki: 1798865656864 %%
 
 > [!card]- How is hypotension around intubation planned for?
-> Consider vasopressors, Use low PEEP at first with gentle bagging, and fluid only if truly hypovolaemic
+> Consider vasopressors, use low PEEP at first with gentle bagging, and fluid only if truly hypovolaemic
 > %% anki: 1798543372226 %%
 
 # Ongoing Care
